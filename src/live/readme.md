@@ -16,6 +16,10 @@
 * `live_8ft_maker_station_cad.py` -> `src/8ft-maker-station/cad/workbench_freecad.py`
 * `live_gta_vi_lightbox_design1_wled_lightbox.py` -> `src/GTA VI lightbox/design1-wled-lightbox/lightbox_freecad.py`
 * `live_spool_brackets.py` -> `src/spool-brackets/spool_bracket.py`
+* `live_10in_rack_um780xtx_tray.py` -> `src/10in-rack-um780xtx-tray/um780xtx_tray_freecad.py`
+* `live_10in_rack_thinkpad_dock_tray.py` -> `src/10in-rack-thinkpad-dock-tray/dock_tray_freecad.py`
+* `live_10in_rack_thinkpad_dock_face.py` -> `src/10in-rack-thinkpad-dock-face/dock_face_freecad.py`
+* `live_10in_rack_s25_0802tp_tray.py` -> `src/10in-rack-s25-0802tp-tray/switch_tray_freecad.py`
 
 ## Adding a Project
 

@@ -48,6 +48,24 @@
   * **Precision single plates** (rack trays): dark schematic SVG (front view plus sections) screenshotted to 640 px wide.
   * Planned models with no CAD get no image. Never mix styles within one thumbnail and never invent a third style without explicit user approval. Always verify a render visually before promoting it to `thumbnail.png`.
 
+* **Subdirectory README Screenshots Standard:** Every built model subdirectory `readme.md` under `src/` MUST embed its visual screenshots directly in Markdown/HTML rather than leaving only text paths or omitting visuals:
+  * Embed the primary model screenshot (`./thumbnail.png`, variant thumbnails such as `./thumbnail_35.png`, or hero preview render) immediately below the title or opening summary using a relative path (e.g., `<img src="./thumbnail.png" width="520" alt="...">`).
+  * Embed any additional inspection sheets (`./previews/*.png` such as style matrices, FEA heatmaps, closeups, or layout sheets) inside a dedicated preview section so every built artifact is visually inspectable directly inside the subdirectory `readme.md`.
+  * Planned models with no generated CAD get no image, and agents MUST NEVER embed broken image paths or ungenerated preview assets.
+
+* **Subdirectory Print & Fabrication Standard (3D Printable Models):** Every 3D printable model subdirectory `readme.md` under `src/` MUST include a dedicated, structured **Print Settings** section detailing:
+  * **Orientation**: exact build plate placement, flat bed contact face, and structural layer line rationale.
+  * **Material**: recommended filaments with thermal and creep notes where sustained load or heat applies.
+  * **Supports**: exact support requirement (none, buildplate only, tree vs normal) and explicit support blocker zones.
+  * **Nozzle and Layer Height**: recommended nozzle diameter and layer height.
+  * **Walls, Top/Bottom, and Infill**: perimeter wall count, top and bottom shell layers, infill percentage, and infill pattern.
+  * **Bed Adhesion / Brim**: whether a brim is optional, recommended, or required (plus suggested brim width).
+  * **Exported Files / Volumes**: exact STL paths, solid volumes, and approximate filament weights.
+
+* **Root README Catalog Synchronization:** Whenever a new model is added to `src/`, agents MUST update the root `readme.md` catalog (`## Models` table, detail section, and `## Repository layout` tree). Every project name in the `## Models` table and its corresponding `### [Model Name]` section heading MUST be hyperlinked directly to that model's subdirectory `readme.md` (using relative Markdown paths, URL encoding spaces where needed).
+
+* **Topology Optimization Pre Build Intake:** After receiving the specifications and requirements for any new structural or mechanical CAD model and BEFORE generating CAD geometry, agents MUST proactively probe the user on whether Topology Optimization should be applied and at what Alien Meter intensity (e.g., `0%` classical prismatic, `40% to 60%` aerospace or biomimetic truss, or `75%+` aggressive skeletal exo frame), confirming printability and structural tradeoffs first.
+
 ## Immutable Constraints
 * **CRITICAL - PROJECT ROOT CONTAINMENT:** NEVER escape, read from, write to, or execute commands in parent or external directories outside the project root directory unless there is explicit reasoning provided with a direct request for human approval. All file modifications, directory traversals, and command executions must remain strictly confined within the project root boundary.
 * **CRITICAL - EXPLICIT CONSENT FOR PUSHING:** NEVER execute a `git push` (or any command that modifies a remote repository) without the user's explicit, direct permission for that specific push action. You must ALWAYS pause execution, summarize what is about to be pushed, and ask the user for authorization. Do not assume consent based on previous instructions or context.

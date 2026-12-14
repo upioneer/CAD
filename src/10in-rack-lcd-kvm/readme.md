@@ -1,5 +1,8 @@
 # 10in Rack 2U LCD + JetKVM Mini Console Plate
 
+<img src="./thumbnail_35.png" width="520" alt="10in Rack 2U 3.5in LCD and JetKVM Mini schematic">
+<img src="./thumbnail_50.png" width="520" alt="10in Rack 2U 5.0in LCD and JetKVM Mini schematic">
+
 * Parametric FDM-printable 2U faceplate pairing 1x USB LCD with 1x JetKVM Mini (42 x 42 x 23) so one glance ties both to their endpoint.
 * Two variants from one model: `RACK_SCREEN=3.5` (default, 85 x 55 x 8 LCD) or `RACK_SCREEN=5.0` (122 x 78 x 10 LCD).
 * Drop-in from the rear, no fasteners, no adhesion: LCD seats under a bezel lip + snap hooks; the Mini stands display-forward with glass near-flush in a stepped window, caught by a side hook.
@@ -22,10 +25,13 @@
 
 ## Print Settings
 
-* **Material**: PETG (recommended for hook flex) or ASA.
-* **Orientation**: face-down, bezel front flat on the bed. Pockets, hooks, slots, and ramps print support-free; tie loops bridge 8mm.
-* **Profile**: 0.2mm layers, 4+ walls, 25%+ infill. Brim recommended (253 x 88 footprint can warp).
-* **Files**: `exports/Rack_2U_LCDKVM_35_Plate.stl` (79.3 cm3) or `exports/Rack_2U_LCDKVM_50_Plate.stl` (69.7 cm3).
+* **Orientation**: Face down with the bezel front flat on the build plate (`Z = 0`). Pockets, snap hooks, button pill slot, and insertion ramps print cleanly; rear cable tie loops bridge `8 mm`.
+* **Material**: PETG (recommended for snap hook flex) or ASA.
+* **Supports**: None required (100% support free).
+* **Nozzle and Layer Height**: `0.4 mm` nozzle at `0.20 mm` layer height.
+* **Walls, Top/Bottom, and Infill**: `4` perimeter walls (`1.6 mm`), `5` top and `5` bottom layers, `25%` gyroid infill.
+* **Bed Adhesion / Brim**: `4 to 5 mm` outer brim recommended (`253 x 88 mm` wide footprint can warp at corners).
+* **Exported Files / Volumes**: `exports/Rack_2U_LCDKVM_35_Plate.stl` (`79.3 cm3`, `~100.7 g` PETG) or `exports/Rack_2U_LCDKVM_50_Plate.stl` (`69.7 cm3`, `~88.5 g` PETG).
 
 ## Rack Mounting
 

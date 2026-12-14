@@ -10,16 +10,22 @@
 
 | Model | Process | Status |
 |-------|---------|--------|
-| [GTA VI WLED Lightbox](#gta-vi-wled-lightbox) | Laser | Verified |
-| [GTA VI Desk Statue](#gta-vi-desk-statue) | Laser | Planned |
-| [10in Rack 2U Dual LCD Tray](#10in-rack-2u-dual-lcd-tray) | 3D print | Verified |
-| [10in Rack LCD plus JetKVM Plates](#10in-rack-lcd-plus-jetkvm-plates) | 3D print | Verified |
-| [Spool Bracket Set](#spool-bracket-set) | 3D print | Verified |
-| [8ft Maker Station](#8ft-maker-station) | Lumber | Verified |
+| [GTA VI WLED Lightbox](./src/GTA%20VI%20lightbox/design1-wled-lightbox/readme.md) | Laser | Verified |
+| [GTA VI Desk Statue](./src/GTA%20VI%20lightbox/design2-freestanding-statue/readme.md) | Laser | Planned |
+| [10in Rack 2U Dual LCD Tray](./src/10in-rack-2u-lcd/readme.md) | 3D print | Verified |
+| [10in Rack LCD plus JetKVM Plates](./src/10in-rack-lcd-kvm/readme.md) | 3D print | Verified |
+| [10in Rack UM780XTX Tray](./src/10in-rack-um780xtx-tray/readme.md) | 3D print | Verified |
+| [10in Rack ThinkPad Dock Tray](./src/10in-rack-thinkpad-dock-tray/readme.md) | 3D print | Verified |
+| [10in Rack ThinkPad Dock Faceplate](./src/10in-rack-thinkpad-dock-face/readme.md) | 3D print | Verified |
+| [10in Rack S25-0802TP Tray](./src/10in-rack-s25-0802tp-tray/readme.md) | 3D print | Verified |
+| [Spool Bracket Set](./src/spool-brackets/readme.md) | 3D print | Verified |
+| [8ft Maker Station](./src/8ft-maker-station/readme.md) | Lumber | Verified |
+| [BIC Lighter Case NOLA Remix](./src/bic-lighter-case/readme.md) | 3D print | Verified |
+| [ThinkVision T24i Qi2 Mounts](./src/thinkvision-qi2-mount/readme.md) | 3D print | Verified |
 
 Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD script per model, named by path mirror, so switching projects never means hunting through folders.
 
-### GTA VI WLED Lightbox
+### [GTA VI WLED Lightbox](./src/GTA%20VI%20lightbox/design1-wled-lightbox/readme.md)
 
 <img src="./src/GTA%20VI%20lightbox/design1-wled-lightbox/thumbnail.png" width="480" alt="GTA VI lightbox 3D hero render">
 
@@ -31,14 +37,14 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 * **Exports**: [`exports/`](./src/GTA%20VI%20lightbox/design1-wled-lightbox/exports) (13 STEP/STL pairs plus `06_Text_Backer_Plate_laser.svg` with CUT and SCORE layers)
 * **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
 
-### GTA VI Desk Statue
+### [GTA VI Desk Statue](./src/GTA%20VI%20lightbox/design2-freestanding-statue/readme.md)
 
 * **What**: Non illuminated freestanding layered desk statue, 280 x 220 mm on a slotted pedestal foot. 5 layer relief stack: pedestal, sunset backplate, palm silhouettes, VI contour frame, raised lettering badge.
 * **Process**: Laser cut, 3 mm MDF/plywood plus acrylic faces.
 * **Status**: Planned. Spec is written, CAD not started, so no screenshot yet.
 * **Docs**: [`readme.md`](./src/GTA%20VI%20lightbox/design2-freestanding-statue/readme.md)
 
-### 10in Rack 2U Dual LCD Tray
+### [10in Rack 2U Dual LCD Tray](./src/10in-rack-2u-lcd/readme.md)
 
 <img src="./src/10in-rack-2u-lcd/thumbnail.png" width="480" alt="Dual LCD rack plate front view and bay section">
 
@@ -50,7 +56,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 * **Exports**: [`exports/`](./src/10in-rack-2u-lcd/exports) (`Rack_2U_DualLCD_Plate.step/.stl`)
 * **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
 
-### 10in Rack LCD plus JetKVM Plates
+### [10in Rack LCD plus JetKVM Plates](./src/10in-rack-lcd-kvm/readme.md)
 
 <img src="./src/10in-rack-lcd-kvm/thumbnail_35.png" width="380" alt="LCD plus KVM plate for 3.5 inch screen"> <img src="./src/10in-rack-lcd-kvm/thumbnail_50.png" width="380" alt="LCD plus KVM plate for 5 inch screen">
 
@@ -62,7 +68,55 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 * **Exports**: [`exports/`](./src/10in-rack-lcd-kvm/exports) (`Rack_2U_LCDKVM_35|50_Plate.step/.stl`)
 * **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
 
-### Spool Bracket Set
+### [10in Rack UM780XTX Tray](./src/10in-rack-um780xtx-tray/readme.md)
+
+<img src="./src/10in-rack-um780xtx-tray/thumbnail.png" width="480" alt="UM780XTX tray front view and side section">
+
+* **What**: 2U carrier tray for the Minisforum UM780XTX mini PC (130 x 61 x 127). Full face window with 3mm lip, louvered guide walls, rear end stops with open exhaust middle, floor vents, 4 keystone housings flanking the PC. Drop in, zero adhesive.
+* **Process**: 3D print floor-down, PETG/ASA. Supports only under the window lintel.
+* **Status**: Verified. Manifold solid, 194.2 cm3, 28/28 fit checks. PC dims are spec-derived, confirm with calipers.
+* **Build**: `freecadcmd "src/10in-rack-um780xtx-tray/um780xtx_tray_freecad.py"`
+* **Docs**: [`readme.md`](./src/10in-rack-um780xtx-tray/readme.md)
+* **Exports**: [`exports/`](./src/10in-rack-um780xtx-tray/exports) (`Rack_2U_UM780XTX_Tray.step/.stl`)
+* **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
+
+### [10in Rack 1U ThinkPad USB-C Dock Gen 2 Tray](./src/10in-rack-thinkpad-dock-tray/readme.md)
+
+<img src="./src/10in-rack-thinkpad-dock-tray/thumbnail.png" width="480" alt="ThinkPad dock tray front view and side section">
+
+* **What**: 1U carrier tray for the ThinkPad USB-C Dock Gen 2 / 40AS (171 x 80 x 30.8). Full edge window with 3mm lip, walls below dock top for grab access, low rear lip that cables pass over, floor vents. Drop in, zero adhesive.
+* **Process**: 3D print floor-down, PETG/ASA. Supports only under the window lintel.
+* **Status**: Verified. Manifold solid, 99.4 cm3, 20/20 fit checks. Dock dims are spec-derived, confirm with calipers.
+* **Build**: `freecadcmd "src/10in-rack-thinkpad-dock-tray/dock_tray_freecad.py"`
+* **Docs**: [`readme.md`](./src/10in-rack-thinkpad-dock-tray/readme.md)
+* **Exports**: [`exports/`](./src/10in-rack-thinkpad-dock-tray/exports) (`Rack_1U_ThinkPadDock_Tray.step/.stl`)
+* **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
+
+### [10in Rack 1U ThinkPad USB-C Dock Gen 2 Faceplate](./src/10in-rack-thinkpad-dock-face/readme.md)
+
+<img src="./src/10in-rack-thinkpad-dock-face/thumbnail.png" width="480" alt="ThinkPad dock faceplate front view and mounting section">
+
+* **What**: Flat 1U faceplate alternative for the same dock. Window with 3mm lip frames the dock edge while the dock rests on your existing shelf behind. Set `DOCK_BASE_Y_MM` to your shelf top before printing.
+* **Process**: 3D print flat, any rigid filament. Zero supports, fast job.
+* **Status**: Verified. Manifold solid, 26.5 cm3, 5/5 fit checks.
+* **Build**: `freecadcmd "src/10in-rack-thinkpad-dock-face/dock_face_freecad.py"`
+* **Docs**: [`readme.md`](./src/10in-rack-thinkpad-dock-face/readme.md)
+* **Exports**: [`exports/`](./src/10in-rack-thinkpad-dock-face/exports) (`Rack_1U_ThinkPadDock_Face.step/.stl`)
+* **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
+
+### [10in Rack NICGIGA S25-0802TP Switch Tray](./src/10in-rack-s25-0802tp-tray/readme.md)
+
+<img src="./src/10in-rack-s25-0802tp-tray/thumbnail.png" width="480" alt="Switch tray front, section, and plan views">
+
+* **What**: 1U-flange carrier tray for the NICGIGA S25-0802TP switch (217.5 x 174.6 x 44.45). The full-height device protrudes ~6.4 into the empty U above; no side walls fit, so lateral hold comes from the window lips. Full-width rear lip, snug 2.5 rear play.
+* **Process**: 3D print floor-down, PETG/ASA. Supports only under the window lintel.
+* **Status**: Verified. Manifold solid, 223.8 cm3, 11/11 fit checks. Dims are owner tape-measured, confirm height with calipers.
+* **Build**: `freecadcmd "src/10in-rack-s25-0802tp-tray/switch_tray_freecad.py"`
+* **Docs**: [`readme.md`](./src/10in-rack-s25-0802tp-tray/readme.md)
+* **Exports**: [`exports/`](./src/10in-rack-s25-0802tp-tray/exports) (`Rack_S25_0802TP_Tray.step/.stl`)
+* **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
+
+### [Spool Bracket Set](./src/spool-brackets/readme.md)
 
 <img src="./src/spool-brackets/thumbnail.png" width="480" alt="Spool bracket variants and stopper collar render">
 
@@ -73,7 +127,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 * **Docs**: [`readme.md`](./src/spool-brackets/readme.md)
 * **Exports**: [`exports/`](./src/spool-brackets/exports) (4 STEP/STL pairs)
 
-### 8ft Maker Station
+### [8ft Maker Station](./src/8ft-maker-station/readme.md)
 
 <img src="./src/8ft-maker-station/thumbnail.png" width="480" alt="8ft maker station workbench render">
 
@@ -84,6 +138,27 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 * **Docs**: [`readme.md`](./src/8ft-maker-station/readme.md), [`cut_list.md`](./src/8ft-maker-station/cut_list.md)
 * **Exports**: [`cad/exports/`](./src/8ft-maker-station/cad/exports) (`MakerStation.step`, lumber/plywood/rods STLs)
 
+### [BIC Lighter Case NOLA Remix](./src/bic-lighter-case/readme.md)
+
+* **What**: Thickened (+1.00 mm walls and floor) BIC lighter sleeve preserving the sculpted `+Y` fleur de lis while wrapping chiseled ridge "NOLA" lettering onto the curved `-Y` wall, complete with a 10.0 mm / 12.2 mm beveled bottom finger ejection hole.
+* **Process**: 3D print upright on bottom rim, zero supports, PLA+/PETG/ASA, 0.12 to 0.16 mm layers, 3 walls, 15% to 20% gyroid.
+* **Status**: Verified. 7 exported STLs (`9.746` to `9.892 cm3`), `manifold3d` watertight (`0` cavity violations), DfAM audited (`96.2%` self supporting).
+* **Build**: `python src/bic-lighter-case/bic_nola_remix.py --export-stls --preview-sheet`
+* **Docs**: [`readme.md`](./src/bic-lighter-case/readme.md)
+* **Previews**: [`previews/`](./src/bic-lighter-case/previews) (`hero_comparison.png`, `font_layout_matrix.png`, `font_samples_closeup.png`)
+* **Exports**: [`exports/`](./src/bic-lighter-case/exports) (4 Heraldic Serif layout STLs plus 3 font sample STLs)
+
+### [ThinkVision T24i Qi2 Mounts](./src/thinkvision-qi2-mount/readme.md)
+
+<img src="./src/thinkvision-qi2-mount/thumbnail.png" width="480" alt="ThinkVision T24i Qi2 mount family hero studio render">
+
+* **What**: 10 variant SIMP topology optimized (Alien Meter 60%) wireless charger mount family for the ESR Qi2 puck (`58.75 x 8.50 mm` with `6 x 6 x 29 mm` rigid neck) on a 2x2 ThinkVision T24i array (`16.5 mm` bezel, `2.0 mm` frame). Open `195 deg` C cradle (`59.25 mm` bore), `0.15 mm` recessed zero gap retention bevel, compliant flex tips, front concealed `29 mm` rear drop in neck pocket (`0.90 mm` fascia), snap in `5.4 x 6.4 mm` rear braided cord channel exiting across a rear VHB wing rib (zero USB C plug threading), and 3 axis zero roll optical compensation (`0 deg` and `21.8 deg` pitched monitors aimed `11.0 deg` down at `12.0 deg` inward yaw).
+* **Process**: 3D print flat as exported (Side mounts Cradle Back Down, Top mounts Face Down, `26.0 to 39.3 cm2` bed contact), PETG/ASA, 4 walls, 25% gyroid, tree supports touching buildplate only (block supports inside rear cord channel).
+* **Status**: Verified. All 10 STLs manifold single shell (`29.07` to `47.81 cm3`), Q4 SIMP compliance verified, neck, cord channel, and flat bed contact checks passed, DfAM audited.
+* **Build**: `python src/thinkvision-qi2-mount/qi2_monitor_mount.py --all --previews`
+* **Docs**: [`readme.md`](./src/thinkvision-qi2-mount/readme.md)
+* **Exports**: [`exports/`](./src/thinkvision-qi2-mount/exports) (10 binary STLs across Styles 1, 2, and 3)
+
 ## Repository layout
 
 ```
@@ -92,8 +167,14 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 │   ├── GTA VI lightbox/    # design1 WLED lightbox (built) + design2 statue (planned)
 │   ├── 10in-rack-2u-lcd/   # Dual 3.5 in LCD tray
 │   ├── 10in-rack-lcd-kvm/  # LCD plus JetKVM Mini plates, 3.5 and 5.0 variants
+│   ├── 10in-rack-um780xtx-tray/  # 2U Minisforum UM780XTX carrier tray
+│   ├── 10in-rack-thinkpad-dock-tray/  # 1U ThinkPad dock carrier tray
+│   ├── 10in-rack-thinkpad-dock-face/  # 1U ThinkPad dock faceplate
+│   ├── 10in-rack-s25-0802tp-tray/  # NICGIGA switch tray (1U flange, protrudes up)
 │   ├── spool-brackets/     # EMT conduit spool brackets + collar
 │   ├── 8ft-maker-station/  # Lumber workbench + cut list
+│   ├── bic-lighter-case/   # NOLA embossed BIC lighter sleeve remix
+│   ├── thinkvision-qi2-mount/  # SIMP topology optimized ESR Qi2 monitor mounts
 │   └── live/               # Consolidated live FreeCAD scripts (path mirror naming)
 ├── tests/                  # Bounds and fit checks (python tests/test_tree_bounds.py)
 ├── project_details/        # Changelog, playbooks, proof assets (mostly local only)

@@ -2,6 +2,8 @@
 
 A multi-plane architectural lightbox engineered for the xTool S1 20W diode laser cutter, producing the Vice City sunset glow via addressable WLED control.
 
+<img src="./thumbnail.png" width="520" alt="GTA VI WLED Negative Cutout Lightbox render">
+
 Open [preview.svg](file:///C:/dev/Projects/CAD/src/GTA%20VI%20lightbox/design1-wled-lightbox/preview.svg) for the front elevation and side-section stack diagram (regenerate anytime with `python preview.py`).
 
 ---

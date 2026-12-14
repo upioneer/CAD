@@ -2,6 +2,8 @@
 
 A heavy-duty, vibration-damped 8-foot wide multi-tier workstation engineered specifically for high-inertia bed-slinging 3D printers (Elegoo Neptune 3 Max) and precision electronics soldering.
 
+<img src="./thumbnail.png" width="520" alt="8ft Maker Station isometric assembly render">
+
 ## Design Highlights
 
 * **Primary Purpose**: Combined high-speed 3D printing bay and precision electronics soldering laboratory.

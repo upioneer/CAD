@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="810" viewBox="0 0 700 810">
+  <rect width="700" height="810" fill="#0a0a0c"/>
+  <text x="20" y="30" font-family="monospace" font-size="15" fill="#fff">FRONT (1U flange, window + switch ghost above)</text>
+    <rect x="30.0" y="70.0" width="607.2" height="100.0" rx="7.2" fill="#17171b" stroke="#555" stroke-width="1"/>
+    <rect x="612.6" y="148.5" width="9.6" height="19.2" fill="#000"/>
+    <circle cx="612.6" cy="158.1" r="9.6" fill="#000"/>
+    <circle cx="622.2" cy="158.1" r="9.6" fill="#000"/>
+    <rect x="612.6" y="72.3" width="9.6" height="19.2" fill="#000"/>
+    <circle cx="612.6" cy="81.9" r="9.6" fill="#000"/>
+    <circle cx="622.2" cy="81.9" r="9.6" fill="#000"/>
+    <rect x="45.0" y="148.5" width="9.6" height="19.2" fill="#000"/>
+    <circle cx="45.0" cy="158.1" r="9.6" fill="#000"/>
+    <circle cx="54.6" cy="158.1" r="9.6" fill="#000"/>
+    <rect x="45.0" y="72.3" width="9.6" height="19.2" fill="#000"/>
+    <circle cx="45.0" cy="81.9" r="9.6" fill="#000"/>
+    <circle cx="54.6" cy="81.9" r="9.6" fill="#000"/>
+    <rect x="72.6" y="51.3" width="522.0" height="106.7" fill="none" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="5 4"/>
+    <rect x="79.8" y="74.8" width="507.6" height="76.0" fill="#05070c" stroke="#ff2fb3" stroke-width="1.5"/>
+    <text x="30.0" y="188.0" font-family="monospace" font-size="12" fill="#ddd">253 x 41.65  sw 217.5x44.45x174.6  win 211.5x31.6  PROTRUDES 6.4 ABOVE 1U</text>
+    <text x="637.2" y="62.0" font-family="monospace" font-size="11" fill="#ff5555" text-anchor="end">KEEP U ABOVE EMPTY</text>
+  <text x="20" y="240.0" font-family="monospace" font-size="15" fill="#fff">SIDE SECTION (tall switch on floor, open top + rear)</text>
+    <rect x="60.0" y="415.6" width="570.0" height="15.0" fill="#2a2a30"/>
+    <rect x="60.0" y="311.7" width="12.0" height="6.0" fill="#17171b" stroke="#555" stroke-width="0.5"/>
+    <rect x="60.0" y="406.6" width="12.0" height="24.0" fill="#17171b" stroke="#555" stroke-width="0.5"/>
+    <rect x="72.0" y="282.3" width="523.8" height="133.4" fill="#12325a" stroke="#4a6fa5" stroke-width="1"/>
+    <rect x="603.3" y="403.6" width="18.0" height="12.0" fill="#c7a15c"/>
+    <line x1="60.0" y1="305.7" x2="630.0" y2="305.7" stroke="#ff5555" stroke-width="1" stroke-dasharray="6 4"/>
+    <text x="333.9" y="352.9" font-family="monospace" font-size="10" fill="#cfe3ff" text-anchor="middle">S25-0802TP</text>
+    <text x="630.0" y="299.7" font-family="monospace" font-size="10" fill="#ff5555" text-anchor="end">1U TOP: DEVICE +6.4 ABOVE</text>
+    <text x="60.0" y="264.3" font-family="monospace" font-size="10" fill="#ddd">FRONT</text>
+    <text x="630.0" y="264.3" font-family="monospace" font-size="10" fill="#ddd" text-anchor="end">REAR (open)</text>
+  <text x="20" y="516.3" font-family="monospace" font-size="15" fill="#fff">PLAN (floor in rails, switch footprint, rear lip)</text>
+    <line x1="333.2" y1="536.7" x2="333.2" y2="783.9" stroke="#666" stroke-width="1" stroke-dasharray="6 4"/>
+    <line x1="66.8" y1="536.7" x2="66.8" y2="783.9" stroke="#666" stroke-width="1" stroke-dasharray="6 4"/>
+    <rect x="68.0" y="546.3" width="264.0" height="228.0" fill="none" stroke="#555" stroke-width="1"/>
+    <rect x="69.5" y="551.1" width="261.0" height="209.5" fill="#12325a" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="5 4"/>
+    <rect x="70.4" y="763.6" width="259.2" height="7.2" fill="#c7a15c"/>
+    <rect x="339.5" y="545.1" width="4.8" height="7.2" fill="#000"/>
+    <rect x="55.7" y="545.1" width="4.8" height="7.2" fill="#000"/>
+    <text x="200.0" y="790.3" font-family="monospace" font-size="10" fill="#ddd" text-anchor="middle">floor 220 in rails 222 (1.0/side!)  sw 217.5 (1.25/side, no walls fit)</text>
+    <text x="332.0" y="540.3" font-family="monospace" font-size="10" fill="#ddd">FRONT</text>
+</svg>

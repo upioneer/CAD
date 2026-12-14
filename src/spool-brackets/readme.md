@@ -2,6 +2,8 @@
 
 High-strength, support-free 3D printable cantilever brackets engineered to support modular 3/4-inch EMT steel conduit filament spool rods on the 8ft Maker Station.
 
+<img src="./thumbnail.png" width="520" alt="Modular 3D Printable Spool Brackets and Stopper Collars render">
+
 ## Workflow Separation
 
 To maintain a clean separation between workshop trades:
@@ -46,24 +48,25 @@ To maintain a clean separation between workshop trades:
 ## Design for Additive Manufacturing (DFM) & Slicing Parameters
 
 ### 1. Print Orientation (Zero Supports Required)
-* **Lay Flat on Side**: The bracket profile is extruded to a uniform width of 36.0 mm. By placing either side face directly against the build plate, the entire bracket prints with **zero support material**.
-* **Continuous Tensile Loops**: Printing on its side aligns the extruded plastic filament beads parallel to the cantilever load path:
+* **Brackets (`center`, `end_left`, `end_right`)**: Lay flat on either `36.0 mm` side face (`Z = 0`). The entire bracket prints with **zero support material** and aligns continuous extruded perimeters parallel to the cantilever load path:
   * Top horizontal flange carries tensile loads along continuous extruded perimeters.
   * Diagonal lower strut carries compressive loads directly back into the 2x4 wood face.
   * Eliminates the risk of interlayer delamination failure under dynamic spool pulling.
+* **Stopper Collar (`spool_stopper_collar`)**: Lay flat on its `16.0 mm` ring face (`Z = 0`) with zero supports so hoop clamping force runs along continuous circular perimeters.
 
 ### 2. Recommended Slicer Settings
 
 | Parameter | Recommended Value | Engineering Rationale |
 | :--- | :--- | :--- |
 | **Material** | PETG, PLA+, or ASA/ABS | High creep resistance and tensile strength under long-term dead loads |
+| **Nozzle Diameter** | 0.4 mm or 0.6 mm | 0.6 mm cuts print time cleanly without losing wall strength |
 | **Layer Height** | 0.20 mm to 0.28 mm | Optimal balance of print speed and interlayer bonding strength |
 | **Perimeter Walls** | 4 to 5 walls (1.6 mm - 2.0 mm) | Major structural load is carried by the perimeter shells |
 | **Top / Bottom Layers** | 5 top / 5 bottom | Solid skin across the 36 mm width |
 | **Infill Percentage** | 30% to 40% | Sufficient internal shear web resistance |
 | **Infill Pattern** | Gyroid or 3D Honeycomb | Isotropic shear resistance without directional stress lines |
 | **Supports** | None (Disabled) | Self-supporting geometry when printed on side |
-| **Brim** | Optional (3 mm - 5 mm) | Recommended for bed adhesion on textured PEI sheets |
+| **Bed Adhesion / Brim** | Optional (3 mm - 5 mm) | Recommended for bed adhesion on textured PEI sheets |
 
 ---
 

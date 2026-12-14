@@ -1,5 +1,7 @@
 # 10in Rack 2U Dual 3.5in LCD Tray Plate
 
+<img src="./thumbnail.png" width="520" alt="10in Rack 2U Dual 3.5in LCD Tray Plate schematic">
+
 * Parametric FDM-printable 2U faceplate for 10in mini racks. Holds 2x cased 3.5in USB LCDs (85 x 55 x 8mm, Turing/SmartCool class) side by side.
 * Drop-in from the rear: modules seat against the front bezel lip and click under printed snap hooks. No fasteners, no adhesion, no assembly.
 * 4x rack holes on EIA spacing for RackStuds in square-hole front rails.
@@ -14,10 +16,13 @@
 
 ## Print Settings
 
-* **Material**: PETG (recommended for hook flex) or ASA. PLA works but hooks fatigue faster.
-* **Orientation**: face-down, bezel front flat on the bed. Tray, hooks, slots, and ramps all print support-free in this orientation.
-* **Profile**: 0.2mm layers, 4+ walls, 25%+ infill. Brim recommended (253 x 88 footprint can warp).
-* **File**: `exports/Rack_2U_DualLCD_Plate.stl` (single part, 67.4 cm3).
+* **Orientation**: Face down with the bezel front flat on the build plate (`Z = 0`). Tray walls print vertically; hooks, cable slots, and 45 degree ramps print cleanly.
+* **Material**: PETG (recommended for snap hook flex) or ASA. PLA works initially but snap hooks fatigue faster over time.
+* **Supports**: None required (100% support free).
+* **Nozzle and Layer Height**: `0.4 mm` nozzle at `0.20 mm` layer height.
+* **Walls, Top/Bottom, and Infill**: `4` perimeter walls (`1.6 mm`), `5` top and `5` bottom layers, `25%` gyroid infill.
+* **Bed Adhesion / Brim**: `4 to 5 mm` outer brim recommended (`253 x 88 mm` wide footprint can lift at corners).
+* **Exported Files / Volumes**: `exports/Rack_2U_DualLCD_Plate.stl` (single part, `67.4 cm3`, `~85.6 g` PETG).
 
 ## Rack Mounting
 
