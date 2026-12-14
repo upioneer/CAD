@@ -15,9 +15,10 @@ Engineering Highlights:
   (11.85 mm vs 12.10 mm), using an inward 45-deg retaining bevel (0.55 mm
   overhang) + compliant spring-flex tip slots + rear 32x32x0.5 mm VHB pocket
   with centered 18 mm thermal/push-out vent.
-* Drop-in rear cable routing: open 10.5 mm bottom boot slot feeding into a
-  5.6 x 5.2 mm recessed rear channel along the structural spine with staggered
-  snap-in retention nibs (no USB-C plug threading required).
+* Oversized open-back USB-C cable pass-through routing: 14.40 x 10.55 mm
+  radial neck pocket + contoured collar notch feeding into a 14.00 x 9.40 mm
+  unobstructed open-back arm & rear-wing channel (clears 11.0 x 6.2 x 42.0 mm
+  USB-C plug flat with >= +3.0 mm clearance across every gap).
 * Exact 3-axis zero-roll optical compensation:
     R_mount = R_x(-mon_pitch) @ R_y(yaw) @ R_x(target_pitch)
   - Style 1 (side_0deg): mon 0 deg -> phone 0 deg pitch, +-12 deg inward yaw
@@ -77,7 +78,7 @@ CRADLE_HEIGHT_MM = BACKPLATE_T_MM + 8.35   # 11.55 mm (0.15 mm recessed below 11
 RET_LIP_RADIAL_MM = 0.55                   # Inward 45-deg bevel across Z = 11.00..11.55 mm
 OUTER_RIM_CHAMFER_MM = 1.40                # Outer front bevel for crisp 1.4 mm rim profile
 FLEX_SLOT_W_MM = 1.40                      # Relief cutout behind upper 195-deg tips
-FLEX_SLOT_SPAN_DEG = 16.0                  # Compact arc span -> clear of -153.5 deg side neck
+FLEX_SLOT_SPAN_DEG = 11.5                  # Compact arc span -> >= 4 mm collar wall beside 14.4 mm notch
 FLEX_ARM_THICK_MM = 1.65                   # Compliant inner spring finger thickness
 FLEX_GUARD_THICK_MM = 1.60                 # Outer protective guard around flex ear
 
@@ -86,17 +87,18 @@ PUCK_VHB_SIZE_MM = 32.0
 PUCK_VHB_DEPTH_MM = 0.50
 THERMAL_VENT_DIA_MM = 18.0
 
-# Front-Concealed, Rear Drop-In Rigid Neck (6x6x29 mm) + Braided Cord Channel
-SIDE_BOOT_DEG = -153.5                     # Radial exit angle toward lower side monitor root
+# Front-Concealed, Rear Drop-In Rigid Neck (6x6x29 mm) + USB-C (11x6.2x42 mm) Channel
+SIDE_BOOT_DEG = -158.0                     # Radial exit angle toward lower side monitor root
 TOP_BOOT_DEG = -90.0                       # Straight downward exit toward top monitor root
-NECK_W_MM = 7.40                           # 6.0 mm rigid neck + 1.4 mm clearance
+NECK_W_MM = 14.40                          # Clears 11.0 mm wide USB-C plug + 3.4 mm margin
 NECK_LEN_MM = 30.50                        # Clears 29.0 mm rigid neck + 1.5 mm bend relief
-NECK_FASCIA_Z_MM = 10.65                   # Solid 0.90 mm front fascia Z_c = 10.65..11.55 mm
-NECK_COLLAR_CUT_R_MM = 35.00               # Full-depth notch through collar (r=28.8..35.0 mm)
+NECK_FASCIA_Z_MM = 10.55                   # Solid 1.00 mm (5-layer) front fascia -> +4.35 mm over 6.2 mm plug
+NECK_COLLAR_CUT_R_MM = CRADLE_OUTER_R_MM   # Matches 33.625 mm outer collar radius (zero fascia slit)
 
-CORD_CH_W_MM = 5.40                        # Rear drop-in braided cord width (~4.0 mm cable)
-CORD_CH_DEPTH_MM = 6.40                    # Z_c = 0.0..6.40 mm (5.15 mm solid front wall!)
-CORD_NIB_OVERHANG_MM = 0.75                # Staggered snap-in nibs -> 3.90 mm click-in throat
+CORD_CH_W_MM = 14.00                       # Clears 11.0 mm USB-C plug flat + 3.0 mm clearance
+CORD_CH_DEPTH_MM = 9.40                    # Unobstructed open-back trench (Z_c = 0.0..9.40 mm -> +3.2 mm over 6.2 mm)
+NECK_SPINE_HALF_W = 10.6                   # 21.2 mm spine width -> 3.4 mm solid walls flanking 14.4 mm pocket
+CORD_SPINE_HALF_W = 10.2                   # 20.4 mm spine width -> 3.2 mm solid walls flanking 14.0 mm trench
 
 # SIMP Topology Optimization & Dual-Depth Ribbing
 ALIEN_METER_PCT = 60.0
@@ -116,8 +118,8 @@ SADDLE_FRONT_LIP_MM = 1.80                 # Strictly < 2.0 mm front frame (0 pi
 SADDLE_FRONT_WALL_MM = 2.40
 SADDLE_REAR_WING_MM = 18.00                # Rear VHB bonding wing depth
 SADDLE_WALL_T_MM = 3.80
-SADDLE_SPAN_SIDE_MM = 68.00
-SADDLE_SPAN_TOP_MM = 68.00
+SADDLE_SPAN_SIDE_MM = 82.00
+SADDLE_SPAN_TOP_MM = 74.00
 
 # Optical Geometry & Phone Offsets
 VIEWER_DIST_IN = 32.0                      # ~812.8 mm from eye to phone
@@ -391,8 +393,8 @@ def solve_simp_domain(mount_edge: str, orientation: str, offset_mm: float) -> Si
         y_root = 0.0
         x0 = x_root - 5.0
         x1 = CRADLE_OUTER_R_MM + 1.2
-        y0 = -42.0
-        y1 = 36.0
+        y0 = -44.0
+        y1 = 42.0
         nx = 96 if orientation == "portrait" else 132
         ny = 76
         boot_deg = SIDE_BOOT_DEG
@@ -409,8 +411,8 @@ def solve_simp_domain(mount_edge: str, orientation: str, offset_mm: float) -> Si
         reach = offset_mm / math.cos(math.radians(TOP_MON_PITCH_DEG - TOP_TARGET_PITCH_DEG))
         x_root = 0.0
         y_root = -reach
-        x0 = -40.0
-        x1 = 40.0
+        x0 = -42.0
+        x1 = 42.0
         y0 = y_root - 5.0
         y1 = 14.0
         nx = 76
@@ -453,11 +455,11 @@ def solve_simp_domain(mount_edge: str, orientation: str, offset_mm: float) -> Si
     collar_mask = in_cradle_arc & (r >= BORE_R_MM - 0.2) & (r <= CRADLE_OUTER_R_MM + 0.6)
     d_neck = _dist_to_polyline(gx, gy, neck_pts)
     d_cord = _dist_to_polyline(gx, gy, cord_pts)
-    neck_spine_mask = (d_neck <= 7.2) & (~void_mask)
-    cord_spine_mask = (d_cord <= 6.5) & (~void_mask)
+    neck_spine_mask = (d_neck <= NECK_SPINE_HALF_W) & (~void_mask)
+    cord_spine_mask = (d_cord <= CORD_SPINE_HALF_W) & (~void_mask)
 
     if mount_edge == "side":
-        root_mask = (gx <= x_root + 5.2) & (gy >= -33.5) & (gy <= 33.5) & (~void_mask)
+        root_mask = (gx <= x_root + 5.2) & (gy >= -40.5) & (gy <= 40.5) & (~void_mask)
         top_bridge = (
             (gx <= -33.8) & (gx >= x_root)
             & (np.abs(gy - (27.0 - 21.0 * np.clip((gx - x_root) / (-33.8 - x_root), 0.0, 1.0))) <= 3.0)
@@ -465,7 +467,7 @@ def solve_simp_domain(mount_edge: str, orientation: str, offset_mm: float) -> Si
         )
         solid_mask = collar_mask | neck_spine_mask | cord_spine_mask | root_mask | top_bridge
     else:
-        root_mask = (gy <= y_root + 5.2) & (np.abs(gx) <= 33.0) & (~void_mask)
+        root_mask = (gy <= y_root + 5.2) & (np.abs(gx) <= 36.0) & (~void_mask)
         solid_mask = collar_mask | neck_spine_mask | cord_spine_mask | root_mask
 
     solid_mask &= ~void_mask
@@ -495,11 +497,11 @@ def solve_simp_domain(mount_edge: str, orientation: str, offset_mm: float) -> Si
     node_x = x0 + np.arange(nx + 1) * dx
     if mount_edge == "side":
         fix_ix = np.where(node_x <= x_root + 1.5)[0]
-        fix_iy = np.where((node_y >= -31.5) & (node_y <= 31.5))[0]
+        fix_iy = np.where((node_y >= -39.0) & (node_y <= 39.0))[0]
         fix_nodes = np.add.outer(fix_iy * (nx + 1), fix_ix).ravel()
     else:
         fix_iy = np.where(node_y <= y_root + 1.5)[0]
-        fix_ix = np.where(np.abs(node_x) <= 32.0)[0]
+        fix_ix = np.where(np.abs(node_x) <= 35.0)[0]
         fix_nodes = np.add.outer(fix_iy * (nx + 1), fix_ix).ravel()
 
     fixed_dofs = np.concatenate([2 * fix_nodes, 2 * fix_nodes + 1])
@@ -785,12 +787,12 @@ def simp_to_cross_section(simp: SimpResult) -> Tuple[manifold3d.CrossSection, ma
     rho_hi[in_arc & (r >= BORE_R_MM - 0.1) & (r <= CRADLE_OUTER_R_MM + 0.1)] = 1.0
     d_nk = _dist_to_polyline(gx, gy, simp.neck_pts)
     d_cd = _dist_to_polyline(gx, gy, simp.cord_pts)
-    rho_hi[(d_nk <= 7.2) & (r >= BORE_R_MM - 0.1) & ~(in_open & (gy > -1.0))] = 1.0
-    rho_hi[(d_cd <= 6.5) & (r >= BORE_R_MM - 0.1) & ~(in_open & (gy > -1.0))] = 1.0
+    rho_hi[(d_nk <= NECK_SPINE_HALF_W) & (r >= BORE_R_MM - 0.1) & ~(in_open & (gy > -1.0))] = 1.0
+    rho_hi[(d_cd <= CORD_SPINE_HALF_W) & (r >= BORE_R_MM - 0.1) & ~(in_open & (gy > -1.0))] = 1.0
     if simp.mode.startswith("side"):
-        rho_hi[(gx <= simp.x_root + 5.0) & (gx >= simp.x_root - 4.0) & (gy >= -33.5) & (gy <= 33.5)] = 1.0
+        rho_hi[(gx <= simp.x_root + 5.0) & (gx >= simp.x_root - 4.0) & (gy >= -40.5) & (gy <= 40.5)] = 1.0
     else:
-        rho_hi[(gy <= simp.y_root + 5.0) & (gy >= simp.y_root - 4.0) & (np.abs(gx) <= 33.0)] = 1.0
+        rho_hi[(gy <= simp.y_root + 5.0) & (gy >= simp.y_root - 4.0) & (np.abs(gx) <= 36.0)] = 1.0
 
     # Smooth organic boundary transitions, then enforce exact void cutouts
     rho_hi = gaussian_filter(rho_hi, sigma=2.1)
@@ -801,7 +803,7 @@ def simp_to_cross_section(simp: SimpResult) -> Tuple[manifold3d.CrossSection, ma
     raw_loops = _marching_squares_loops(rho_hi, simp.x0, simp.x1, simp.y0, simp.y1, level=0.50)
     clean_loops: List[List[Tuple[float, float]]] = []
     for lp in raw_loops:
-        if abs(_poly_area(lp)) < 2.2:
+        if abs(_poly_area(lp)) < 8.0:
             continue
         sm = _chaikin_closed(lp, passes=3)
         clean_loops.append(sm)
@@ -816,14 +818,14 @@ def simp_to_cross_section(simp: SimpResult) -> Tuple[manifold3d.CrossSection, ma
         deg_end=7.5,
         n_seg=96,
     )
-    neck_poly = _polyline_capsule_cs(simp.neck_pts, half_w=7.2)
-    cord_poly = _polyline_capsule_cs(simp.cord_pts, half_w=6.5)
+    neck_poly = _polyline_capsule_cs(simp.neck_pts, half_w=NECK_SPINE_HALF_W)
+    cord_poly = _polyline_capsule_cs(simp.cord_pts, half_w=CORD_SPINE_HALF_W)
     if simp.mode.startswith("side"):
-        root_box = manifold3d.CrossSection.square([9.0, 67.0], center=True).translate(
+        root_box = manifold3d.CrossSection.square([9.0, 80.0], center=True).translate(
             [simp.x_root + 0.5, 0.0]
         )
     else:
-        root_box = manifold3d.CrossSection.square([66.0, 9.0], center=True).translate(
+        root_box = manifold3d.CrossSection.square([72.0, 9.0], center=True).translate(
             [0.0, simp.y_root + 0.5]
         )
     cs_rim = cs_web - cs_web.offset(-3.0)
@@ -975,18 +977,31 @@ def build_cradle_and_arm(simp: SimpResult) -> manifold3d.Manifold:
     ux = math.cos(math.radians(simp.boot_deg))
     uy = math.sin(math.radians(simp.boot_deg))
 
-    # 6a. Full-depth notch at collar edge (r = 28.8..35.0 mm) for easy puck + neck seating
-    collar_notch_len = NECK_COLLAR_CUT_R_MM - (BORE_R_MM - 0.8)
-    collar_notch_r = (BORE_R_MM - 0.8) + collar_notch_len / 2.0
-    neck_collar_cut = (
-        manifold3d.CrossSection.square([collar_notch_len, NECK_W_MM], center=True)
+    # 6a. Contoured collar notch (clears entire curved retaining lip + bore wall across 14.40 mm width)
+    outer_cyl_cs = manifold3d.CrossSection.circle(CRADLE_OUTER_R_MM + 0.05, 96)
+    bore_cyl_cs = manifold3d.CrossSection.circle(BORE_R_MM - 0.05, 96)
+    strip_start_r = 23.0
+    strip_end_r = CRADLE_OUTER_R_MM + 1.0
+    strip_len = strip_end_r - strip_start_r
+    strip_mid_r = strip_start_r + strip_len / 2.0
+    neck_strip_cs = (
+        manifold3d.CrossSection.square([strip_len, NECK_W_MM], center=True)
+        .translate([strip_mid_r, 0.0])
+        .rotate(simp.boot_deg)
+    )
+    neck_lip_wall_cut = (
+        (neck_strip_cs ^ outer_cyl_cs)
+        .extrude(CRADLE_HEIGHT_MM - BACKPLATE_T_MM + 2.5)
+        .translate([0.0, 0.0, BACKPLATE_T_MM - 0.05])
+    )
+    neck_floor_cut = (
+        ((neck_strip_cs ^ outer_cyl_cs) - bore_cyl_cs)
         .extrude(CRADLE_HEIGHT_MM + 2.0)
-        .rotate([0.0, 0.0, simp.boot_deg])
-        .translate([collar_notch_r * ux, collar_notch_r * uy, -0.5])
+        .translate([0.0, 0.0, -0.5])
     )
 
-    # 6b. Rear-open 29 mm rigid neck pocket (r = 34.4..60.1 mm) covered by 0.90 mm front fascia
-    pocket_start_r = NECK_COLLAR_CUT_R_MM - 0.6
+    # 6b. Rear-open 29 mm rigid neck pocket (r = 30.5..60.1 mm) covered by 1.00 mm front fascia
+    pocket_start_r = 30.5
     pocket_end_r = BORE_R_MM + NECK_LEN_MM
     pocket_len = pocket_end_r - pocket_start_r
     pocket_mid_r = pocket_start_r + pocket_len / 2.0
@@ -997,20 +1012,9 @@ def build_cradle_and_arm(simp: SimpResult) -> manifold3d.Manifold:
         .translate([pocket_mid_r * ux, pocket_mid_r * uy, -0.5])
     )
 
-    # 6c. Open-back drop-in braided cord channel (5.40 x 6.40 mm with 45-deg vaulted roof above 4.80 mm)
+    # 6c. Open-back USB-C connector pass-through channel (14.00 x 9.40 mm unobstructed)
     cord_cs_base = _polyline_capsule_cs(simp.cord_pts, half_w=CORD_CH_W_MM / 2.0)
-    cord_lower = cord_cs_base.extrude(4.85 + 0.5).translate([0.0, 0.0, -0.5])
-    vault_parts = [cord_lower]
-    n_v = 3
-    z_v0 = 4.80
-    z_v1 = CORD_CH_DEPTH_MM  # 6.40 mm -> 1.60 mm tall 45-deg vault narrowing 5.40 -> 2.20 mm
-    dz_v = (z_v1 - z_v0) / n_v
-    for k in range(n_v):
-        zk = z_v0 + k * dz_v
-        hw_k = (CORD_CH_W_MM / 2.0) - (dz_v * (k + 0.5))
-        cs_vk = _polyline_capsule_cs(simp.cord_pts, half_w=max(1.1, hw_k))
-        vault_parts.append(cs_vk.extrude(dz_v + 0.05).translate([0.0, 0.0, zk]))
-    cord_trench = manifold3d.Manifold.batch_boolean(vault_parts, manifold3d.OpType.Add)
+    cord_trench = cord_cs_base.extrude(CORD_CH_DEPTH_MM + 0.5).translate([0.0, 0.0, -0.5])
 
     cradle_solid = (
         cradle_solid
@@ -1020,46 +1024,11 @@ def build_cradle_and_arm(simp: SimpResult) -> manifold3d.Manifold:
         - wedge_cut
         - vhb_pocket
         - thermal_vent
-        - neck_collar_cut
+        - neck_lip_wall_cut
+        - neck_floor_cut
         - neck_rear_pocket
         - cord_trench
     )
-
-    # 7. Staggered rear snap-in retention nibs (Z_c = 0.0..1.50 mm) along cord channel + neck rear
-    nibs: List[manifold3d.Manifold] = []
-    nx_v, ny_v = -uy, ux
-    # Neck pocket rear retention nibs (0.45 mm)
-    for frac, side_sign in ((0.45, +1.0), (0.80, -1.0)):
-        r_nib = BORE_R_MM + frac * NECK_LEN_MM
-        off_lat = side_sign * (NECK_W_MM / 2.0 - 0.45 * 0.40)
-        cx = r_nib * ux + off_lat * nx_v
-        cy = r_nib * uy + off_lat * ny_v
-        nibs.append(
-            manifold3d.CrossSection.square([4.2, 1.4], center=True)
-            .extrude(1.30)
-            .rotate([0.0, 0.0, simp.boot_deg])
-            .translate([cx, cy, 0.0])
-        )
-    # Cord trench staggered snap nibs (0.75 mm overhang -> 3.90 mm click-in throat)
-    ca, cb = simp.cord_pts[0], simp.cord_pts[1]
-    cdx, cdy = cb[0] - ca[0], cb[1] - ca[1]
-    clen = math.hypot(cdx, cdy)
-    if clen > 10.0:
-        cang = math.degrees(math.atan2(cdy, cdx))
-        cnx, cny = -cdy / clen, cdx / clen
-        for frac, side_sign in ((0.30, +1.0), (0.65, -1.0)):
-            px = ca[0] + frac * cdx
-            py = ca[1] + frac * cdy
-            off_lat = side_sign * (CORD_CH_W_MM / 2.0 - CORD_NIB_OVERHANG_MM * 0.42)
-            nibs.append(
-                manifold3d.CrossSection.square([4.2, CORD_NIB_OVERHANG_MM + 1.1], center=True)
-                .extrude(1.50)
-                .rotate([0.0, 0.0, cang])
-                .translate([px + off_lat * cnx, py + off_lat * cny, 0.0])
-            )
-
-    if nibs:
-        cradle_solid = cradle_solid + manifold3d.Manifold.batch_boolean(nibs, manifold3d.OpType.Add)
 
     return cradle_solid
 
@@ -1197,9 +1166,10 @@ def assemble_variant(variant: MountVariant, simp: SimpResult) -> Tuple[manifold3
 
     saddle, keepout = build_bezel_saddle_and_keepout(variant)
 
-    # Solid compound-angle root bridge + open-back cord exit trench on rear VHB wing
+    # Solid compound-angle root bridge + open-back 14.0 mm USB-C cord exit trench on rear VHB wing
+    z_wing_back = -MON_BEZEL_T_MM - 0.5 - SADDLE_WALL_T_MM  # -20.8 mm
     if variant.mount_edge == "side":
-        root_slab_local = manifold3d.Manifold.cube([5.5, 66.0, CHORD_THICK_MM - 0.6], center=True).translate(
+        root_slab_local = manifold3d.Manifold.cube([5.5, 78.0, CHORD_THICK_MM - 0.6], center=True).translate(
             [simp.x_root + 1.8, 0.0, (CHORD_THICK_MM - 0.6) / 2.0]
         )
         root_slab_mon = root_slab_local.transform(m_4x4[:3, :])
@@ -1212,40 +1182,29 @@ def assemble_variant(variant: MountVariant, simp: SimpResult) -> Tuple[manifold3
         p_exit_m = p_hub_m + r_mount @ np.array([simp.x_root + 1.0, p_cord_end[1], 3.0])
         y_exit_m = float(p_exit_m[1])
 
-        # +2.2 mm thickened rear cable rib on back face of rear VHB wing
-        z_wing_back = -MON_BEZEL_T_MM - 0.5 - SADDLE_WALL_T_MM  # -20.8 mm
-        rear_rib = manifold3d.Manifold.cube([SADDLE_REAR_WING_MM + 2.5, 12.0, 2.5], center=True).translate(
-            [-SADDLE_REAR_WING_MM / 2.0 + 1.25, y_exit_m, z_wing_back - 1.1]
+        # Unobstructed 14.0 x 9.6 mm open-back USB-C exit trench across rear VHB wing + root gusset
+        # Omit protruding rear_rib on Side mounts so cradle back stays flush on build plate (Z_c = 0.000)
+        wing_trench = manifold3d.Manifold.cube([SADDLE_REAR_WING_MM + 16.0, CORD_CH_W_MM, 9.6], center=True).translate(
+            [-SADDLE_REAR_WING_MM / 2.0 + 6.0, y_exit_m, z_wing_back - 2.6]
         )
-        # Open-back cord exit trench across rear rib + root gusset transition
-        wing_trench = manifold3d.Manifold.cube([SADDLE_REAR_WING_MM + 10.0, CORD_CH_W_MM, 5.2], center=True).translate(
-            [-SADDLE_REAR_WING_MM / 2.0 + 3.0, y_exit_m, z_wing_back - 0.1]
-        )
-        root_trench_local = manifold3d.Manifold.cube([14.0, CORD_CH_W_MM, CORD_CH_DEPTH_MM + 0.8], center=True).translate(
-            [simp.x_root, p_cord_end[1], (CORD_CH_DEPTH_MM - 0.4) / 2.0]
+        root_trench_local = manifold3d.Manifold.cube([24.0, CORD_CH_W_MM, CORD_CH_DEPTH_MM + 1.2], center=True).translate(
+            [simp.x_root - 2.0, p_cord_end[1], (CORD_CH_DEPTH_MM - 0.4) / 2.0]
         )
         root_trench_mon = root_trench_local.transform(m_4x4[:3, :])
 
-        # Two staggered snap-in retention clips on the rear VHB wing rib exit
-        clip_a = manifold3d.Manifold.cube([4.0, CORD_NIB_OVERHANG_MM + 1.0, 1.4], center=True).translate(
-            [-4.0, y_exit_m + (CORD_CH_W_MM / 2.0 - CORD_NIB_OVERHANG_MM * 0.42), z_wing_back - 1.5]
-        )
-        clip_b = manifold3d.Manifold.cube([4.0, CORD_NIB_OVERHANG_MM + 1.0, 1.4], center=True).translate(
-            [-12.5, y_exit_m - (CORD_CH_W_MM / 2.0 - CORD_NIB_OVERHANG_MM * 0.42), z_wing_back - 1.5]
-        )
-        # Ensure far end of 29 mm rigid neck pocket stays clear of root gusset
+        # Ensure far end of 14.4 x 10.0 mm neck tunnel stays completely clear of root gusset
         ux_n = math.cos(math.radians(simp.boot_deg))
         uy_n = math.sin(math.radians(simp.boot_deg))
         neck_end_cut_mon = (
-            manifold3d.CrossSection.square([12.0, NECK_W_MM], center=True)
+            manifold3d.CrossSection.square([18.0, NECK_W_MM], center=True)
             .extrude(NECK_FASCIA_Z_MM + 0.5)
             .rotate([0.0, 0.0, simp.boot_deg])
-            .translate([(BORE_R_MM + NECK_LEN_MM - 5.0) * ux_n, (BORE_R_MM + NECK_LEN_MM - 5.0) * uy_n, -0.5])
+            .translate([(BORE_R_MM + NECK_LEN_MM - 7.0) * ux_n, (BORE_R_MM + NECK_LEN_MM - 7.0) * uy_n, -0.5])
             .transform(m_4x4[:3, :])
         )
-        full_mon = (arm_in_mon + saddle + gusset + rear_rib + clip_a + clip_b) - wing_trench - root_trench_mon - neck_end_cut_mon - keepout
+        full_mon = (arm_in_mon + saddle + gusset) - wing_trench - root_trench_mon - neck_end_cut_mon - keepout
     else:
-        root_slab_local = manifold3d.Manifold.cube([64.0, 5.5, CHORD_THICK_MM - 0.6], center=True).translate(
+        root_slab_local = manifold3d.Manifold.cube([70.0, 5.5, CHORD_THICK_MM - 0.6], center=True).translate(
             [0.0, simp.y_root + 1.8, (CHORD_THICK_MM - 0.6) / 2.0]
         )
         root_slab_mon = root_slab_local.transform(m_4x4[:3, :])
@@ -1254,35 +1213,28 @@ def assemble_variant(variant: MountVariant, simp: SimpResult) -> Tuple[manifold3
         )
         gusset = manifold3d.Manifold.hull(root_slab_mon + saddle_spine)
 
-        z_wing_back = -MON_BEZEL_T_MM - 0.5 - SADDLE_WALL_T_MM  # -20.8 mm
-        rear_rib = manifold3d.Manifold.cube([12.0, SADDLE_REAR_WING_MM + 3.8, 2.5], center=True).translate(
-            [0.0, -SADDLE_REAR_WING_MM / 2.0 + 1.9, z_wing_back - 1.1]
+        rear_rib = manifold3d.Manifold.cube([CORD_CH_W_MM + 6.4, SADDLE_REAR_WING_MM + 4.0, 7.2], center=True).translate(
+            [0.0, -SADDLE_REAR_WING_MM / 2.0 + 2.0, z_wing_back - 3.4]
         )
-        # Open-back cord exit trench across rear VHB wing + smooth top-bezel turn into root cord channel
-        wing_trench = manifold3d.Manifold.cube([CORD_CH_W_MM, SADDLE_REAR_WING_MM + 12.0, 5.4], center=True).translate(
-            [0.0, -SADDLE_REAR_WING_MM / 2.0 + 5.0, z_wing_back - 0.1]
+        # Unobstructed 14.0 x 9.6 mm open-back USB-C exit trench across rear VHB wing + top-bezel turn
+        wing_trench = manifold3d.Manifold.cube([CORD_CH_W_MM, SADDLE_REAR_WING_MM + 16.0, 9.6], center=True).translate(
+            [0.0, -SADDLE_REAR_WING_MM / 2.0 + 6.0, z_wing_back - 2.6]
         )
-        top_turn_trench = manifold3d.Manifold.cube([CORD_CH_W_MM, 14.0, 14.0], center=True).translate(
-            [0.0, 5.5, z_wing_back + 4.0]
+        top_turn_trench = manifold3d.Manifold.cube([CORD_CH_W_MM, 20.2, 34.5], center=True).translate(
+            [0.0, 11.9, -11.25]
         )
-        root_trench_local = manifold3d.Manifold.cube([CORD_CH_W_MM, 22.0, CORD_CH_DEPTH_MM + 1.2], center=True).translate(
-            [0.0, simp.y_root - 3.0, (CORD_CH_DEPTH_MM - 0.4) / 2.0]
+        root_trench_local = manifold3d.Manifold.cube([CORD_CH_W_MM, 26.0, CORD_CH_DEPTH_MM + 1.2], center=True).translate(
+            [0.0, simp.y_root - 4.0, (CORD_CH_DEPTH_MM - 0.4) / 2.0]
         )
         root_trench_mon = root_trench_local.transform(m_4x4[:3, :])
 
-        clip_a = manifold3d.Manifold.cube([CORD_NIB_OVERHANG_MM + 1.0, 4.0, 1.4], center=True).translate(
-            [CORD_CH_W_MM / 2.0 - CORD_NIB_OVERHANG_MM * 0.42, -4.0, z_wing_back - 1.5]
-        )
-        clip_b = manifold3d.Manifold.cube([CORD_NIB_OVERHANG_MM + 1.0, 4.0, 1.4], center=True).translate(
-            [-(CORD_CH_W_MM / 2.0 - CORD_NIB_OVERHANG_MM * 0.42), -12.5, z_wing_back - 1.5]
-        )
         neck_end_cut_mon = (
-            manifold3d.CrossSection.square([NECK_W_MM, 12.0], center=True)
+            manifold3d.CrossSection.square([NECK_W_MM, 18.0], center=True)
             .extrude(NECK_FASCIA_Z_MM + 0.5)
-            .translate([0.0, -(BORE_R_MM + NECK_LEN_MM - 5.0), -0.5])
+            .translate([0.0, -(BORE_R_MM + NECK_LEN_MM - 7.0), -0.5])
             .transform(m_4x4[:3, :])
         )
-        full_mon = (arm_in_mon + saddle + gusset + rear_rib + clip_a + clip_b) - wing_trench - top_turn_trench - root_trench_mon - neck_end_cut_mon - keepout
+        full_mon = (arm_in_mon + saddle + gusset + rear_rib) - wing_trench - top_turn_trench - root_trench_mon - neck_end_cut_mon - keepout
 
     # Keep only main connected body (in case tiny keepout slivers clipped)
     comps = full_mon.decompose()
@@ -1292,6 +1244,67 @@ def assemble_variant(variant: MountVariant, simp: SimpResult) -> Tuple[manifold3
         if comps[1].volume() / comps[0].volume() > 0.005:
             raise RuntimeError(f"Disconnected major SIMP components in {variant.key}: {[c.volume() for c in comps]}")
         full_mon = comps[0]
+
+    # Exact 3D Boolean Floating-Lip & USB-C Connector Clearance Checks
+    inner_outer_cyl_g = manifold3d.CrossSection.circle(CRADLE_OUTER_R_MM - 0.05, 96)
+    g_start_r = 24.0
+    g_end_r = CRADLE_OUTER_R_MM + 0.2
+    neck_strip_g = (
+        manifold3d.CrossSection.square([g_end_r - g_start_r, NECK_W_MM - 0.08], center=True)
+        .translate([0.5 * (g_start_r + g_end_r), 0.0])
+        .rotate(simp.boot_deg)
+    )
+    collar_lip_gauge = (
+        (neck_strip_g ^ inner_outer_cyl_g)
+        .extrude(CRADLE_HEIGHT_MM - BACKPLATE_T_MM + 1.0)
+        .translate([0.0, 0.0, BACKPLATE_T_MM + 0.05])
+        .transform(m_4x4[:3, :])
+    )
+    lip_hit = float((full_mon ^ collar_lip_gauge).volume())
+    if lip_hit > 1e-3:
+        raise RuntimeError(f"Floating retaining lip / collar sliver in {variant.key}: {lip_hit:.4f} mm3")
+
+    ux_g = math.cos(math.radians(simp.boot_deg))
+    uy_g = math.sin(math.radians(simp.boot_deg))
+    neck_gauge_len = (BORE_R_MM + NECK_LEN_MM - 0.3) - (BORE_R_MM + 0.05)
+    neck_gauge_mid = (BORE_R_MM + 0.05) + neck_gauge_len / 2.0
+    neck_gauge = (
+        manifold3d.CrossSection.square([neck_gauge_len, 12.5], center=True)
+        .extrude(9.8)
+        .rotate([0.0, 0.0, simp.boot_deg])
+        .translate([neck_gauge_mid * ux_g, neck_gauge_mid * uy_g, 0.2])
+        .transform(m_4x4[:3, :])
+    )
+    neck_hit = float((full_mon ^ neck_gauge).volume())
+    if neck_hit > 1e-3:
+        raise RuntimeError(f"USB-C neck boolean interference in {variant.key}: {neck_hit:.4f} mm3")
+
+    ga, gb = simp.cord_pts[0], simp.cord_pts[1]
+    glen = math.hypot(gb[0] - ga[0], gb[1] - ga[1])
+    if glen > 5.0:
+        gang = math.degrees(math.atan2(gb[1] - ga[1], gb[0] - ga[0]))
+        cord_gauge = (
+            manifold3d.CrossSection.square([glen, 12.5], center=True)
+            .extrude(8.5)
+            .rotate([0.0, 0.0, gang])
+            .translate([0.5 * (ga[0] + gb[0]), 0.5 * (ga[1] + gb[1]), 0.2])
+            .transform(m_4x4[:3, :])
+        )
+        cord_hit = float((full_mon ^ cord_gauge).volume())
+        if cord_hit > 1e-3:
+            raise RuntimeError(f"USB-C cord channel boolean interference in {variant.key}: {cord_hit:.4f} mm3")
+
+    if variant.mount_edge == "side":
+        wing_gauge = manifold3d.Manifold.cube([SADDLE_REAR_WING_MM + 6.0, 12.5, 7.5], center=True).translate(
+            [-SADDLE_REAR_WING_MM / 2.0 + 1.0, y_exit_m, -23.05]
+        )
+    else:
+        wing_gauge = manifold3d.Manifold.cube([12.5, SADDLE_REAR_WING_MM + 6.0, 7.5], center=True).translate(
+            [0.0, -SADDLE_REAR_WING_MM / 2.0 + 1.0, -23.05]
+        )
+    wing_hit = float((full_mon ^ wing_gauge).volume())
+    if wing_hit > 1e-3:
+        raise RuntimeError(f"USB-C rear wing boolean interference in {variant.key}: {wing_hit:.4f} mm3")
 
     # Mirror across X_m = 0 for Left side variants (and verify optical vector in world space)
     if variant.side == "left":
@@ -1363,7 +1376,7 @@ def assemble_variant(variant: MountVariant, simp: SimpResult) -> Tuple[manifold3
     if cav_viol > 0:
         raise RuntimeError(f"Puck cavity intrusion in {variant.key}: {cav_viol} vertices")
 
-    # 6.4 x 6.4 x 29.5 mm rigid neck core + rear drop-in access check
+    # 12.5 x 9.8 mm unobstructed USB-C connector neck & cord checks in Cradle frame
     ux_c = math.cos(math.radians(simp.boot_deg))
     uy_c = math.sin(math.radians(simp.boot_deg))
     along_neck = vc[:, 0] * ux_c + vc[:, 1] * uy_c - BORE_R_MM
@@ -1372,26 +1385,15 @@ def assemble_variant(variant: MountVariant, simp: SimpResult) -> Tuple[manifold3
         np.sum(
             (along_neck > 0.5)
             & (along_neck < 29.5)
-            & (perp_neck < 3.2)
-            & (vc[:, 2] > 4.25)
-            & (vc[:, 2] < 10.55)
+            & (perp_neck < 6.25)
+            & (vc[:, 2] > 0.2)
+            & (vc[:, 2] < 10.0)
         )
     )
     if neck_viol > 0:
-        raise RuntimeError(f"Rigid 6x6x29 mm neck intrusion in {variant.key}: {neck_viol} vertices")
-    neck_rear_viol = int(
-        np.sum(
-            (along_neck > 5.0)
-            & (along_neck < 29.5)
-            & (perp_neck < 2.6)
-            & (vc[:, 2] > 0.2)
-            & (vc[:, 2] < 4.2)
-        )
-    )
-    if neck_rear_viol > 0:
-        raise RuntimeError(f"Neck rear drop-in access blocked in {variant.key}: {neck_rear_viol} vertices")
+        raise RuntimeError(f"Rigid neck + USB-C 12.5x9.8 mm tunnel intrusion in {variant.key}: {neck_viol} vertices")
 
-    # 4.6 x 4.4 mm braided cord corridor check along rear drop-in channel (between nibs)
+    # 12.5 x 8.5 mm unobstructed USB-C cord corridor vertex check
     ta, tb = simp.cord_pts[0], simp.cord_pts[1]
     tvx, tvy = tb[0] - ta[0], tb[1] - ta[1]
     tlen = math.hypot(tvx, tvy)
@@ -1401,15 +1403,15 @@ def assemble_variant(variant: MountVariant, simp: SimpResult) -> Tuple[manifold3
         t_perp = np.abs(-(vc[:, 0] - ta[0]) * tuy + (vc[:, 1] - ta[1]) * tux)
         cord_viol = int(
             np.sum(
-                (t_along > 1.0)
-                & (t_along < tlen - 4.5)
-                & (t_perp < 2.3)
-                & (vc[:, 2] > 1.6)
-                & (vc[:, 2] < 4.7)
+                (t_along > 0.5)
+                & (t_along < tlen - 0.5)
+                & (t_perp < 6.25)
+                & (vc[:, 2] > 0.2)
+                & (vc[:, 2] < 8.7)
             )
         )
         if cord_viol > 0:
-            raise RuntimeError(f"Rear cord channel intrusion in {variant.key}: {cord_viol} vertices")
+            raise RuntimeError(f"Rear cord USB-C channel intrusion in {variant.key}: {cord_viol} vertices")
 
     stats = {
         "key": variant.key,
@@ -1732,12 +1734,12 @@ def render_previews(
 
     cl_img = Image.new("RGB", (1100, 560), (242, 243, 246))
     cdraw = ImageDraw.Draw(cl_img)
-    cdraw.text((28, 18), "Front-Concealed, Rear Drop-In Routing: 6x6x29 mm Neck Pocket & Snap-In Cord Channel", fill=(26, 29, 36), font=title_font)
-    cdraw.text((28, 48), "59.25 mm bore | 7.4x30.5 mm rear neck pocket (0.90 mm front fascia) | 5.4x6.4 mm snap-in braided cord channel -> rear VHB exit rib", fill=(85, 92, 104), font=small_font)
+    cdraw.text((28, 18), "Front-Concealed, Oversized USB-C Pass-Through: 14.4x10.55 mm Neck & 14.0x9.4 mm Channel", fill=(26, 29, 36), font=title_font)
+    cdraw.text((28, 48), "59.25 mm bore | Flush contoured collar notch | 14.4x30.5x10.55 mm neck tunnel (1.00 mm fascia) | 14.0x9.4 mm cord trench", fill=(85, 92, 104), font=small_font)
     cl_img.paste(c_front, (28, 76))
     cl_img.paste(c_rear, (558, 76))
-    cdraw.text((28, 540 - 4), "Front: 165 deg top entry, solid concealed fascia over neck & cord", fill=(45, 50, 60), font=small_font)
-    cdraw.text((558, 540 - 4), "Rear: Drop-in 29 mm neck pocket, 5.4 mm cord trench + snap clips", fill=(45, 50, 60), font=small_font)
+    cdraw.text((28, 540 - 4), "Front: Flush contoured collar notch, 1.00 mm concealed fascia", fill=(45, 50, 60), font=small_font)
+    cdraw.text((558, 540 - 4), "Rear: 14.4x10.55 mm neck pocket & 14.0x9.4 mm unobstructed USB-C trench", fill=(45, 50, 60), font=small_font)
 
     closeup_path = os.path.join(PREVIEWS_DIR, "cradle_closeup.png")
     cl_img.save(closeup_path)
