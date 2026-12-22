@@ -29,7 +29,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [GTA VI WLED Lightbox](./src/GTA%20VI%20lightbox/design1-wled-lightbox/readme.md)
 
-<img src="./src/GTA%20VI%20lightbox/design1-wled-lightbox/thumbnail.png" width="480" alt="GTA VI lightbox 3D hero render">
+<img src="./src/GTA%20VI%20lightbox/design1-wled-lightbox/thumbnail.png" width="380" alt="GTA VI lightbox 3D studio render in stained and natural basswood"> <img src="./src/GTA%20VI%20lightbox/design1-wled-lightbox/thumbnail_schematic.png" width="380" alt="GTA VI lightbox dark technical elevation and layer stack schematic">
 
 * **What**: 300 x 300 mm square backlit shadow box. Clean faceplate with negative VI windows, relief palm tree layer, full neon adhesion plate, and a two layer foreground lockup traced from the official wordmark art.
 * **Process**: Laser cut, single 1/8 in stock (basswood) plus frosted acrylic diffuser and white/black acrylic faces.
@@ -48,7 +48,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [10in Rack 2U Dual LCD Tray](./src/10in-rack-2u-lcd/readme.md)
 
-<img src="./src/10in-rack-2u-lcd/thumbnail.png" width="480" alt="Dual LCD rack plate front view and bay section">
+<img src="./src/10in-rack-2u-lcd/thumbnail.png" width="380" alt="Dual LCD rack plate and curved Omega retainer clips studio render"> <img src="./src/10in-rack-2u-lcd/thumbnail_schematic.png" width="380" alt="Dual LCD rack plate front view and bay section schematic">
 
 * **What**: Rev 2 caliper measured 2U plate holding 2x 3.5in AIDA64/SmartCool LCDs (`86.24 x 56.14 x 7.80 mm` landscape) in smooth `87.60 x 57.50 mm` pockets (`+0.68 mm/side`) with a stepped `1.80 mm` front lip, `6.00 mm` center wall, widened `Z >= 2.60 mm` USB C notches on all walls, and shared flat printed curved Omega spring rear retaining bars (`2.60 mm` deep tenons, `0.50 mm` preload).
 * **Process**: 3D print face down (clips flat on `Z = 0`), PETG/ASA, zero supports.
@@ -60,7 +60,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [10in Rack LCD plus JetKVM Plates](./src/10in-rack-lcd-kvm/readme.md)
 
-<img src="./src/10in-rack-lcd-kvm/thumbnail_35.png" width="380" alt="LCD plus KVM plate for 3.5 inch screen"> <img src="./src/10in-rack-lcd-kvm/thumbnail_50.png" width="380" alt="LCD plus KVM plate for 5 inch screen">
+<img src="./src/10in-rack-lcd-kvm/thumbnail.png" width="380" alt="LCD plus JetKVM Mini 3.5in and 5.0in plates with Omega retainer clip studio render"> <img src="./src/10in-rack-lcd-kvm/thumbnail_schematic.png" width="380" alt="LCD plus JetKVM Mini 3.5in and 5.0in dark technical schematics">
 
 * **What**: 2U flip mountable plates pairing one LCD (3.5in Rev 2 caliper measured `86.24 x 56.14 x 7.80 mm` with stepped `1.80 mm` lip, `40 mm` chamfered USB C notches, and shared curved Omega spring retaining bar; or 5.0in unchanged) with one JetKVM Mini (`43.00 mm` pocket on 3.5in).
 * **Process**: 3D print face down (clips flat on `Z = 0`), PETG/ASA, zero supports.
@@ -72,7 +72,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [10in Rack 2U Dual LCD plus Dual JetKVM Plate](./src/10in-rack-2u-dual-lcd-kvm/readme.md)
 
-<img src="./src/10in-rack-2u-dual-lcd-kvm/thumbnail.png" width="480" alt="Dual vertical LCD and dual JetKVM Mini rack plate schematic">
+<img src="./src/10in-rack-2u-dual-lcd-kvm/thumbnail.png" width="380" alt="Dual vertical LCD and dual JetKVM Mini plates with Omega clips studio render"> <img src="./src/10in-rack-2u-dual-lcd-kvm/thumbnail_schematic.png" width="380" alt="Dual vertical LCD and dual JetKVM Mini rack plate schematic">
 
 * **What**: Rev 3 final `88.1 mm` 2U faceplate packing 2x caliper measured vertical 3.5in AIDA64/SmartCool LCDs (`56.14 x 86.24 x 7.80 mm`) with stepped `1.80 mm` front lips, `220.00 mm` rear tray width (`8.75 in` rails), `7.36 mm` center / `5.18 mm` divider gaps, widened `40.0 mm` cable notches on both long walls, and shared curved Omega spring rear retaining bars (`62.70 mm` span, `2.60 mm` tenons, `0.50 mm` active preload) flanked by 2x JetKVM Minis (`43.00 mm` pocket). Ships all 4 vent styles (`truss`, `Voronoi`, `Botanical`, `FluidWave`), clip STL, and test coupon STL.
 * **Process**: 3D print face down (clips flat on `Z = 0`), PETG/ASA, zero supports.
@@ -84,7 +84,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [10in Rack UM780XTX Tray](./src/10in-rack-um780xtx-tray/readme.md)
 
-<img src="./src/10in-rack-um780xtx-tray/thumbnail.png" width="480" alt="UM780XTX tray front view and side section">
+<img src="./src/10in-rack-um780xtx-tray/thumbnail.png" width="380" alt="UM780XTX 2U carrier tray studio render"> <img src="./src/10in-rack-um780xtx-tray/thumbnail_schematic.png" width="380" alt="UM780XTX tray front view and side section schematic">
 
 * **What**: 2U carrier tray for the Minisforum UM780XTX mini PC (130 x 61 x 127). Full face window with 3mm lip, louvered guide walls, rear end stops with open exhaust middle, floor vents, 4 keystone housings flanking the PC. Drop in, zero adhesive.
 * **Process**: 3D print floor-down, PETG/ASA. Supports only under the window lintel.
@@ -96,7 +96,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [10in Rack 1U ThinkPad USB-C Dock Gen 2 Tray](./src/10in-rack-thinkpad-dock-tray/readme.md)
 
-<img src="./src/10in-rack-thinkpad-dock-tray/thumbnail.png" width="480" alt="ThinkPad dock tray front view and side section">
+<img src="./src/10in-rack-thinkpad-dock-tray/thumbnail.png" width="380" alt="ThinkPad dock 1U carrier tray studio render"> <img src="./src/10in-rack-thinkpad-dock-tray/thumbnail_schematic.png" width="380" alt="ThinkPad dock tray front view and side section schematic">
 
 * **What**: 1U carrier tray for the ThinkPad USB-C Dock Gen 2 / 40AS (171 x 80 x 30.8). Full edge window with 3mm lip, walls below dock top for grab access, low rear lip that cables pass over, floor vents. Drop in, zero adhesive.
 * **Process**: 3D print floor-down, PETG/ASA. Supports only under the window lintel.
@@ -108,7 +108,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [10in Rack 1U ThinkPad USB-C Dock Gen 2 Faceplate](./src/10in-rack-thinkpad-dock-face/readme.md)
 
-<img src="./src/10in-rack-thinkpad-dock-face/thumbnail.png" width="480" alt="ThinkPad dock faceplate front view and mounting section">
+<img src="./src/10in-rack-thinkpad-dock-face/thumbnail.png" width="380" alt="ThinkPad dock 1U faceplate studio render"> <img src="./src/10in-rack-thinkpad-dock-face/thumbnail_schematic.png" width="380" alt="ThinkPad dock faceplate front view and mounting section schematic">
 
 * **What**: Flat 1U faceplate alternative for the same dock. Window with 3mm lip frames the dock edge while the dock rests on your existing shelf behind. Set `DOCK_BASE_Y_MM` to your shelf top before printing.
 * **Process**: 3D print flat, any rigid filament. Zero supports, fast job.
@@ -120,7 +120,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [10in Rack NICGIGA S25-0802TP Switch Tray](./src/10in-rack-s25-0802tp-tray/readme.md)
 
-<img src="./src/10in-rack-s25-0802tp-tray/thumbnail.png" width="480" alt="Switch tray front, section, and plan views">
+<img src="./src/10in-rack-s25-0802tp-tray/thumbnail.png" width="380" alt="NICGIGA S25-0802TP 1U switch tray studio render"> <img src="./src/10in-rack-s25-0802tp-tray/thumbnail_schematic.png" width="380" alt="Switch tray front, section, and plan views schematic">
 
 * **What**: 1U-flange carrier tray for the NICGIGA S25-0802TP switch (217.5 x 174.6 x 44.45). The full-height device protrudes ~6.4 into the empty U above; no side walls fit, so lateral hold comes from the window lips. Full-width rear lip, snug 2.5 rear play.
 * **Process**: 3D print floor-down, PETG/ASA. Supports only under the window lintel.
@@ -132,7 +132,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [Spool Bracket Set](./src/spool-brackets/readme.md)
 
-<img src="./src/spool-brackets/thumbnail.png" width="480" alt="Spool bracket variants and stopper collar render">
+<img src="./src/spool-brackets/thumbnail.png" width="380" alt="Spool bracket variants and stopper collar studio render"> <img src="./src/spool-brackets/thumbnail_schematic.png" width="380" alt="Spool bracket side elevation, face views, and collar schematic">
 
 * **What**: Support free cantilever brackets holding 3/4 in EMT conduit spool rods on the maker station. 4 pieces: center (through channel), left end, right end (4 mm stop walls), and an M4 clamped stopper collar.
 * **Process**: 3D print on side, zero supports, PETG/PLA+/ASA, 4 to 5 walls, 30 to 40 percent gyroid.
@@ -143,7 +143,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [Elegoo Neptune 3 Pro Reinforced Spool Holder](./src/elegoo-neptune-3-spool/readme.md)
 
-<img src="./src/elegoo-neptune-3-spool/thumbnail.png" width="420" alt="Elegoo Neptune 3 Pro reinforced spool holder trio render">
+<img src="./src/elegoo-neptune-3-spool/thumbnail.png" width="380" alt="Elegoo Neptune 3 Pro reinforced spool holder trio studio render"> <img src="./src/elegoo-neptune-3-spool/thumbnail_schematic.png" width="380" alt="Elegoo Neptune 3 Pro reinforced spool holder axial cutaway and variant schematic">
 
 * **What**: Strengthened parametric remix of `Spool_holder_EN3P.stl` preserving exact bit for bit stock threads (`0.0000 mm` delta) while fixing both weak points: `5.00 mm` end plate (up from `2.10 mm`) with an `R5.0` concave root fillet, plus dual tapered `ID 19.0 mm` internal sleeves reinforcing both the flange root (`5.50 mm` wall) and threaded mounting stub (`4.44 mm` root wall, over `3x` stock). Ships in `0%` Classical Solid, `50%` Aerospace Topo, and `80%` Biomimetic Exo Frame variants.
 * **Process**: 3D print upright on `Z = 0`, PETG/ASA, zero supports (`0.01%` custom overhangs), `0.16 mm` layers for crisp threads, `5` walls, `30%` gyroid.
@@ -154,7 +154,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [8ft Maker Station](./src/8ft-maker-station/readme.md)
 
-<img src="./src/8ft-maker-station/thumbnail.png" width="480" alt="8ft maker station workbench render">
+<img src="./src/8ft-maker-station/thumbnail.png" width="380" alt="8ft maker station workbench studio render in pine and birch plywood"> <img src="./src/8ft-maker-station/thumbnail_schematic.png" width="380" alt="8ft maker station elevation, side section, and plywood rip plan schematic">
 
 * **What**: 96 x 30 x 78.75 in multi tier workstation for bed slinger printers plus a soldering bay. Short ways 2x4 bents, zero collision framing, flush capped upper tier, dual tier spool rod cradles above gantry height, bottom slat deck.
 * **Process**: Carpentry. 17 boards of 2x4, one sheet of 3/4 in plywood (zero waste rip), construction screws.
@@ -164,6 +164,8 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 * **Exports**: [`cad/exports/`](./src/8ft-maker-station/cad/exports) (`MakerStation.step`, lumber/plywood/rods STLs)
 
 ### [BIC Lighter Case NOLA Remix](./src/bic-lighter-case/readme.md)
+
+<img src="./src/bic-lighter-case/thumbnail.png" width="380" alt="BIC Lighter Case NOLA remix studio render in matte charcoal and brass"> <img src="./src/bic-lighter-case/thumbnail_schematic.png" width="380" alt="BIC Lighter Case NOLA elevations, cutaway, and oval plan schematic">
 
 * **What**: Thickened (+1.00 mm walls and floor) BIC lighter sleeve preserving the sculpted `+Y` fleur de lis while wrapping chiseled ridge "NOLA" lettering onto the curved `-Y` wall, complete with a 10.0 mm / 12.2 mm beveled bottom finger ejection hole.
 * **Process**: 3D print upright on bottom rim, zero supports, PLA+/PETG/ASA, 0.12 to 0.16 mm layers, 3 walls, 15% to 20% gyroid.
@@ -175,7 +177,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 ### [ThinkVision T24i Qi2 Mounts](./src/thinkvision-qi2-mount/readme.md)
 
-<img src="./src/thinkvision-qi2-mount/thumbnail.png" width="480" alt="ThinkVision T24i Qi2 mount family hero studio render">
+<img src="./src/thinkvision-qi2-mount/thumbnail.png" width="380" alt="ThinkVision T24i Qi2 mount family Cycles studio render"> <img src="./src/thinkvision-qi2-mount/thumbnail_schematic.png" width="380" alt="ThinkVision T24i Qi2 cradle, USB-C channel section, and yaw plan schematic">
 
 * **What**: 18 variant SIMP topology optimized (Alien Meter 60%) wireless charger mount family for the ESR Qi2 puck (`58.75 x 8.50 mm` with `6 x 6 x 29 mm` rigid neck and `6.2 x 11.0 x 42.0 mm` USB C plug) on a 2x2 ThinkVision T24i array (`16.5 mm` bezel, `2.0 mm` frame). Open `195 deg` C cradle (`59.25 mm` bore), `0.15 mm` recessed zero gap retention bevel, compliant flex tips, flush contoured `14.40 x 10.55 mm` USB C plug feed window (`r = 30.5 to 50.0 mm`, `1.00 mm` solid front fascia, zero overhanging lip spikes) stepping down to a `7.40 mm` rigid neck tail pocket and sleek `5.40 x 6.40 mm` vaulted braided cord channel with staggered `0.75 mm` snap in retention detents along the arm and rear VHB wing, and 3 axis zero roll optical compensation across 5 styles (`0 deg` and `21.8 deg` pitched monitors at `12.0 deg` yaw, centered top saddle, plus `45.0 deg` inward yaw side mounts targeting centered Zoom landscape selfie framing at `32 in` / `813 mm` viewer distance).
 * **Process**: 3D print flat as exported (Side mounts Cradle Back Down, Top mounts Face Down, `27.1 to 47.4 cm2` bed contact), PETG/ASA, 4 walls, 25% gyroid, tree supports touching buildplate only (block supports inside rear cord channel).
@@ -192,7 +194,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 │   ├── GTA VI lightbox/    # design1 WLED lightbox (built) + design2 statue (planned)
 │   ├── 10in-rack-2u-lcd/   # Dual 3.5 in LCD tray
 │   ├── 10in-rack-lcd-kvm/  # LCD plus JetKVM Mini plates, 3.5 and 5.0 variants
-│   ├── 10in-rack-2u-dual-lcd-kvm/  # Dual vertical 3.5 in LCD + dual JetKVM Mini (86.9 mm, aero truss)
+│   ├── 10in-rack-2u-dual-lcd-kvm/  # Dual vertical 3.5 in LCD + dual JetKVM Mini (88.1 mm, 4 vent styles + Omega clip)
 │   ├── 10in-rack-um780xtx-tray/  # 2U Minisforum UM780XTX carrier tray
 │   ├── 10in-rack-thinkpad-dock-tray/  # 1U ThinkPad dock carrier tray
 │   ├── 10in-rack-thinkpad-dock-face/  # 1U ThinkPad dock faceplate
@@ -202,6 +204,7 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 │   ├── 8ft-maker-station/  # Lumber workbench + cut list
 │   ├── bic-lighter-case/   # NOLA embossed BIC lighter sleeve remix
 │   ├── thinkvision-qi2-mount/  # SIMP topology optimized ESR Qi2 monitor mounts
+│   ├── wall-art-f1-relief/ # Parametric slat wall relief intake notes (planned)
 │   └── live/               # Consolidated live FreeCAD scripts (path mirror naming)
 ├── tests/                  # Bounds and fit checks (python tests/test_tree_bounds.py)
 ├── project_details/        # Changelog, playbooks, proof assets (mostly local only)
@@ -212,7 +215,8 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 ## Tooling
 
 * FreeCAD 1.1 (`freecadcmd.exe`) builds every `.py` model and regenerates `exports/`.
-* Blender 4.5 headless renders catalog thumbnails from STL sets.
+* Blender 4.5 headless (`project_details/playbooks/render_studio_hero.py`) renders photorealistic Cycles studio hero thumbnails from STL sets.
+* Edge headless (`project_details/playbooks/svg_to_png.py`) rasterizes dark orthographic `preview.svg` schematics into `thumbnail_schematic.png`.
 * OpenSCAD twins exist for spool brackets and the workbench where noted.
 * Python 3.11+ with Pillow/numpy for previews and tests.
 

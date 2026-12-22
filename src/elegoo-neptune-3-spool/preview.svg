@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="650" viewBox="0 0 700 650">
+  <rect width="700" height="650" fill="#0a0a0c"/>
+  <text x="24" y="32" font-family="monospace" font-size="15" fill="#fff">AXIAL CUTAWAY SECTION (Reinforced Sleeves &amp; Root Fillet)</text>
+    <line x1="120.0" y1="406.8" x2="120.0" y2="58.7" stroke="#555" stroke-width="1" stroke-dasharray="6 4"/>
+    <polygon points="92.0,395.0 56.0,395.0 53.6,392.6 53.6,382.6 56.0,380.2 61.0,380.2 71.3,375.8 75.8,365.5 75.8,116.2 72.9,105.9 72.9,102.9 77.2,99.4 73.1,95.9 77.2,92.3 73.1,88.8 77.2,85.2 73.1,81.7 77.2,78.2 75.2,73.4 92.0,73.4 92.0,123.6 83.1,147.2 83.1,330.1 92.0,359.6" fill="#1b2433" stroke="#63b3ed" stroke-width="1.3"/>
+    <polygon points="92.0,395.0 83.1,395.0 83.1,330.1 92.0,359.6" fill="#c7a15c" fill-opacity="0.32" stroke="#c7a15c" stroke-width="0.9"/>
+    <polygon points="92.0,123.6 83.1,147.2 83.1,73.4 92.0,73.4" fill="#c7a15c" fill-opacity="0.32" stroke="#c7a15c" stroke-width="0.9"/>
+    <polygon points="148.0,395.0 184.0,395.0 186.4,392.6 186.4,382.6 184.0,380.2 179.0,380.2 168.7,375.8 164.2,365.5 164.2,116.2 167.1,105.9 167.1,102.9 162.8,99.4 166.9,95.9 162.8,92.3 166.9,88.8 162.8,85.2 166.9,81.7 162.8,78.2 164.8,73.4 148.0,73.4 148.0,123.6 156.9,147.2 156.9,330.1 148.0,359.6" fill="#1b2433" stroke="#63b3ed" stroke-width="1.3"/>
+    <polygon points="148.0,395.0 156.9,395.0 156.9,330.1 148.0,359.6" fill="#c7a15c" fill-opacity="0.32" stroke="#c7a15c" stroke-width="0.9"/>
+    <polygon points="148.0,123.6 156.9,147.2 156.9,73.4 148.0,73.4" fill="#c7a15c" fill-opacity="0.32" stroke="#c7a15c" stroke-width="0.9"/>
+    <text x="192.0" y="91.1" font-family="monospace" font-size="9.5" fill="#ff2fb3">Stock thread Z=99..109</text>
+    <text x="192.0" y="135.4" font-family="monospace" font-size="9.5" fill="#c7a15c">4.44 mm root wall (3x)</text>
+    <text x="192.0" y="235.7" font-family="monospace" font-size="9.5" fill="#68d391">ID 25.0 -&gt; OD 30.0</text>
+    <text x="192.0" y="350.8" font-family="monospace" font-size="9.5" fill="#c7a15c">ID 19.0 sleeve (5.5w)</text>
+    <text x="192.0" y="389.1" font-family="monospace" font-size="9.5" fill="#ddd">5.0 mm flange + R5</text>
+    <text x="120.0" y="413.0" font-family="monospace" font-size="10" fill="#aaa" text-anchor="middle">H = 109.002 mm | OD 45.0</text>
+  <text x="355" y="76" font-family="monospace" font-size="15" fill="#fff">ALIEN METER VARIANTS</text>
+    <rect x="362.1" y="383.2" width="105.8" height="11.8" rx="2" fill="#171b24" stroke="#63b3ed" stroke-width="1.3"/>
+    <rect x="379.8" y="162.3" width="70.5" height="220.9" fill="#171b24" stroke="#63b3ed" stroke-width="1.3"/>
+    <rect x="378.6" y="138.8" width="72.9" height="23.5" fill="#1e2430" stroke="#63b3ed" stroke-width="1.3"/>
+    <text x="415.0" y="413.0" font-family="monospace" font-size="10.5" fill="#63b3ed" text-anchor="middle">0% Solid</text>
+    <text x="415.0" y="427.0" font-family="monospace" font-size="9.5" fill="#aaa" text-anchor="middle">FS 3.60</text>
+    <rect x="474.1" y="383.2" width="105.8" height="11.8" rx="2" fill="#171b24" stroke="#4fd1c5" stroke-width="1.3"/>
+    <rect x="491.8" y="162.3" width="70.5" height="220.9" fill="#171b24" stroke="#4fd1c5" stroke-width="1.3"/>
+    <rect x="490.6" y="138.8" width="72.9" height="23.5" fill="#1e2430" stroke="#4fd1c5" stroke-width="1.3"/>
+    <polygon points="510.6,289.2 520.4,305.7 510.6,322.1 500.7,305.7" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <polygon points="543.5,289.2 553.3,305.7 543.5,322.1 533.6,305.7" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <polygon points="510.6,223.5 520.4,239.9 510.6,256.4 500.7,239.9" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <polygon points="543.5,223.5 553.3,239.9 543.5,256.4 533.6,239.9" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <text x="527.0" y="413.0" font-family="monospace" font-size="10.5" fill="#4fd1c5" text-anchor="middle">50% Aero</text>
+    <text x="527.0" y="427.0" font-family="monospace" font-size="9.5" fill="#aaa" text-anchor="middle">FS 1.63</text>
+    <rect x="586.1" y="383.2" width="105.8" height="11.8" rx="2" fill="#171b24" stroke="#c084fc" stroke-width="1.3"/>
+    <rect x="603.8" y="162.3" width="70.5" height="220.9" fill="#171b24" stroke="#c084fc" stroke-width="1.3"/>
+    <rect x="602.6" y="138.8" width="72.9" height="23.5" fill="#1e2430" stroke="#c084fc" stroke-width="1.3"/>
+    <polygon points="619.0,314.6 627.0,326.9 619.0,339.1 611.0,326.9" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="639.0,314.6 647.0,326.9 639.0,339.1 631.0,326.9" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="659.0,314.6 667.0,326.9 659.0,339.1 651.0,326.9" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="627.2,279.4 635.2,291.6 627.2,303.8 619.3,291.6" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="650.8,279.4 658.7,291.6 650.8,303.8 642.8,291.6" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="619.0,244.1 627.0,256.4 619.0,268.6 611.0,256.4" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="639.0,244.1 647.0,256.4 639.0,268.6 631.0,256.4" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="659.0,244.1 667.0,256.4 659.0,268.6 651.0,256.4" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="627.2,208.9 635.2,221.1 627.2,233.3 619.3,221.1" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <polygon points="650.8,208.9 658.7,221.1 650.8,233.3 642.8,221.1" fill="#0a0a0c" stroke="#c084fc" stroke-width="1"/>
+    <text x="639.0" y="413.0" font-family="monospace" font-size="10.5" fill="#c084fc" text-anchor="middle">80% Alien</text>
+    <text x="639.0" y="427.0" font-family="monospace" font-size="9.5" fill="#aaa" text-anchor="middle">FS 1.02</text>
+  <text x="24" y="468" font-family="monospace" font-size="15" fill="#fff">BOTTOM FLANGE PLAN (Z=0 Bed Contact Face)</text>
+    <circle cx="125.0" cy="558.0" r="59.6" fill="#171b24" stroke="#4fd1c5" stroke-width="1.5"/>
+    <circle cx="175.3" cy="558.0" r="6.4" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <circle cx="150.2" cy="601.6" r="6.4" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <circle cx="99.8" cy="601.6" r="6.4" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <circle cx="74.7" cy="558.0" r="6.4" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <circle cx="99.8" cy="514.4" r="6.4" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <circle cx="150.2" cy="514.4" r="6.4" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1"/>
+    <circle cx="125.0" cy="558.0" r="39.8" fill="none" stroke="#63b3ed" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <circle cx="125.0" cy="558.0" r="25.2" fill="#0a0a0c" stroke="#c7a15c" stroke-width="1.4"/>
+    <text x="125.0" y="562.0" font-family="monospace" font-size="10" fill="#c7a15c" text-anchor="middle">ID 19</text>
+    <text x="202.6" y="548.0" font-family="monospace" font-size="10.5" fill="#ddd">Flange OD 45.0 mm (5.0 mm thick)</text>
+    <text x="202.6" y="566.0" font-family="monospace" font-size="10" fill="#4fd1c5">6x rounded sector cutouts (50% / 80%)</text>
+    <text x="202.6" y="584.0" font-family="monospace" font-size="10" fill="#aaa">Upright print Z=0 | 0.01% custom overhang</text>
+</svg>

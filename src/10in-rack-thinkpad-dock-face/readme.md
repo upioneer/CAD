@@ -1,6 +1,6 @@
 # 10in Rack 1U ThinkPad USB-C Dock Gen 2 Faceplate
 
-<img src="./thumbnail.png" width="520" alt="10in Rack 1U ThinkPad USB-C Dock Gen 2 Faceplate schematic">
+<img src="./thumbnail.png" width="380" alt="10in Rack 1U ThinkPad USB-C Dock Gen 2 Faceplate studio render"> <img src="./thumbnail_schematic.png" width="380" alt="10in Rack 1U ThinkPad USB-C Dock Gen 2 Faceplate schematic">
 
 * Parametric FDM-printable flat 1U faceplate for 10in mini racks. Frames the ThinkPad USB-C Dock Gen 2 / 40AS front edge (171 x 30.8mm face, spec-derived) while the dock itself rests on your existing shelf/tray behind the plate.
 * Light/fast alternative to the [full tray](../10in-rack-thinkpad-dock-tray/readme.md): one flat print, zero supports. Pick the tray when you want full capture, the faceplate when you already have a shelf and want the quick job.

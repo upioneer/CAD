@@ -2,7 +2,7 @@
 
 High-strength, support-free 3D printable cantilever brackets engineered to support modular 3/4-inch EMT steel conduit filament spool rods on the 8ft Maker Station.
 
-<img src="./thumbnail.png" width="520" alt="Modular 3D Printable Spool Brackets and Stopper Collars render">
+<img src="./thumbnail.png" width="380" alt="Modular 3D Printable Spool Brackets and Stopper Collars studio render"> <img src="./thumbnail_schematic.png" width="380" alt="Modular 3D Printable Spool Brackets side elevation, variants, and collar schematic">
 
 ## Workflow Separation
 

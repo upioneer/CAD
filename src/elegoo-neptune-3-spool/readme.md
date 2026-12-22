@@ -1,6 +1,6 @@
 # Elegoo Neptune 3 Pro Reinforced Spool Holder Remix
 
-<img src="./thumbnail.png" width="520" alt="Elegoo Neptune 3 Pro reinforced spool holder trio render: 0 percent Solid, 50 percent Aerospace, and 80 percent Biomimetic">
+<img src="./thumbnail.png" width="380" alt="Elegoo Neptune 3 Pro reinforced spool holder trio studio render"> <img src="./thumbnail_schematic.png" width="380" alt="Elegoo Neptune 3 Pro reinforced spool holder cutaway and variant schematic">
 
 * Reinforced parametric remix of the stock `Spool_holder_EN3P.stl` built with Python and `manifold3d`, preserving the exact bit for bit stock Elegoo Neptune 3 Pro external threads while strengthening both failure points.
 * **End plate failure fix**: Thickened the snapped flange from `2.10 mm` to **`5.00 mm`** (`OD 45.0 mm`, `0.80 mm` outer chamfers), added a smooth **`R = 5.00 mm` concave root fillet** eliminating the sharp `90°` stress riser, and added a tapered internal sleeve (`ID 19.0 mm`, `5.50 mm` root wall through `Z = 0..12.0 mm` tapering back to stock `ID 25.0 mm` at `Z = 22.0 mm`).

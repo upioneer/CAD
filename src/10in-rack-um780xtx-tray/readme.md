@@ -1,6 +1,6 @@
 # 10in Rack 2U Minisforum UM780XTX Tray
 
-<img src="./thumbnail.png" width="520" alt="10in Rack 2U Minisforum UM780XTX Tray schematic">
+<img src="./thumbnail.png" width="380" alt="10in Rack 2U Minisforum UM780XTX Tray studio render"> <img src="./thumbnail_schematic.png" width="380" alt="10in Rack 2U Minisforum UM780XTX Tray schematic">
 
 * Parametric FDM-printable 2U carrier tray for 10in mini racks. Holds a Minisforum UM780XTX mini PC (130 x 61 x 127mm, spec-derived) with no fasteners, no adhesion, no assembly.
 * Full tray (floor pan + front fascia + low louvered side walls + rear end stops + 4 keystone housings) replaces the earlier fascia-only concept; the tray owns retention on all six sides.

@@ -2,7 +2,7 @@
 
 Parametric STL remix of the fleur de lis BIC lighter sleeve keeping the original sculpted fleur de lis intact on the back face and replacing the front emblem with matching sculpted chiseled ridge "NOLA" lettering wrapped cleanly onto the curved oval wall. Reinforced with +1.0 mm thicker walls and floor, chamfered rims, and a larger smoothly beveled bottom finger ejection hole.
 
-<img src="./previews/hero_comparison.png" width="760" alt="BIC Lighter Case NOLA 5 View Hero Comparison">
+<img src="./thumbnail.png" width="380" alt="BIC Lighter Case NOLA remix studio render in matte charcoal and brass"> <img src="./thumbnail_schematic.png" width="380" alt="BIC Lighter Case NOLA elevations, cutaway, and oval plan schematic">
 
 ## Model Overview
 

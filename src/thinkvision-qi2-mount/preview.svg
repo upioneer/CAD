@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="690" viewBox="0 0 700 690">
+  <rect width="700" height="690" fill="#0a0a0c"/>
+  <text x="24" y="32" font-family="monospace" font-size="15" fill="#fff">FRONT ELEVATION (C-cradle, SIMP arm, T24i saddle)</text>
+    <path d="M 103.3,152.9 L 102.6,160.8 L 102.6,168.6 L 103.2,176.5 L 104.6,184.2 L 106.5,191.8 L 109.1,199.3 L 112.3,206.4 L 116.2,213.3 L 120.5,219.8 L 125.5,226.0 L 130.9,231.7 L 136.8,236.9 L 143.1,241.5 L 149.8,245.7 L 156.8,249.2 L 164.1,252.2 L 171.7,254.5 L 179.3,256.1 L 187.1,257.1 L 195.0,257.5 L 202.9,257.1 L 210.7,256.1 L 218.3,254.5 L 225.9,252.2 L 233.2,249.2 L 240.2,245.7 L 246.9,241.5 L 253.2,236.9 L 259.1,231.7 L 264.5,226.0 L 269.5,219.8 L 273.8,213.3 L 277.7,206.4 L 280.9,199.3 L 283.5,191.8 L 285.4,184.2 L 286.8,176.5 L 287.4,168.6 L 287.4,160.8 L 286.7,152.9" fill="none" stroke="#4a6fa5" stroke-width="2"/>
+    <path d="M 114.2,154.4 L 113.6,161.3 L 113.6,168.2 L 114.2,175.1 L 115.3,181.9 L 117.0,188.6 L 119.3,195.2 L 122.2,201.5 L 125.5,207.6 L 129.4,213.3 L 133.7,218.7 L 138.5,223.7 L 143.7,228.3 L 149.3,232.4 L 155.2,236.1 L 161.4,239.2 L 167.8,241.8 L 174.4,243.8 L 181.2,245.3 L 188.1,246.2 L 195.0,246.5 L 201.9,246.2 L 208.8,245.3 L 215.6,243.8 L 222.2,241.8 L 228.6,239.2 L 234.8,236.1 L 240.7,232.4 L 246.3,228.3 L 251.5,223.7 L 256.3,218.7 L 260.6,213.3 L 264.5,207.6 L 267.8,201.5 L 270.7,195.2 L 273.0,188.6 L 274.7,181.9 L 275.8,175.1 L 276.4,168.2 L 276.4,161.3 L 275.8,154.4" fill="none" stroke="#68d391" stroke-width="1.3"/>
+    <circle cx="195.0" cy="165.0" r="80.8" fill="#12325a" fill-opacity="0.45" stroke="#63b3ed" stroke-width="1" stroke-dasharray="5 3"/>
+    <circle cx="195.0" cy="165.0" r="24.8" fill="#0a0a0c" stroke="#8892a4" stroke-width="1"/>
+    <polygon points="282.0,126.5 437.0,104.5 437.0,225.5 282.0,214.5" fill="#171b24" stroke="#5a6578" stroke-width="1.5"/>
+    <polygon points="304.0,140.2 371.0,126.5 353.5,176.0" fill="#0a0a0c" stroke="#3c4658" stroke-width="1"/>
+    <polygon points="393.0,134.8 420.5,123.8 420.5,200.8 376.5,181.5" fill="#0a0a0c" stroke="#3c4658" stroke-width="1"/>
+    <rect x="68.1" y="185.4" width="56.1" height="39.6" rx="2" fill="none" stroke="#ff2fb3" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <rect x="437.0" y="52.2" width="20.6" height="225.5" fill="#1e2430" stroke="#c7a15c" stroke-width="1.4"/>
+    <text x="195.0" y="168.0" font-family="monospace" font-size="10" fill="#cfe3ff" text-anchor="middle">O59.25</text>
+    <text x="195.0" y="275.5" font-family="monospace" font-size="10" fill="#ddd" text-anchor="middle">195 deg open C-cradle | O18 vent</text>
+    <text x="451.0" y="88.0" font-family="monospace" font-size="10" fill="#c7a15c">82 mm</text>
+    <text x="451.0" y="126.5" font-family="monospace" font-size="10" fill="#c7a15c">T24i</text>
+    <text x="451.0" y="165.0" font-family="monospace" font-size="10" fill="#c7a15c">saddle</text>
+    <text x="62.6" y="172.2" font-family="monospace" font-size="10" fill="#ff2fb3" text-anchor="middle">14.4 feed</text>
+    <text x="359.5" y="264.0" font-family="monospace" font-size="10" fill="#68d391" text-anchor="middle">SIMP truss (Alien 60%)</text>
+  <text x="24" y="318" font-family="monospace" font-size="15" fill="#fff">CABLE CHANNEL SECTION (USB-C feed -&gt; neck -&gt; vaulted cord)</text>
+    <rect x="44.0" y="376.1" width="608.0" height="43.9" fill="#1a1f29" stroke="#5a6578" stroke-width="1"/>
+    <rect x="59.2" y="375.5" width="223.2" height="32.3" fill="#12325a" stroke="#63b3ed" stroke-width="1.2"/>
+    <line x1="59.2" y1="376.1" x2="282.4" y2="376.1" stroke="#ff2fb3" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <rect x="287.2" y="379.9" width="136.8" height="40.1" fill="#0a0a0c" stroke="#ff2fb3" stroke-width="1.4"/>
+    <rect x="424.0" y="379.9" width="83.6" height="40.1" fill="#0a0a0c" stroke="#c7a15c" stroke-width="1.2"/>
+    <rect x="507.6" y="395.6" width="144.4" height="24.3" fill="#0a0a0c" stroke="#68d391" stroke-width="1.2"/>
+    <text x="169.4" y="395.6" font-family="monospace" font-size="10" fill="#cfe3ff" text-anchor="middle">ESR Qi2 puck</text>
+    <text x="355.6" y="404.2" font-family="monospace" font-size="9.5" fill="#ff2fb3" text-anchor="middle">14.4x10.55</text>
+    <text x="465.8" y="404.2" font-family="monospace" font-size="9" fill="#c7a15c" text-anchor="middle">7.4</text>
+    <text x="579.8" y="412.5" font-family="monospace" font-size="9" fill="#68d391" text-anchor="middle">5.4x6.4</text>
+    <text x="355.6" y="368.1" font-family="monospace" font-size="10" fill="#ddd" text-anchor="middle">1.00 mm fascia (5 layers)</text>
+    <text x="44.0" y="437.9" font-family="monospace" font-size="10" fill="#aaa">0.15 mm recessed lip | 3.20 backplate | 0.75 mm cord detents</text>
+  <text x="24" y="486" font-family="monospace" font-size="15" fill="#fff">PLAN (3-axis zero-roll optical yaw family, 18 STLs)</text>
+    <rect x="77.0" y="588.0" width="84" height="16" fill="#171b24" stroke="#5a6578" stroke-width="1"/>
+    <rect x="141.0" y="584.0" width="24" height="24" fill="none" stroke="#c7a15c" stroke-width="1.4"/>
+    <line x1="139.4" y1="561.7" x2="174.6" y2="554.3" stroke="#63b3ed" stroke-width="4" stroke-linecap="round"/>
+    <line x1="157.0" y1="558.0" x2="149.9" y2="524.7" stroke="#63b3ed" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="127.0" y="626.0" font-family="monospace" font-size="10.5" fill="#fff" text-anchor="middle">Style 1/2 Side</text>
+    <text x="127.0" y="641.0" font-family="monospace" font-size="9.5" fill="#63b3ed" text-anchor="middle">yaw 12 deg | 0 / 11 deg down</text>
+    <rect x="297.0" y="588.0" width="84" height="16" fill="#171b24" stroke="#5a6578" stroke-width="1"/>
+    <rect x="361.0" y="584.0" width="24" height="24" fill="none" stroke="#c7a15c" stroke-width="1.4"/>
+    <line x1="359.0" y1="558.0" x2="395.0" y2="558.0" stroke="#68d391" stroke-width="4" stroke-linecap="round"/>
+    <line x1="377.0" y1="558.0" x2="377.0" y2="524.0" stroke="#68d391" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="347.0" y="626.0" font-family="monospace" font-size="10.5" fill="#fff" text-anchor="middle">Style 3 Top</text>
+    <text x="347.0" y="641.0" font-family="monospace" font-size="9.5" fill="#68d391" text-anchor="middle">yaw 0 deg | 11 deg down</text>
+    <rect x="517.0" y="588.0" width="84" height="16" fill="#171b24" stroke="#5a6578" stroke-width="1"/>
+    <rect x="581.0" y="584.0" width="24" height="24" fill="none" stroke="#c7a15c" stroke-width="1.4"/>
+    <line x1="584.3" y1="570.7" x2="609.7" y2="545.3" stroke="#ff2fb3" stroke-width="4" stroke-linecap="round"/>
+    <line x1="597.0" y1="558.0" x2="573.0" y2="534.0" stroke="#ff2fb3" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="567.0" y="626.0" font-family="monospace" font-size="10.5" fill="#fff" text-anchor="middle">Style 4/5 Zoom</text>
+    <text x="567.0" y="641.0" font-family="monospace" font-size="9.5" fill="#ff2fb3" text-anchor="middle">yaw 45 deg | 0 / 11 deg down</text>
+    <text x="339.0" y="670.0" font-family="monospace" font-size="10" fill="#bbb" text-anchor="middle">T24i Bezel U-Saddle: 17.5 mm ID (16.5 bezel + 1.0 VHB) | 1.8 lip | 18 rear wing</text>
+</svg>

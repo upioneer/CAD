@@ -1,7 +1,8 @@
 # 10in Rack 2U LCD + JetKVM Mini Console Plate
 
-<img src="./thumbnail_35.png" width="520" alt="10in Rack 2U 3.5in LCD and JetKVM Mini Rev 2 schematic">
-<img src="./thumbnail_50.png" width="520" alt="10in Rack 2U 5.0in LCD and JetKVM Mini schematic">
+<img src="./thumbnail.png" width="380" alt="10in Rack 2U LCD and JetKVM Mini plates studio render"> <img src="./thumbnail_schematic.png" width="380" alt="10in Rack 2U 3.5in and 5.0in LCD plus JetKVM Mini schematics">
+
+Individual full height schematics preserved: [`thumbnail_35.png`](./thumbnail_35.png) and [`thumbnail_50.png`](./thumbnail_50.png).
 
 * Parametric FDM printable 2U faceplate pairing 1x USB LCD with 1x JetKVM Mini (`42 x 42 x 22.9 mm`).
 * Two variants from one script: `RACK_SCREEN=3.5` (default, Rev 2 caliper measured `86.24 x 56.14 x 7.80 mm` LCD) or `RACK_SCREEN=5.0` (`122 x 78 x 10 mm` LCD, unchanged).

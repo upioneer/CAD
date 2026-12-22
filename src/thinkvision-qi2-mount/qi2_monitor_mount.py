@@ -1820,34 +1820,36 @@ def _jet_colormap(val: np.ndarray) -> np.ndarray:
 def render_previews(
     solids: Dict[str, manifold3d.Manifold],
     simp_cache: Dict[str, SimpResult],
+    write_thumb: bool = False,
 ) -> None:
     os.makedirs(PREVIEWS_DIR, exist_ok=True)
     title_font = ImageFont.truetype(os.path.join(WIN_FONTS, "arialbd.ttf"), 24)
     sub_font = ImageFont.truetype(os.path.join(WIN_FONTS, "arialbd.ttf"), 17)
     small_font = ImageFont.truetype(os.path.join(WIN_FONTS, "arial.ttf"), 14)
 
-    # 1. Catalog Square Thumbnail (640x640, #e9e9ec studio, 4 styles showcasing C-cradles, 45-deg Zoom & SIMP ribs)
-    s1 = solids["qi2_side_0deg_right_portrait"].rotate([0.0, 0.0, 155.0]).translate([-96.0, 74.0, 0.0])
-    s2 = solids["qi2_side_21p8deg_right_portrait"].rotate([0.0, 0.0, 155.0]).translate([82.0, 74.0, 0.0])
-    s3_up = solids["qi2_top_21p8deg_landscape"].rotate([180.0, 0.0, 0.0])
-    s3_bb = s3_up.bounding_box()
-    s3 = s3_up.translate([0.0, 0.0, -s3_bb[2]]).rotate([0.0, 0.0, 18.0]).translate([-92.0, -78.0, 0.0])
-    s4 = solids["qi2_side_0deg_yaw45_right_landscape"].rotate([0.0, 0.0, 155.0]).translate([82.0, -74.0, 0.0])
-    hero_asm = s1 + s2 + s3 + s4
-    thumb = rasterize_studio(
-        hero_asm,
-        azim_deg=-26.0,
-        elev_deg=38.0,
-        width_px=640,
-        height_px=640,
-        ssaa=2,
-        base_rgb=(46, 49, 54),
-        bg_rgb=(233, 233, 236),
-        drop_shadow=True,
-    )
-    thumb_path = os.path.join(HERE, "thumbnail.png")
-    thumb.save(thumb_path)
-    print(f"Saved catalog thumbnail: {thumb_path}")
+    # 1. Optional software catalog thumbnail (preserve Blender Cycles thumbnail.png by default)
+    if write_thumb:
+        s1 = solids["qi2_side_0deg_right_portrait"].rotate([0.0, 0.0, 155.0]).translate([-96.0, 74.0, 0.0])
+        s2 = solids["qi2_side_21p8deg_right_portrait"].rotate([0.0, 0.0, 155.0]).translate([82.0, 74.0, 0.0])
+        s3_up = solids["qi2_top_21p8deg_landscape"].rotate([180.0, 0.0, 0.0])
+        s3_bb = s3_up.bounding_box()
+        s3 = s3_up.translate([0.0, 0.0, -s3_bb[2]]).rotate([0.0, 0.0, 18.0]).translate([-92.0, -78.0, 0.0])
+        s4 = solids["qi2_side_0deg_yaw45_right_landscape"].rotate([0.0, 0.0, 155.0]).translate([82.0, -74.0, 0.0])
+        hero_asm = s1 + s2 + s3 + s4
+        thumb = rasterize_studio(
+            hero_asm,
+            azim_deg=-26.0,
+            elev_deg=38.0,
+            width_px=640,
+            height_px=640,
+            ssaa=2,
+            base_rgb=(46, 49, 54),
+            bg_rgb=(233, 233, 236),
+            drop_shadow=True,
+        )
+        thumb_path = os.path.join(HERE, "thumbnail.png")
+        thumb.save(thumb_path)
+        print(f"Saved software catalog thumbnail: {thumb_path}")
 
     # 2. SIMP Density & Von Mises FEA Heatmap Sheet (4 columns)
     keys = ["side_portrait", "side_landscape", "side_landscape_yaw45", "top_landscape"]
@@ -1952,7 +1954,8 @@ def render_previews(
 def main() -> None:
     parser = argparse.ArgumentParser(description="ThinkVision T24i SIMP Qi2 Monitor Mount Generator")
     parser.add_argument("--all", action="store_true", help="Export all 18 binary STL variants")
-    parser.add_argument("--previews", action="store_true", help="Render catalog thumbnail and preview sheets")
+    parser.add_argument("--previews", action="store_true", help="Render preview sheets (keeps Cycles thumbnail.png unless --software-thumb)")
+    parser.add_argument("--software-thumb", action="store_true", help="Overwrite thumbnail.png with software rasterizer render")
     args = parser.parse_args()
 
     t0 = time.perf_counter()
@@ -1993,8 +1996,8 @@ def main() -> None:
         )
 
     if args.previews:
-        print("\n=== Rendering Studio Thumbnail & Preview Sheets ===")
-        render_previews(solids, simp_cache)
+        print("\n=== Rendering Preview Sheets ===")
+        render_previews(solids, simp_cache, write_thumb=args.software_thumb)
 
     print(f"\nCompleted {len(solids)} variants in {time.perf_counter() - t0:.2f}s.")
 

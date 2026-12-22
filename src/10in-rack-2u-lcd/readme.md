@@ -1,6 +1,6 @@
 # 10in Rack 2U Dual 3.5in LCD Tray Plate
 
-<img src="./thumbnail.png" width="520" alt="10in Rack 2U Dual 3.5in LCD Tray Plate Rev 2 schematic">
+<img src="./thumbnail.png" width="380" alt="10in Rack 2U Dual 3.5in LCD Tray Plate and Omega clips studio render"> <img src="./thumbnail_schematic.png" width="380" alt="10in Rack 2U Dual 3.5in LCD Tray Plate Rev 2 schematic">
 
 * Parametric FDM printable 2U faceplate for 10in mini racks. Holds 2x caliper measured cased 3.5in AIDA64 / SmartCool USB LCDs (`86.24 x 56.14 x 7.80 mm` landscape) side by side.
 * **Rev 2 Upgrade (Matched to verified `10in-rack-2u-dual-lcd-kvm` Rev 3)**:

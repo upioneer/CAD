@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="690" viewBox="0 0 700 690">
+  <rect width="700" height="690" fill="#0a0a0c"/>
+  <text x="24" y="32" font-family="monospace" font-size="15" fill="#fff">FRONT ELEVATION (96 x 78.75 in)</text>
+    <rect x="34.0" y="68.6" width="11.5" height="257.4" fill="#5c4023" stroke="#c7a15c" stroke-width="0.9"/>
+    <rect x="186.6" y="68.6" width="11.5" height="257.4" fill="#5c4023" stroke="#c7a15c" stroke-width="0.9"/>
+    <rect x="339.2" y="68.6" width="11.5" height="257.4" fill="#5c4023" stroke="#c7a15c" stroke-width="0.9"/>
+    <rect x="34.0" y="66.1" width="316.8" height="2.5" fill="#b59160" stroke="#e2c99d" stroke-width="1"/>
+    <rect x="34.0" y="227.0" width="316.8" height="2.5" fill="#b59160" stroke="#e2c99d" stroke-width="1"/>
+    <rect x="34.0" y="229.5" width="316.8" height="11.5" fill="#7c562c" stroke="#c7a15c" stroke-width="0.9"/>
+    <rect x="34.0" y="302.9" width="316.8" height="11.5" fill="#7c562c" stroke="#c7a15c" stroke-width="0.9"/>
+    <rect x="34.0" y="68.6" width="316.8" height="11.5" fill="#7c562c" stroke="#c7a15c" stroke-width="0.9"/>
+    <line x1="39.8" y1="116.5" x2="192.4" y2="116.5" stroke="#cbd5e1" stroke-width="3"/>
+    <line x1="39.8" y1="91.7" x2="192.4" y2="91.7" stroke="#cbd5e1" stroke-width="3"/>
+    <line x1="34.0" y1="129.7" x2="350.8" y2="129.7" stroke="#ff5555" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="358.8" y="70.1" font-family="monospace" font-size="9.5" fill="#e2c99d">78.75 in</text>
+    <text x="358.8" y="94.7" font-family="monospace" font-size="9.5" fill="#cbd5e1">Rod 2: 71.0</text>
+    <text x="358.8" y="119.5" font-family="monospace" font-size="9.5" fill="#cbd5e1">Rod 1: 63.5</text>
+    <text x="358.8" y="132.7" font-family="monospace" font-size="9.5" fill="#ff5555">Gantry: 59.5</text>
+    <text x="358.8" y="231.0" font-family="monospace" font-size="9.5" fill="#e2c99d">Deck: 30.0</text>
+    <text x="192.4" y="344.0" font-family="monospace" font-size="10" fill="#ddd" text-anchor="middle">96.0 in wide (3 bents, short-ways 3.5x1.5 posts)</text>
+  <text x="468" y="32" font-family="monospace" font-size="15" fill="#fff">SIDE SECTION</text>
+    <rect x="597.1" y="68.6" width="4.9" height="257.4" fill="#5c4023" stroke="#c7a15c" stroke-width="0.9"/>
+    <rect x="513.0" y="241.0" width="4.9" height="85.0" fill="#5c4023" stroke="#c7a15c" stroke-width="0.9"/>
+    <rect x="508.0" y="227.0" width="99.0" height="2.5" fill="#b59160" stroke="#e2c99d" stroke-width="1"/>
+    <rect x="547.6" y="66.1" width="59.4" height="2.5" fill="#b59160" stroke="#e2c99d" stroke-width="1"/>
+    <rect x="552.5" y="68.6" width="44.5" height="11.5" fill="#7c562c" stroke="#c7a15c" stroke-width="0.8"/>
+    <rect x="513.0" y="229.5" width="84.1" height="11.5" fill="#7c562c" stroke="#c7a15c" stroke-width="0.8"/>
+    <rect x="517.9" y="302.9" width="79.2" height="11.5" fill="#7c562c" stroke="#c7a15c" stroke-width="0.8"/>
+    <circle cx="577.3" cy="116.5" r="3.6" fill="#cbd5e1"/>
+    <circle cx="577.3" cy="91.7" r="3.6" fill="#cbd5e1"/>
+    <text x="557.5" y="344.0" font-family="monospace" font-size="10" fill="#ddd" text-anchor="middle">30.0 in deep | 18.0 upper</text>
+    <text x="557.5" y="358.0" font-family="monospace" font-size="9.5" fill="#4fd1c5" text-anchor="middle">Zero-collision Y partitions</text>
+  <text x="24" y="408" font-family="monospace" font-size="15" fill="#fff">ZERO-WASTE 4x8 PLYWOOD RIP PLAN (3/4 in Baltic Birch)</text>
+    <rect x="34.0" y="428.0" width="470.4" height="235.2" fill="#171b24" stroke="#666" stroke-width="1"/>
+    <rect x="34.0" y="428.0" width="470.4" height="147.0" fill="#5c4023" fill-opacity="0.7" stroke="#e2c99d" stroke-width="1.2"/>
+    <rect x="34.0" y="575.6" width="470.4" height="87.6" fill="#7c562c" fill-opacity="0.7" stroke="#c7a15c" stroke-width="1.2"/>
+    <text x="269.2" y="511.3" font-family="monospace" font-size="10.5" fill="#fff" text-anchor="middle">Main Deck: 30.0 x 96.0 in (3/4 birch ply)</text>
+    <text x="269.2" y="628.9" font-family="monospace" font-size="10" fill="#e2c99d" text-anchor="middle">Upper Shelf: 17.875 x 96.0 in (zero waste)</text>
+    <text x="520.4" y="446.0" font-family="monospace" font-size="10" fill="#ddd">17x 2x4 SPF</text>
+    <text x="520.4" y="463.0" font-family="monospace" font-size="10" fill="#ddd">1x 4x8 sheet</text>
+    <text x="520.4" y="480.0" font-family="monospace" font-size="10" fill="#cbd5e1">3/4 EMT rods</text>
+</svg>

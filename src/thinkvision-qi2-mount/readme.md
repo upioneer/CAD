@@ -2,7 +2,7 @@
 
 Parametric, SIMP Topology Optimized (Alien Meter 60%) 3D printable mount family for the **ESR Qi2 Magnetic Wireless Charger** (`B0CXDBBCQY`, 58.75 mm diameter by 8.50 mm thick with a rigid 6.0 x 6.0 x 29.0 mm side cable neck and 6.2 x 11.0 x 42.0 mm USB C plug) mounted to a 2x2 **Lenovo ThinkVision T24i** monitor array (16.5 mm bezel depth, 2.0 mm front frame, 539.8 mm monitor width).
 
-<img src="./thumbnail.png" width="480" alt="ThinkVision T24i Qi2 mount family hero studio render">
+<img src="./thumbnail.png" width="380" alt="ThinkVision T24i Qi2 mount family Cycles studio render"> <img src="./thumbnail_schematic.png" width="380" alt="ThinkVision T24i Qi2 cradle, USB-C channel section, and yaw plan schematic">
 
 ## Engineering Overview
 

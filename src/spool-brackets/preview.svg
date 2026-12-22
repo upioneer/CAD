@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="650" viewBox="0 0 700 650">
+  <rect width="700" height="650" fill="#0a0a0c"/>
+  <text x="24" y="32" font-family="monospace" font-size="15" fill="#fff">SIDE ELEVATION (Cantilever Arm &amp; 2x4 Mounting Flange)</text>
+    <polygon points="96.0,287.8 371.3,162.7 445.5,162.7 445.5,93.0 433.2,93.0 433.2,134.0 383.6,134.0 383.6,93.0 371.3,93.0 371.3,88.9 96.0,72.5" fill="#171b24" stroke="#63b3ed" stroke-width="1.5"/>
+    <polygon points="132.9,236.5 346.9,150.4 132.9,105.3" fill="#0a0a0c" stroke="#4a6fa5" stroke-width="1.2"/>
+    <circle cx="408.4" cy="134.0" r="24.8" fill="#12325a" fill-opacity="0.5" stroke="#4fd1c5" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <circle cx="408.4" cy="105.3" r="5.3" fill="#ff2fb3"/>
+    <line x1="83.7" y1="97.1" x2="124.7" y2="97.1" stroke="#c7a15c" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <line x1="83.7" y1="179.1" x2="124.7" y2="179.1" stroke="#c7a15c" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <line x1="83.7" y1="257.0" x2="124.7" y2="257.0" stroke="#c7a15c" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <text x="252.2" y="54.1" font-family="monospace" font-size="10.5" fill="#ddd" text-anchor="middle">152.4 mm (6.0 in) reach</text>
+    <text x="454.4" y="138.0" font-family="monospace" font-size="10" fill="#4fd1c5">O24.20 bore</text>
+    <text x="454.4" y="109.3" font-family="monospace" font-size="9.5" fill="#ff2fb3">M5 pin</text>
+    <text x="86.0" y="179.1" font-family="monospace" font-size="10" fill="#c7a15c" text-anchor="end">105</text>
+    <text x="86.0" y="150.4" font-family="monospace" font-size="10" fill="#c7a15c" text-anchor="end">mm</text>
+    <text x="252.2" y="307.8" font-family="monospace" font-size="10" fill="#aaa" text-anchor="middle">36 mm wide | Print flat on side (0 supports)</text>
+  <text x="24" y="346" font-family="monospace" font-size="15" fill="#fff">END STOP WALL VARIANTS (Conduit Channel Face View)</text>
+    <rect x="154.0" y="372.0" width="72.0" height="68.0" fill="#171b24" stroke="#4fd1c5" stroke-width="1.4"/>
+    <rect x="154.0" y="372.0" width="72.0" height="48.0" fill="#12325a" stroke="#4fd1c5" stroke-width="1"/>
+    <text x="190.0" y="456.0" font-family="monospace" font-size="10.5" fill="#4fd1c5" text-anchor="middle">CENTER</text>
+    <text x="190.0" y="470.0" font-family="monospace" font-size="9.5" fill="#aaa" text-anchor="middle">225.2 cm3</text>
+    <rect x="299.0" y="372.0" width="72.0" height="68.0" fill="#171b24" stroke="#63b3ed" stroke-width="1.4"/>
+    <rect x="307.0" y="372.0" width="64.0" height="48.0" fill="#12325a" stroke="#63b3ed" stroke-width="1"/>
+    <text x="335.0" y="456.0" font-family="monospace" font-size="10.5" fill="#63b3ed" text-anchor="middle">END LEFT</text>
+    <text x="335.0" y="470.0" font-family="monospace" font-size="9.5" fill="#aaa" text-anchor="middle">227.9 cm3</text>
+    <rect x="444.0" y="372.0" width="72.0" height="68.0" fill="#171b24" stroke="#c084fc" stroke-width="1.4"/>
+    <rect x="444.0" y="372.0" width="64.0" height="48.0" fill="#12325a" stroke="#c084fc" stroke-width="1"/>
+    <text x="480.0" y="456.0" font-family="monospace" font-size="10.5" fill="#c084fc" text-anchor="middle">END RIGHT</text>
+    <text x="480.0" y="470.0" font-family="monospace" font-size="9.5" fill="#aaa" text-anchor="middle">227.9 cm3</text>
+  <text x="24" y="516" font-family="monospace" font-size="15" fill="#fff">STOPPER COLLAR PLAN (M4 Clamped Partition Ring)</text>
+    <circle cx="115.0" cy="586.0" r="39.6" fill="#171b24" stroke="#c7a15c" stroke-width="1.5"/>
+    <rect x="145.8" y="570.6" width="35.2" height="30.8" fill="#171b24" stroke="#c7a15c" stroke-width="1.4"/>
+    <line x1="137.0" y1="586.0" x2="185.4" y2="586.0" stroke="#0a0a0c" stroke-width="3"/>
+    <circle cx="115.0" cy="586.0" r="26.2" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1.3"/>
+    <text x="115.0" y="590.0" font-family="monospace" font-size="10" fill="#4fd1c5" text-anchor="middle">ID 23.8</text>
+    <text x="198.6" y="576.0" font-family="monospace" font-size="10.5" fill="#ddd">Stopper Collar (10.98 cm3)</text>
+    <text x="198.6" y="594.0" font-family="monospace" font-size="10" fill="#c7a15c">OD 36.0 x W 16.0 mm | M4x20 clamp bolt</text>
+    <text x="198.6" y="612.0" font-family="monospace" font-size="10" fill="#aaa">Fits 3/4 in EMT conduit (O23.42 mm)</text>
+</svg>

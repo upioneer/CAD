@@ -1,6 +1,6 @@
 # 10in Rack 1U ThinkPad USB-C Dock Gen 2 Tray
 
-<img src="./thumbnail.png" width="520" alt="10in Rack 1U ThinkPad USB-C Dock Gen 2 Tray schematic">
+<img src="./thumbnail.png" width="380" alt="10in Rack 1U ThinkPad USB-C Dock Gen 2 Tray studio render"> <img src="./thumbnail_schematic.png" width="380" alt="10in Rack 1U ThinkPad USB-C Dock Gen 2 Tray schematic">
 
 * Parametric FDM-printable 1U carrier tray for 10in mini racks. Holds a ThinkPad USB-C Dock Gen 2 / 40AS (171 x 80 x 30.8mm, spec-derived) with no fasteners, no adhesion, no assembly.
 * Full tray (floor pan + front fascia + low side walls + rear cable lip) captures the dock on all sides. See also the [faceplate alternative](../10in-rack-thinkpad-dock-face/readme.md): flat 1U plate for docks already sitting on a shelf.

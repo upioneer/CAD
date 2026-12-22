@@ -1,6 +1,6 @@
 # 10in Rack NICGIGA S25-0802TP Switch Tray
 
-<img src="./thumbnail.png" width="520" alt="10in Rack NICGIGA S25-0802TP Switch Tray schematic">
+<img src="./thumbnail.png" width="380" alt="10in Rack NICGIGA S25-0802TP Switch Tray studio render"> <img src="./thumbnail_schematic.png" width="380" alt="10in Rack NICGIGA S25-0802TP Switch Tray schematic">
 
 * Parametric FDM-printable carrier tray for 10in mini racks. Holds a NICGIGA S25-0802TP switch (217.5 x 174.6 x 44.45mm, owner tape-measured) with no fasteners, no adhesion, no assembly.
 * 1U front flange (41.65 tall, 2mm under nominal: earlier prints fit tight); the 44.45 tall device protrudes ~6.4mm into the empty U above. THE U ABOVE MUST STAY EMPTY.

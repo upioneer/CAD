@@ -1,6 +1,6 @@
 # 10in Rack 2U Dual Vertical 3.5in LCD plus Dual JetKVM Mini Plate
 
-<img src="./thumbnail.png" width="520" alt="10in Rack 2U Dual Vertical LCD and Dual JetKVM Mini Rev 3 schematic">
+<img src="./thumbnail.png" width="380" alt="10in Rack 2U Dual Vertical LCD and Dual JetKVM Mini plates studio render"> <img src="./thumbnail_schematic.png" width="380" alt="10in Rack 2U Dual Vertical LCD and Dual JetKVM Mini Rev 3 schematic">
 
 * Parametric FDM printable 2U faceplate pairing 2x caliper measured vertical 3.5in AIDA64 / SmartCool USB LCDs (`56.14 x 86.24 x 7.80 mm` portrait) in the center with 2x JetKVM Mini units (`42 x 42 x 22.9 mm`) on the outer flanks.
 * **Rev 3 Final (All 4 vent styles synced)**:
