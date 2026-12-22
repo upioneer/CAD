@@ -18,26 +18,28 @@ if SCREEN not in ("3.5", "5.0"):
     SCREEN = "3.5"
 
 LCD_SPECS = {
-    "3.5": {"mod_w": 85.0, "mod_h": 55.0, "mod_t": 8.0,
+    "3.5": {"mod_w": 86.24, "mod_h": 56.14, "mod_t": 7.80,
             "act_w": 74.0, "act_h": 49.0, "ox": 2.95, "oy": 0.0},
     "5.0": {"mod_w": 122.0, "mod_h": 78.0, "mod_t": 10.0,
             "act_w": 110.0, "act_h": 66.0, "ox": 0.0, "oy": 0.0},
 }
 LCD = LCD_SPECS[SCREEN]
-# HANDEDNESS: viewer looks from -Z so CAD +X appears on the viewer's
-# LEFT. front() negates X to draw what the viewer sees. ox below is the
-# CAD offset (active toward CAD +X, the viewer-left thin-bezel side).
+IS_35 = (SCREEN == "3.5")
 
-# ---- Layout mirror of kvm_plate_freecad.py (keep in sync) ----
 PANEL_W, PANEL_H, FACE_T = 253.0, 88.1, 4.0
-HOLE_DX, HOLE_DY, HOLE_D = 236.5, 44.45, 8.0
+LCD_LIP_T = 1.80 if IS_35 else 4.0
+HOLE_DX, HOLE_DY, HOLE_D = 236.5, 76.20, 8.0
 SLOT_EXTRA, CORNER_R = 4.0, 3.0
 MINI_W, MINI_H, MINI_D = 42.0, 42.0, 22.9
 MINI_GLASS, MINI_WIN = 39.1, 34.0
 MINI_LIP_T = 1.0
 BTN_PITCH, BTN_D, BTN_DEPTH = 16.5, 5.8, 12.8
 BTN_SLOT_W, BTN_EXTRA = 12.0, 3.75
-POCKET_CLR, WALL_T, LIP_MIN = 0.4, 2.5, 1.0
+LCD_CLR = 0.68 if IS_35 else 0.40
+MINI_CLR = 0.50 if IS_35 else 0.40
+WALL_T = 4.00 if IS_35 else 2.50
+MINI_OUTER_T = 2.50
+LIP_MIN = 1.0
 LABEL_TEXT = os.environ.get("RACK_LABEL", "")
 
 
@@ -49,12 +51,13 @@ def filename_tag():
         tag += "_" + label
     return tag
 
-POCKET_W = LCD["mod_w"] + 2 * POCKET_CLR
-POCKET_H = LCD["mod_h"] + 2 * POCKET_CLR
-MINI_PW = MINI_W + 2 * POCKET_CLR
-TOTAL = WALL_T + MINI_PW + WALL_T + POCKET_W + WALL_T
+POCKET_W = LCD["mod_w"] + 2 * LCD_CLR
+POCKET_H = LCD["mod_h"] + 2 * LCD_CLR
+MINI_PW = MINI_W + 2 * MINI_CLR
+POCKET_CLR = MINI_CLR
+TOTAL = MINI_OUTER_T + MINI_PW + WALL_T + POCKET_W + WALL_T
 TX0, TX1 = -TOTAL / 2.0, TOTAL / 2.0
-MINI_MCX = TX0 + WALL_T + MINI_PW / 2.0
+MINI_MCX = TX0 + MINI_OUTER_T + MINI_PW / 2.0
 LCD_MCX = TX1 - WALL_T - POCKET_W / 2.0
 LCD_MCY = 0.0
 TY0 = LCD_MCY - POCKET_H / 2.0 - WALL_T
@@ -152,7 +155,7 @@ def section_lcd(ox, oy, s):
     """Side section through the LCD bay."""
     y0, y1 = -POCKET_H / 2 - WALL_T, POCKET_H / 2 + WALL_T
     mod_y0, mod_y1 = -LCD["mod_h"] / 2, LCD["mod_h"] / 2
-    tub_z1 = FACE_T + LCD["mod_t"] + 0.5 + 2.3 + 3.5
+    tub_z1 = 16.80 if IS_35 else (FACE_T + LCD["mod_t"] + 0.5 + 2.3 + 3.5)
 
     def X(z):
         return ox + z * s
@@ -167,20 +170,27 @@ def section_lcd(ox, oy, s):
                  f'fill="#2a2a30"/>')
     for wy0, wy1 in ((WIN_H / 2, y1), (y0, -WIN_H / 2)):
         p.append(f'<rect x="{X(0):.1f}" y="{Y(wy1):.1f}" '
-                 f'width="{FACE_T * s:.1f}" height="{(wy1 - wy0) * s:.1f}" '
-                 f'fill="#17171b" stroke="#555" stroke-width="0.5"/>')
-    p.append(f'<rect x="{X(FACE_T):.1f}" y="{Y(mod_y1):.1f}" '
+                 f'width="{LCD_LIP_T * s:.1f}" height="{(wy1 - wy0) * s:.1f}" '
+                 f'fill="#25252c" stroke="#555" stroke-width="0.5"/>')
+    p.append(f'<rect x="{X(LCD_LIP_T):.1f}" y="{Y(mod_y1):.1f}" '
              f'width="{LCD["mod_t"] * s:.1f}" height="{LCD["mod_h"] * s:.1f}" '
              f'fill="#12325a" stroke="#4a6fa5" stroke-width="1"/>')
-    fy1 = mod_y1 + 0.1 + 1.4
-    tz0 = FACE_T + LCD["mod_t"] + 0.5
-    p.append(f'<rect x="{X(FACE_T):.1f}" y="{Y(fy1):.1f}" '
-             f'width="{(tz0 + 2.3 - FACE_T) * s:.1f}" height="{1.4 * s:.1f}" fill="#c7a15c"/>')
-    tx = [(fy1 - 0.5, tz0), (mod_y1 - 1.0, tz0), (fy1 - 0.5, tz0 + 2.3)]
-    pts = " ".join(f"{X(z):.1f},{Y(y):.1f}" for y, z in tx)
-    p.append(f'<polygon points="{pts}" fill="#c7a15c" stroke="#7a5f2a" stroke-width="0.5"/>')
+    if IS_35:
+        p.append(f'<rect x="{X(10.35):.1f}" y="{Y(31.35):.1f}" '
+                 f'width="{3.30 * s:.1f}" height="{62.70 * s:.1f}" fill="#e0861c" opacity="0.88"/>')
+        p.append(f'<path d="M {X(13.65):.1f} {Y(10.0):.1f} A {10.0 * s:.1f} {10.0 * s:.1f} 0 0 1 {X(13.65):.1f} {Y(-10.0):.1f}" '
+                 f'fill="none" stroke="#e0861c" stroke-width="3.0"/>')
+    else:
+        fy1 = mod_y1 + 0.1 + 1.4
+        tz0 = FACE_T + LCD["mod_t"] + 0.5
+        p.append(f'<rect x="{X(FACE_T):.1f}" y="{Y(fy1):.1f}" '
+                 f'width="{(tz0 + 2.3 - FACE_T) * s:.1f}" height="{1.4 * s:.1f}" fill="#c7a15c"/>')
+        tx = [(fy1 - 0.5, tz0), (mod_y1 - 1.0, tz0), (fy1 - 0.5, tz0 + 2.3)]
+        pts = " ".join(f"{X(z):.1f},{Y(y):.1f}" for y, z in tx)
+        p.append(f'<polygon points="{pts}" fill="#c7a15c" stroke="#7a5f2a" stroke-width="0.5"/>')
+    lbl = "LCD (1.8 lip + Omega clip)" if IS_35 else "LCD"
     p.append(f'<text x="{X(tub_z1 / 2):.1f}" y="{Y(y0) + 14:.1f}" '
-             f'font-family="monospace" font-size="10" fill="#ddd" text-anchor="middle">LCD</text>')
+             f'font-family="monospace" font-size="9.5" fill="#ddd" text-anchor="middle">{lbl}</text>')
     return "\n    ".join(p)
 
 

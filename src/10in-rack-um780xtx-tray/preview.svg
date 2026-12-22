@@ -2,18 +2,18 @@
   <rect width="700" height="810" fill="#0a0a0c"/>
   <text x="20" y="30" font-family="monospace" font-size="15" fill="#fff">FRONT (rack face, window + PC ghost)</text>
     <rect x="30.0" y="50.0" width="607.2" height="211.4" rx="7.2" fill="#17171b" stroke="#555" stroke-width="1"/>
-    <rect x="612.6" y="199.5" width="9.6" height="19.2" fill="#000"/>
-    <circle cx="612.6" cy="209.1" r="9.6" fill="#000"/>
-    <circle cx="622.2" cy="209.1" r="9.6" fill="#000"/>
-    <rect x="612.6" y="92.8" width="9.6" height="19.2" fill="#000"/>
-    <circle cx="612.6" cy="102.4" r="9.6" fill="#000"/>
-    <circle cx="622.2" cy="102.4" r="9.6" fill="#000"/>
-    <rect x="45.0" y="199.5" width="9.6" height="19.2" fill="#000"/>
-    <circle cx="45.0" cy="209.1" r="9.6" fill="#000"/>
-    <circle cx="54.6" cy="209.1" r="9.6" fill="#000"/>
-    <rect x="45.0" y="92.8" width="9.6" height="19.2" fill="#000"/>
-    <circle cx="45.0" cy="102.4" r="9.6" fill="#000"/>
-    <circle cx="54.6" cy="102.4" r="9.6" fill="#000"/>
+    <rect x="612.6" y="237.6" width="9.6" height="19.2" fill="#000"/>
+    <circle cx="612.6" cy="247.2" r="9.6" fill="#000"/>
+    <circle cx="622.2" cy="247.2" r="9.6" fill="#000"/>
+    <rect x="612.6" y="54.7" width="9.6" height="19.2" fill="#000"/>
+    <circle cx="612.6" cy="64.3" r="9.6" fill="#000"/>
+    <circle cx="622.2" cy="64.3" r="9.6" fill="#000"/>
+    <rect x="45.0" y="237.6" width="9.6" height="19.2" fill="#000"/>
+    <circle cx="45.0" cy="247.2" r="9.6" fill="#000"/>
+    <circle cx="54.6" cy="247.2" r="9.6" fill="#000"/>
+    <rect x="45.0" y="54.7" width="9.6" height="19.2" fill="#000"/>
+    <circle cx="45.0" cy="64.3" r="9.6" fill="#000"/>
+    <circle cx="54.6" cy="64.3" r="9.6" fill="#000"/>
     <rect x="177.6" y="105.4" width="312.0" height="146.4" fill="none" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="5 4"/>
     <rect x="184.8" y="112.6" width="297.6" height="132.0" fill="#05070c" stroke="#ff2fb3" stroke-width="1.5"/>
     <rect x="547.0" y="155.6" width="34.8" height="38.4" fill="none" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="4 3"/>

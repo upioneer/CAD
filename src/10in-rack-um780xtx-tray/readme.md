@@ -28,7 +28,7 @@
 
 ## Rack Mounting
 
-* **Holes**: 4x 12 x 8 lateral slots (D8 + 4 extra, so +/-2mm wiggle) on 236.5 x 44.45 centers (EIA mid-hole of each U). Vertical stays hole-tight for U alignment.
+* **Holes**: 4x 12 x 8 lateral slots (D8 + 4 extra, so +/-2mm wiggle) on 236.5 x 76.20 centers (top most and bottom most EIA 310 holes of the 2U span, `1.95 mm` vertical rim web). Vertical stays hole tight for U alignment.
 * **Corners**: R3 bezel radius, matching common 10in plate language.
 * **Fit**: 253.0 x 88.1 flange; 220 wide floor and pan pass between rails (222 clear).
 * **Install**: drop the PC in from the top/rear on the bench, slide its face against the bezel lip, route rear cables, then hang the tray on 4 RackStuds.

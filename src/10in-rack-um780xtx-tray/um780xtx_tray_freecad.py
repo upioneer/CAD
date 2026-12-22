@@ -65,7 +65,7 @@ PANEL_H_MM           = 88.1      # 2U 88.9 - 0.8 vertical clearance
 FACE_T_MM            = 4.0       # bezel plate thickness
 RAIL_CLEAR_MM        = 222.0     # clear width between rails; tray must fit
 HOLE_DX_MM           = 236.5     # horizontal hole-center spacing
-HOLE_DY_MM           = 44.45     # vertical spacing: middle hole of each U
+HOLE_DY_MM           = 76.20     # top-most and bottom-most EIA-310 holes of 2U (3.00 in)
 RACK_HOLE_D_MM       = 8.0       # RackStud shaft clearance + FDM tolerance
 RACK_SLOT_EXTRA_MM   = 4.0       # lateral slot length beyond round (wiggle)
 CORNER_R_MM          = 3.0       # bezel corner radius (common 10in language)
@@ -382,9 +382,10 @@ def check_fits():
          HOLE_DX_MM / 2.0 + RACK_HOLE_D_MM / 2.0
          + RACK_SLOT_EXTRA_MM / 2.0 < PANEL_W_MM / 2.0
          and HOLE_DY_MM / 2.0 + RACK_HOLE_D_MM / 2.0 < PANEL_H_MM / 2.0),
-        ("slot edge web >= 1.5mm",
+        ("slot edge web >= 1.5mm horiz & >= 1.2mm vert",
          PANEL_W_MM / 2.0 - (HOLE_DX_MM / 2.0 + RACK_HOLE_D_MM / 2.0
-                             + RACK_SLOT_EXTRA_MM / 2.0) >= 1.5),
+                             + RACK_SLOT_EXTRA_MM / 2.0) >= 1.5
+         and PANEL_H_MM / 2.0 - (HOLE_DY_MM / 2.0 + RACK_HOLE_D_MM / 2.0) >= 1.2),
         ("PC rear before stops", PC_Z1_MM < STOP_Z0_MM),
         ("stops on floor", STOP_Z0_MM + STOP_W_MM < FLOOR_D_MM),
         ("walls bonded to stops", WALL_Z1_MM >= STOP_Z0_MM + STOP_W_MM - 4.0),

@@ -14,11 +14,13 @@
 | [GTA VI Desk Statue](./src/GTA%20VI%20lightbox/design2-freestanding-statue/readme.md) | Laser | Planned |
 | [10in Rack 2U Dual LCD Tray](./src/10in-rack-2u-lcd/readme.md) | 3D print | Verified |
 | [10in Rack LCD plus JetKVM Plates](./src/10in-rack-lcd-kvm/readme.md) | 3D print | Verified |
+| [10in Rack 2U Dual LCD plus Dual JetKVM Plate](./src/10in-rack-2u-dual-lcd-kvm/readme.md) | 3D print | Verified |
 | [10in Rack UM780XTX Tray](./src/10in-rack-um780xtx-tray/readme.md) | 3D print | Verified |
 | [10in Rack ThinkPad Dock Tray](./src/10in-rack-thinkpad-dock-tray/readme.md) | 3D print | Verified |
 | [10in Rack ThinkPad Dock Faceplate](./src/10in-rack-thinkpad-dock-face/readme.md) | 3D print | Verified |
 | [10in Rack S25-0802TP Tray](./src/10in-rack-s25-0802tp-tray/readme.md) | 3D print | Verified |
 | [Spool Bracket Set](./src/spool-brackets/readme.md) | 3D print | Verified |
+| [Elegoo Neptune 3 Pro Reinforced Spool Holder](./src/elegoo-neptune-3-spool/readme.md) | 3D print | Verified |
 | [8ft Maker Station](./src/8ft-maker-station/readme.md) | Lumber | Verified |
 | [BIC Lighter Case NOLA Remix](./src/bic-lighter-case/readme.md) | 3D print | Verified |
 | [ThinkVision T24i Qi2 Mounts](./src/thinkvision-qi2-mount/readme.md) | 3D print | Verified |
@@ -48,24 +50,36 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 <img src="./src/10in-rack-2u-lcd/thumbnail.png" width="480" alt="Dual LCD rack plate front view and bay section">
 
-* **What**: 2U plate for 10 in racks holding 2x 3.5 in SmartCool/AIDA64 LCDs side by side in drop in trays. Bezel offset compensated so both screens sit symmetric about center. Rounded corners, lateral wiggle slots for RackStuds.
-* **Process**: 3D print, PETG/ASA.
-* **Status**: Verified. Manifold solid, 68.09 cm3.
+* **What**: Rev 2 caliper measured 2U plate holding 2x 3.5in AIDA64/SmartCool LCDs (`86.24 x 56.14 x 7.80 mm` landscape) in smooth `87.60 x 57.50 mm` pockets (`+0.68 mm/side`) with a stepped `1.80 mm` front lip, `6.00 mm` center wall, widened `Z >= 2.60 mm` USB C notches on all walls, and shared flat printed curved Omega spring rear retaining bars (`2.60 mm` deep tenons, `0.50 mm` preload).
+* **Process**: 3D print face down (clips flat on `Z = 0`), PETG/ASA, zero supports.
+* **Status**: Verified. Watertight single shells (`63.94 cm3` plate, `1.38 cm3` clip), `10/10` fit checks, `0.000 mm3` boolean collisions.
 * **Build**: `freecadcmd "src/10in-rack-2u-lcd/rack_plate_freecad.py"`
 * **Docs**: [`readme.md`](./src/10in-rack-2u-lcd/readme.md)
-* **Exports**: [`exports/`](./src/10in-rack-2u-lcd/exports) (`Rack_2U_DualLCD_Plate.step/.stl`)
+* **Exports**: [`exports/`](./src/10in-rack-2u-lcd/exports) (`Rack_2U_DualLCD_Plate.step/.stl` plus `RetainerClip.step/.stl`)
 * **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
 
 ### [10in Rack LCD plus JetKVM Plates](./src/10in-rack-lcd-kvm/readme.md)
 
 <img src="./src/10in-rack-lcd-kvm/thumbnail_35.png" width="380" alt="LCD plus KVM plate for 3.5 inch screen"> <img src="./src/10in-rack-lcd-kvm/thumbnail_50.png" width="380" alt="LCD plus KVM plate for 5 inch screen">
 
-* **What**: 2U plates pairing one LCD (3.5 or 5.0 in) with one JetKVM Mini per endpoint. Mini sits screen forward flush with the plate, body recessed, side button slots usable after a 180 deg plate rotation for left or right hand builds. Blank engravable label field by default.
-* **Process**: 3D print, PETG/ASA.
-* **Status**: Verified. Both variants manifold. Mini glass/buttons/ports are photo derived, confirm with calipers before a production run.
+* **What**: 2U flip mountable plates pairing one LCD (3.5in Rev 2 caliper measured `86.24 x 56.14 x 7.80 mm` with stepped `1.80 mm` lip, `40 mm` chamfered USB C notches, and shared curved Omega spring retaining bar; or 5.0in unchanged) with one JetKVM Mini (`43.00 mm` pocket on 3.5in).
+* **Process**: 3D print face down (clips flat on `Z = 0`), PETG/ASA, zero supports.
+* **Status**: Verified. Watertight single shells (`75.86 cm3` 3.5in, `65.69 cm3` 5.0in, `1.38 cm3` clip), `10/10` fit checks, `0.000 mm3` boolean collisions.
 * **Build**: `freecadcmd "src/10in-rack-lcd-kvm/kvm_plate_freecad.py"` with `RACK_SCREEN=35|50` and optional `RACK_LABEL` text
 * **Docs**: [`readme.md`](./src/10in-rack-lcd-kvm/readme.md)
-* **Exports**: [`exports/`](./src/10in-rack-lcd-kvm/exports) (`Rack_2U_LCDKVM_35|50_Plate.step/.stl`)
+* **Exports**: [`exports/`](./src/10in-rack-lcd-kvm/exports) (`Rack_2U_LCDKVM_35|50_Plate.step/.stl` plus `35_RetainerClip.step/.stl`)
+* **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
+
+### [10in Rack 2U Dual LCD plus Dual JetKVM Plate](./src/10in-rack-2u-dual-lcd-kvm/readme.md)
+
+<img src="./src/10in-rack-2u-dual-lcd-kvm/thumbnail.png" width="480" alt="Dual vertical LCD and dual JetKVM Mini rack plate schematic">
+
+* **What**: Rev 3 final `88.1 mm` 2U faceplate packing 2x caliper measured vertical 3.5in AIDA64/SmartCool LCDs (`56.14 x 86.24 x 7.80 mm`) with stepped `1.80 mm` front lips, `220.00 mm` rear tray width (`8.75 in` rails), `7.36 mm` center / `5.18 mm` divider gaps, widened `40.0 mm` cable notches on both long walls, and shared curved Omega spring rear retaining bars (`62.70 mm` span, `2.60 mm` tenons, `0.50 mm` active preload) flanked by 2x JetKVM Minis (`43.00 mm` pocket). Ships all 4 vent styles (`truss`, `Voronoi`, `Botanical`, `FluidWave`), clip STL, and test coupon STL.
+* **Process**: 3D print face down (clips flat on `Z = 0`), PETG/ASA, zero supports.
+* **Status**: Verified. All 6 watertight single shells (`1.38` to `54.13 cm3`), `28/28` fit checks, `0.000 mm3` boolean clearances across measured/oversize LCDs, Minis, and cable notches, `40.12 mm3` active clip preload confirmed.
+* **Build**: `freecadcmd "src/10in-rack-2u-dual-lcd-kvm/dual_lcd_kvm_plate_freecad.py"` (optional `RACK_VENT_STYLE=truss|voronoi|botanical|fluid_wave|all`)
+* **Docs**: [`readme.md`](./src/10in-rack-2u-dual-lcd-kvm/readme.md)
+* **Exports**: [`exports/`](./src/10in-rack-2u-dual-lcd-kvm/exports) (`Plate`, `Voronoi`, `Botanical`, `FluidWave`, `RetainerClip`, and `LCD_TestCoupon` STEP/STL pairs)
 * **Live**: [`src/live/`](./src/live/readme.md) path mirror shim
 
 ### [10in Rack UM780XTX Tray](./src/10in-rack-um780xtx-tray/readme.md)
@@ -127,6 +141,17 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 * **Docs**: [`readme.md`](./src/spool-brackets/readme.md)
 * **Exports**: [`exports/`](./src/spool-brackets/exports) (4 STEP/STL pairs)
 
+### [Elegoo Neptune 3 Pro Reinforced Spool Holder](./src/elegoo-neptune-3-spool/readme.md)
+
+<img src="./src/elegoo-neptune-3-spool/thumbnail.png" width="420" alt="Elegoo Neptune 3 Pro reinforced spool holder trio render">
+
+* **What**: Strengthened parametric remix of `Spool_holder_EN3P.stl` preserving exact bit for bit stock threads (`0.0000 mm` delta) while fixing both weak points: `5.00 mm` end plate (up from `2.10 mm`) with an `R5.0` concave root fillet, plus dual tapered `ID 19.0 mm` internal sleeves reinforcing both the flange root (`5.50 mm` wall) and threaded mounting stub (`4.44 mm` root wall, over `3x` stock). Ships in `0%` Classical Solid, `50%` Aerospace Topo, and `80%` Biomimetic Exo Frame variants.
+* **Process**: 3D print upright on `Z = 0`, PETG/ASA, zero supports (`0.01%` custom overhangs), `0.16 mm` layers for crisp threads, `5` walls, `30%` gyroid.
+* **Status**: Verified. All 3 STLs watertight single manifolds (`30.03` to `36.37 cm3`, `~38.1` to `46.2 g` PETG), `109.002 mm` height.
+* **Build**: `python src/elegoo-neptune-3-spool/neptune3_spool_remix.py`
+* **Docs**: [`readme.md`](./src/elegoo-neptune-3-spool/readme.md)
+* **Exports**: [`exports/`](./src/elegoo-neptune-3-spool/exports) (3 binary STLs: `solid_0pct`, `aero_50pct`, `alien_80pct`)
+
 ### [8ft Maker Station](./src/8ft-maker-station/readme.md)
 
 <img src="./src/8ft-maker-station/thumbnail.png" width="480" alt="8ft maker station workbench render">
@@ -152,12 +177,12 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 
 <img src="./src/thinkvision-qi2-mount/thumbnail.png" width="480" alt="ThinkVision T24i Qi2 mount family hero studio render">
 
-* **What**: 10 variant SIMP topology optimized (Alien Meter 60%) wireless charger mount family for the ESR Qi2 puck (`58.75 x 8.50 mm` with `6 x 6 x 29 mm` rigid neck and `6.2 x 11.0 x 42.0 mm` USB C plug) on a 2x2 ThinkVision T24i array (`16.5 mm` bezel, `2.0 mm` frame). Open `195 deg` C cradle (`59.25 mm` bore), `0.15 mm` recessed zero gap retention bevel, compliant flex tips, flush contoured `14.40 x 10.55 mm` collar/neck tunnel (`1.00 mm` solid front fascia, zero overhanging lip points), `14.00 x 9.40 mm` open back arm and rear VHB wing USB C pass through channel (`>= +3.0 mm` clearance over the connector), and 3 axis zero roll optical compensation (`0 deg` and `21.8 deg` pitched monitors aimed `11.0 deg` down at `12.0 deg` inward yaw).
-* **Process**: 3D print flat as exported (Side mounts Cradle Back Down, Top mounts Face Down, `26.8 to 38.7 cm2` bed contact), PETG/ASA, 4 walls, 25% gyroid, tree supports touching buildplate only (block supports inside rear cord channel).
-* **Status**: Verified. All 10 STLs manifold single shell (`29.54` to `46.67 cm3`), Q4 SIMP compliance verified, `0.000 mm3` 3D boolean connector and floating lip interference, and flat bed contact checks passed.
+* **What**: 18 variant SIMP topology optimized (Alien Meter 60%) wireless charger mount family for the ESR Qi2 puck (`58.75 x 8.50 mm` with `6 x 6 x 29 mm` rigid neck and `6.2 x 11.0 x 42.0 mm` USB C plug) on a 2x2 ThinkVision T24i array (`16.5 mm` bezel, `2.0 mm` frame). Open `195 deg` C cradle (`59.25 mm` bore), `0.15 mm` recessed zero gap retention bevel, compliant flex tips, flush contoured `14.40 x 10.55 mm` USB C plug feed window (`r = 30.5 to 50.0 mm`, `1.00 mm` solid front fascia, zero overhanging lip spikes) stepping down to a `7.40 mm` rigid neck tail pocket and sleek `5.40 x 6.40 mm` vaulted braided cord channel with staggered `0.75 mm` snap in retention detents along the arm and rear VHB wing, and 3 axis zero roll optical compensation across 5 styles (`0 deg` and `21.8 deg` pitched monitors at `12.0 deg` yaw, centered top saddle, plus `45.0 deg` inward yaw side mounts targeting centered Zoom landscape selfie framing at `32 in` / `813 mm` viewer distance).
+* **Process**: 3D print flat as exported (Side mounts Cradle Back Down, Top mounts Face Down, `27.1 to 47.4 cm2` bed contact), PETG/ASA, 4 walls, 25% gyroid, tree supports touching buildplate only (block supports inside rear cord channel).
+* **Status**: Verified. All 18 STLs manifold single shell (`31.14` to `60.55 cm3`), Q4 SIMP compliance verified, `0.000 mm3` 3D boolean plug feed window, wing cord, and floating lip interference, phone bezel clearance verified, and flat bed contact checks passed.
 * **Build**: `python src/thinkvision-qi2-mount/qi2_monitor_mount.py --all --previews`
 * **Docs**: [`readme.md`](./src/thinkvision-qi2-mount/readme.md)
-* **Exports**: [`exports/`](./src/thinkvision-qi2-mount/exports) (10 binary STLs across Styles 1, 2, and 3)
+* **Exports**: [`exports/`](./src/thinkvision-qi2-mount/exports) (18 binary STLs across Styles 1 through 5)
 
 ## Repository layout
 
@@ -167,11 +192,13 @@ Supporting infra: [`src/live/`](./src/live/readme.md) holds one live FreeCAD scr
 │   ├── GTA VI lightbox/    # design1 WLED lightbox (built) + design2 statue (planned)
 │   ├── 10in-rack-2u-lcd/   # Dual 3.5 in LCD tray
 │   ├── 10in-rack-lcd-kvm/  # LCD plus JetKVM Mini plates, 3.5 and 5.0 variants
+│   ├── 10in-rack-2u-dual-lcd-kvm/  # Dual vertical 3.5 in LCD + dual JetKVM Mini (86.9 mm, aero truss)
 │   ├── 10in-rack-um780xtx-tray/  # 2U Minisforum UM780XTX carrier tray
 │   ├── 10in-rack-thinkpad-dock-tray/  # 1U ThinkPad dock carrier tray
 │   ├── 10in-rack-thinkpad-dock-face/  # 1U ThinkPad dock faceplate
 │   ├── 10in-rack-s25-0802tp-tray/  # NICGIGA switch tray (1U flange, protrudes up)
 │   ├── spool-brackets/     # EMT conduit spool brackets + collar
+│   ├── elegoo-neptune-3-spool/  # Reinforced Neptune 3 Pro spool holder (0/50/80% variants)
 │   ├── 8ft-maker-station/  # Lumber workbench + cut list
 │   ├── bic-lighter-case/   # NOLA embossed BIC lighter sleeve remix
 │   ├── thinkvision-qi2-mount/  # SIMP topology optimized ESR Qi2 monitor mounts

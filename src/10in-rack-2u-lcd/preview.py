@@ -15,43 +15,31 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ---- Layout mirror of rack_plate_freecad.py (keep in sync) ----
 PANEL_W, PANEL_H, FACE_T = 253.0, 88.1, 4.0
-HOLE_DX, HOLE_DY, HOLE_D = 236.5, 44.45, 8.0
+HOLE_DX, HOLE_DY, HOLE_D = 236.5, 76.20, 8.0
 SLOT_EXTRA, CORNER_R = 4.0, 3.0
-MOD_W, MOD_H, MOD_T = 85.0, 55.0, 8.0
+MOD_W, MOD_H, MOD_T = 86.24, 56.14, 7.80
 ACTIVE_W, ACTIVE_H = 74.0, 49.0
-POCKET_CLR, WALL_T, TUB_D = 0.4, 2.5, 14.0
-WINDOW_W, WINDOW_H = 80.0, 52.0
+POCKET_CLR, WALL_T, CENTER_WALL_T, LCD_LIP_T = 0.68, 4.00, 6.00, 1.80
+TUB_D = 12.80
+WINDOW_W, WINDOW_H = 77.0, 52.0
 BEZEL_L, BEZEL_R, BEZEL_T, BEZEL_B = 2.8, 8.7, 3.0, 3.0
 BAY_MODE = "offset"
 LIP_MIN = 1.0
-HOOK_OFF, HOOK_W = 21.0, 6.0
-TOOTH_Z0, MOD_REAR_Z = 12.5, 12.0
+HOOK_OFF, HOOK_W = 26.0, 8.4
+TOOTH_Z0, MOD_REAR_Z = 10.35, 9.60
 
 POCKET_W = MOD_W + 2 * POCKET_CLR
 POCKET_H = MOD_H + 2 * POCKET_CLR
-TRAY_W = 2 * POCKET_W + 3 * WALL_T
+TRAY_W = 2 * POCKET_W + 2 * WALL_T + CENTER_WALL_T
 TRAY_H = POCKET_H + 2 * WALL_T
-Z1 = FACE_T + TUB_D
+Z1 = 16.80
 
 # Mirror of bay_layout(): module centers, active centers, solved windows.
-# HANDEDNESS: viewer looks from -Z so CAD +X appears viewer-LEFT; the
-# viewer-frame bezel offset negates into CAD, and front() negates X.
 OX = (BEZEL_R - BEZEL_L) / 2.0
 OY = (BEZEL_B - BEZEL_T) / 2.0
-_BASE = (POCKET_W + WALL_T) / 2.0
-_MODS = [(-_BASE - OX, -OY, +1), (+_BASE - OX, -OY, +1)] \
-    if BAY_MODE != "rotated" else [(-_BASE, 0.0, +1), (+_BASE, 0.0, -1)]
-_HALF_W, _HALF_H = WINDOW_W / 2.0, WINDOW_H / 2.0
-for _mx, _my, _s in _MODS:
-    _ax, _ay = _s * OX, _s * OY
-    _aw, _ah = MOD_W / 2.0 - LIP_MIN, MOD_H / 2.0 - LIP_MIN
-    _HALF_W = min(_HALF_W, ACTIVE_W / 2.0 + min(
-        (_ax - ACTIVE_W / 2.0) + _aw,
-        _aw - (_ax + ACTIVE_W / 2.0)))
-    _HALF_H = min(_HALF_H, ACTIVE_H / 2.0 + min(
-        (_ay - ACTIVE_H / 2.0) + _ah,
-        _ah - (_ay + ACTIVE_H / 2.0)))
-WIN_W, WIN_H = 2 * _HALF_W, 2 * _HALF_H
+_BASE = (POCKET_W + CENTER_WALL_T) / 2.0
+_MODS = [(-_BASE - OX, -OY, +1), (+_BASE - OX, -OY, +1)]
+WIN_W, WIN_H = WINDOW_W, WINDOW_H
 BAYS = [(mx, my, mx + s * OX, my + s * OY) for mx, my, s in _MODS]
 
 
@@ -116,31 +104,28 @@ def section(ox, oy, s):
         return oy - y * s
 
     p = []
-    # tray top/bottom walls (z 4..18)
+    # tray top/bottom walls (z 4..16.8)
     for wy0, wy1 in ((y1 - WALL_T, y1), (y0, y0 + WALL_T)):
         p.append(f'<rect x="{X(FACE_T):.1f}" y="{Y(wy1):.1f}" '
-                 f'width="{TUB_D * s:.1f}" height="{(wy1 - wy0) * s:.1f}" fill="#2a2a30"/>')
-    # bezel with window gap (face at left)
+                 f'width="{(Z1 - FACE_T) * s:.1f}" height="{(wy1 - wy0) * s:.1f}" fill="#2a2a30"/>')
+    # bezel with stepped 1.80mm LCD lip
     for wy0, wy1 in ((WINDOW_H / 2, y1), (y0, -WINDOW_H / 2)):
         p.append(f'<rect x="{X(0):.1f}" y="{Y(wy1):.1f}" '
-                 f'width="{FACE_T * s:.1f}" height="{(wy1 - wy0) * s:.1f}" fill="#17171b" '
+                 f'width="{LCD_LIP_T * s:.1f}" height="{(wy1 - wy0) * s:.1f}" fill="#25252c" '
                  f'stroke="#555" stroke-width="0.5"/>')
-    # module block seated against bezel
-    p.append(f'<rect x="{X(FACE_T):.1f}" y="{Y(mod_y1):.1f}" '
+    # module block seated forward at Z=1.80..9.60
+    p.append(f'<rect x="{X(LCD_LIP_T):.1f}" y="{Y(mod_y1):.1f}" '
              f'width="{MOD_T * s:.1f}" height="{MOD_H * s:.1f}" '
              f'fill="#12325a" stroke="#4a6fa5" stroke-width="1"/>')
-    # hook finger + catch tooth above module rear
-    fy1 = mod_y1 + 0.1 + 1.4
-    p.append(f'<rect x="{X(FACE_T):.1f}" y="{Y(fy1):.1f}" '
-             f'width="{(14.5 - FACE_T) * s:.1f}" height="{1.4 * s:.1f}" fill="#c7a15c"/>')
-    tx = [(fy1 - 0.5, TOOTH_Z0), (mod_y1 - 1.0, TOOTH_Z0), (fy1 - 0.5, 14.5)]
-    pts = " ".join(f"{X(z):.1f},{Y(y):.1f}" for y, z in tx)
-    p.append(f'<polygon points="{pts}" fill="#c7a15c" stroke="#7a5f2a" stroke-width="0.5"/>')
-    # labels
-    p.append(f'<text x="{X(FACE_T + MOD_T / 2):.1f}" y="{Y(0) + 4:.1f}" '
-             f'font-family="monospace" font-size="10" fill="#cfe3ff" text-anchor="middle">LCD 8</text>')
-    p.append(f'<text x="{X(16.5):.1f}" y="{Y(mod_y1 + 3.5):.1f}" '
-             f'font-family="monospace" font-size="10" fill="#c7a15c">snap hook</text>')
+    # Option 1 curved Omega retainer bar spanning vertically across pocket
+    p.append(f'<rect x="{X(10.35):.1f}" y="{Y(31.35):.1f}" '
+             f'width="{3.30 * s:.1f}" height="{62.70 * s:.1f}" fill="#e0861c" opacity="0.88"/>')
+    p.append(f'<path d="M {X(13.65):.1f} {Y(10.0):.1f} A {10.0 * s:.1f} {10.0 * s:.1f} 0 0 1 {X(13.65):.1f} {Y(-10.0):.1f}" '
+             f'fill="none" stroke="#e0861c" stroke-width="3.2"/>')
+    p.append(f'<text x="{X(LCD_LIP_T + MOD_T / 2):.1f}" y="{Y(0) + 4:.1f}" '
+             f'font-family="monospace" font-size="10" fill="#cfe3ff" text-anchor="middle">LCD 7.8</text>')
+    p.append(f'<text x="{X(18.5):.1f}" y="{Y(14.0):.1f}" '
+             f'font-family="monospace" font-size="10" fill="#e0861c">Omega clip</text>')
     p.append(f'<text x="{X(0):.1f}" y="{Y(y1 + 6):.1f}" '
              f'font-family="monospace" font-size="10" fill="#ddd">FRONT</text>')
     p.append(f'<text x="{X(Z1):.1f}" y="{Y(y1 + 6):.1f}" '
@@ -158,7 +143,7 @@ def write_svg(path):
   <rect width="700" height="810" fill="#0a0a0c"/>
   <text x="20" y="30" font-family="monospace" font-size="15" fill="#fff">FRONT (rack face, windows + module ghosts)</text>
     {front(fx, fy, s_front)}
-  <text x="20" y="{front_bottom + 30:.1f}" font-family="monospace" font-size="15" fill="#fff">BAY SECTION 6:1 (bezel, seated LCD, snap hook)</text>
+  <text x="20" y="{front_bottom + 30:.1f}" font-family="monospace" font-size="15" fill="#fff">BAY SECTION 6:1 (1.8mm lip, LCD 7.8, Omega clip)</text>
     {section(sx, sy, s_sec)}
 </svg>
 '''

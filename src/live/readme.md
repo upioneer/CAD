@@ -13,6 +13,7 @@
 
 * `live_10in_rack_2u_lcd.py` -> `src/10in-rack-2u-lcd/rack_plate_freecad.py`
 * `live_10in_rack_lcd_kvm.py` -> `src/10in-rack-lcd-kvm/kvm_plate_freecad.py`
+* `live_10in_rack_2u_dual_lcd_kvm.py` -> `src/10in-rack-2u-dual-lcd-kvm/dual_lcd_kvm_plate_freecad.py`
 * `live_8ft_maker_station_cad.py` -> `src/8ft-maker-station/cad/workbench_freecad.py`
 * `live_gta_vi_lightbox_design1_wled_lightbox.py` -> `src/GTA VI lightbox/design1-wled-lightbox/lightbox_freecad.py`
 * `live_spool_brackets.py` -> `src/spool-brackets/spool_bracket.py`

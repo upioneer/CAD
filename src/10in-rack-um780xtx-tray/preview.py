@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ---- Layout mirror of um780xtx_tray_freecad.py (keep in sync) ----
 PANEL_W, PANEL_H, FACE_T = 253.0, 88.1, 4.0
-HOLE_DX, HOLE_DY, HOLE_D = 236.5, 44.45, 8.0
+HOLE_DX, HOLE_DY, HOLE_D = 236.5, 76.20, 8.0
 SLOT_EXTRA, CORNER_R = 4.0, 3.0
 PC_W, PC_H, PC_D = 130.0, 61.0, 127.0
 PC_CX = 0.0

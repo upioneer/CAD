@@ -66,6 +66,8 @@
 
 * **Topology Optimization Pre Build Intake:** After receiving the specifications and requirements for any new structural or mechanical CAD model and BEFORE generating CAD geometry, agents MUST proactively probe the user on whether Topology Optimization should be applied and at what Alien Meter intensity (e.g., `0%` classical prismatic, `40% to 60%` aerospace or biomimetic truss, or `75%+` aggressive skeletal exo frame), confirming printability and structural tradeoffs first.
 
+* **Rack Faceplate Mounting Hole Standard:** For all new rack faceplates and trays (10in mini racks and standard 19in racks), place the four face mounting holes or slots at the top most and bottom most EIA 310 holes of the rack U span rather than the middle hole per U. Use `HOLE_DY_MM = N * 44.45 - 12.70` (`31.75 mm` for 1U, `76.20 mm` for 2U, `120.65 mm` for 3U), and verify at least `1.2 mm` solid vertical rim web above and below the outer slots on trimmed height plates.
+
 ## Immutable Constraints
 * **CRITICAL - PROJECT ROOT CONTAINMENT:** NEVER escape, read from, write to, or execute commands in parent or external directories outside the project root directory unless there is explicit reasoning provided with a direct request for human approval. All file modifications, directory traversals, and command executions must remain strictly confined within the project root boundary.
 * **CRITICAL - EXPLICIT CONSENT FOR PUSHING:** NEVER execute a `git push` (or any command that modifies a remote repository) without the user's explicit, direct permission for that specific push action. You must ALWAYS pause execution, summarize what is about to be pushed, and ask the user for authorization. Do not assume consent based on previous instructions or context.
