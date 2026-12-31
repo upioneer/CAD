@@ -1,0 +1,93 @@
+{
+  "model": "6ch-classic",
+  "params": {
+    "channel_count": 6,
+    "channel_dia_mm": 15.875,
+    "channel_len_mm": 101.6,
+    "channel_taper_ratio": 1.0,
+    "body_w_mm": 115.45,
+    "body_l_mm": 112.8,
+    "half_h_mm": 10.6,
+    "closed_h_mm": 21.2,
+    "magnet_dia_mm": 10.0,
+    "magnet_h_mm": 0.95,
+    "magnet_count_per_half": 6,
+    "magnet_pocket_z0_mm": 9.0,
+    "magnet_pocket_z1_mm": 10.2,
+    "magnet_skin_mm": 0.4,
+    "layer_h_mm": 0.2,
+    "pause_layer": 52,
+    "outline_deboss_mm": 0.6,
+    "lip_clr_mm": 0.35
+  },
+  "exports": {
+    "base": {
+      "stl": "pocket_case_6ch_base.stl",
+      "status": "Error.NoError",
+      "shells": 7,
+      "tris": 3932,
+      "volume_cm3": 92.13,
+      "est_petg_g": 49.1,
+      "bed_contact_cm2": 140.9,
+      "bridge_cm2": 5.12,
+      "unintended_ov_gt50_cm2": 0.0,
+      "bbox_mm": [
+        135.89,
+        140.44,
+        12.2
+      ],
+      "z_min": 0.0
+    },
+    "lid_classic": {
+      "stl": "pocket_case_6ch_lid_classic.stl",
+      "status": "Error.NoError",
+      "shells": 7,
+      "tris": 2828,
+      "volume_cm3": 89.13,
+      "est_petg_g": 47.5,
+      "bed_contact_cm2": 140.9,
+      "bridge_cm2": 5.12,
+      "unintended_ov_gt50_cm2": 0.0,
+      "bbox_mm": [
+        135.89,
+        140.44,
+        10.6
+      ],
+      "z_min": 0.0
+    },
+    "fit_coupon": {
+      "stl": "pocket_case_6ch_fit_coupon.stl",
+      "status": "Error.NoError",
+      "shells": 4,
+      "tris": 1310,
+      "volume_cm3": 11.18,
+      "est_petg_g": 6.0,
+      "bed_contact_cm2": 13.3,
+      "bridge_cm2": 1.71,
+      "unintended_ov_gt50_cm2": 0.0,
+      "bbox_mm": [
+        72.22,
+        32.22,
+        12.2
+      ],
+      "z_min": 0.0
+    }
+  },
+  "checks": {
+    "lip_mid_clr_mm_range": [
+      0.35,
+      0.35
+    ],
+    "lip_top_bevel_min_clr_mm": 0.64,
+    "lid_wiggle_030_mm3": 0.0011,
+    "lid_close_sweep_mm3": 0.0,
+    "shear_lock_x15_mm3": 374.36,
+    "shear_lock_y15_mm3": 383.71,
+    "all_lids_seated_mm3": 0.0028,
+    "payload_cylinders_mm3": 0.0,
+    "magnets_seated_mm3": 0.0,
+    "magnet_count_total": 12,
+    "magnet_skin_min_fill_pct": 100.0,
+    "all_passed": true
+  }
+}

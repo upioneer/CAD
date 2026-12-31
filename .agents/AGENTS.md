@@ -73,6 +73,11 @@
 
 * **Rack Faceplate Mounting Hole Standard:** For all new rack faceplates and trays (10in mini racks and standard 19in racks), place the four face mounting holes or slots at the top most and bottom most EIA 310 holes of the rack U span rather than the middle hole per U. Use `HOLE_DY_MM = N * 44.45 - 12.70` (`31.75 mm` for 1U, `76.20 mm` for 2U, `120.65 mm` for 3U), and verify at least `1.2 mm` solid vertical rim web above and below the outer slots on trimmed height plates.
 
+* **CAD Tools Skill Upstream Sync Protocol:**
+  * Before starting any new CAD part or model, and whenever asked ad hoc by the user, run `python project_details/playbooks/sync_cad_tools_skill.py --check` to compare local `.skills/cad-tools` against the upstream repository configured in `.env` (`CAD_TOOLS_UPSTREAM_REPO`, `CAD_TOOLS_UPSTREAM_BRANCH`, `CAD_TOOLS_UPSTREAM_PATH`).
+  * If `--check` reports `OUT_OF_SYNC` (exit code `2`, newer `meta.json` version such as `v20` or newer upstream file changes), pause and prompt the user with the local vs upstream version, commit summary, and changed file count before refreshing.
+  * Upon user approval (or when explicitly instructed to self update), run `python project_details/playbooks/sync_cad_tools_skill.py --apply` to refresh `.skills/cad-tools` from upstream and reload `.skills/cad-tools/SKILL.md`.
+
 ## Immutable Constraints
 * **CRITICAL - PROJECT ROOT CONTAINMENT:** NEVER escape, read from, write to, or execute commands in parent or external directories outside the project root directory unless there is explicit reasoning provided with a direct request for human approval. All file modifications, directory traversals, and command executions must remain strictly confined within the project root boundary.
 * **CRITICAL - EXPLICIT CONSENT FOR PUSHING:** NEVER execute a `git push` (or any command that modifies a remote repository) without the user's explicit, direct permission for that specific push action. You must ALWAYS pause execution, summarize what is about to be pushed, and ask the user for authorization. Do not assume consent based on previous instructions or context.

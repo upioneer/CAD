@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Dual vertical 3.5in LCD + dual JetKVM Mini rack plate schematic preview (Rev 2).
+Dual vertical 3.5in LCD + dual JetKVM Mini rack plate schematic preview (Rev 4).
 
 Pure standard library (no FreeCAD). Mirrors dual_lcd_kvm_plate_freecad.py
 and writes preview.svg in the repository's dark schematic house style.
@@ -13,7 +13,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# ---- Layout mirror of dual_lcd_kvm_plate_freecad.py (Rev 2, keep in sync) ----
+# ---- Layout mirror of dual_lcd_kvm_plate_freecad.py (Rev 4, keep in sync) ----
 PANEL_W, PANEL_H, FACE_T = 253.0, 88.1, 4.0
 LCD_LIP_T = 1.80
 HOLE_DX, HOLE_DY, HOLE_D = 236.5, 76.20, 8.0
@@ -34,11 +34,23 @@ LCD_PY1 = LCD_PY0 + LCD_H               # +43.59 (0.46mm inside top)
 LCD_MCY = (LCD_PY0 + LCD_PY1) / 2.0     # +0.47
 LCD_AY = LCD_MCY + LCD_OY               # +3.42
 
-# Option 1 rear Omega-spring retaining bar slots
-CLIP_SLOT_Y = 31.0
-CLIP_SLOT_H = 8.40
-CLIP_SLOT_Z0, CLIP_SLOT_Z1 = 10.15, 13.85
-CLIP_BEAM_Z0 = 10.20
+# Full-width rigid sliding cross-bar & wall slots (shifted 1.25mm forward)
+BAR_SLOT_Y = 31.0
+BAR_SLOT_H = 8.40
+BAR_SLOT_Z0, BAR_SLOT_Z1 = 8.90, 13.15
+BAR_H = 7.80
+BAR_SPINE_Z0, BAR_SPINE_Z1 = 9.75, 12.95
+BAR_PAD_CREST_Z = 9.00
+BAR_HEAD_X0, BAR_HEAD_X1, BAR_HEAD_Z1 = 64.75, 73.75, 17.50
+BAR_EXIT_X0, BAR_BARB_Z1 = -74.00, 13.70
+
+# Strengthened continuous bottom stiffening beam + 22mm chamfered USB-C slots
+BOT_CABLE_SLOT_W = 22.0
+BOT_CABLE_SLOT_Z0, BOT_CABLE_SLOT_Z1 = 2.20, 14.50
+BOT_WALL_Z1 = 20.00
+BOT_BEAM_H = 3.50
+BOT_BEAM_RAMP_Z0, BOT_BEAM_RAMP_Z1 = 10.50, 12.60
+GUSSET_Z_ROOT = 8.4
 
 # JetKVM Mini (+0.10mm/side gentle outward relief -> 43.00mm pocket)
 MINI_W, MINI_H, MINI_D = 42.0, 42.0, 22.9
@@ -154,9 +166,13 @@ def front(ox, oy, s):
         p.append(rect(mcx, LCD_AY, WIN_W, WIN_H,
                       fill="#05070c", stroke="#ff2fb3", **{"stroke-width": "1.5"}))
         # Retainer clip bar dashed behind window at Y = +/-31.0
-        for sy in (1, -1):
-            p.append(rect(mcx, sy * CLIP_SLOT_Y, LCD_PW + 2.4, 7.6, "3 2",
-                          fill="none", stroke="#e0861c", **{"stroke-width": "0.9"}))
+        pass
+    # Continuous full-width sliding cross-bars spanning BOTH LCD bays + all 3 walls
+    bar_cx = (BAR_EXIT_X0 + BAR_HEAD_X1) / 2.0
+    bar_w = BAR_HEAD_X1 - BAR_EXIT_X0
+    for sy in (1, -1):
+        p.append(rect(bar_cx, sy * BAR_SLOT_Y, bar_w, BAR_H, "3 2",
+                      fill="none", stroke="#e0861c", **{"stroke-width": "1.0"}))
 
     # 2x JetKVM Mini bays
     for sx in (1, -1):
@@ -167,8 +183,8 @@ def front(ox, oy, s):
                       fill="#05070c", stroke="#ff2fb3", **{"stroke-width": "1.5"}))
 
     p.append(f'<text x="{X(PANEL_W / 2):.1f}" y="{Y(PY0) + 17:.1f}" '
-             f'font-family="monospace" font-size="10" fill="#ddd">'
-             f'253.0 x 88.1mm | 220mm tray (8.75in) | 1.8mm LCD lip | 40mm dual notches | 4 Vent Styles</text>')
+             f'font-family="monospace" font-size="9.5" fill="#ddd">'
+             f'253.0 x 88.1mm | 220mm tray (8.75in) | 20mm bot beam + 22mm USB-C | Sliding Cross Bar</text>')
     return "\n    ".join(p)
 
 
@@ -190,10 +206,20 @@ def section_lcd_side(ox, oy, s):
     p.append(f'<rect x="{X(0):.1f}" y="{Y(LCD_PY0):.1f}" '
              f'width="{FACE_T * s:.1f}" height="{LCD_BOT_STOP_H * s:.1f}" '
              f'fill="#17171b" stroke="#555" stroke-width="0.6"/>')
-    # Bottom-only corner rest ledge (1.40mm tall, TOP IS OPEN!)
-    p.append(f'<rect x="{X(LCD_LIP_T):.1f}" y="{Y(LCD_PY0):.1f}" '
-             f'width="{(CORNER_STOP_Z1 - LCD_LIP_T) * s:.1f}" height="{LCD_BOT_STOP_H * s:.1f}" '
-             f'fill="#2a2a30" stroke="#4ac6b7" stroke-width="0.8"/>')
+    # Continuous 20.0mm deep bottom stiffening beam (45-deg ramp from 1.40 to 3.50mm)
+    bot_pts = [
+        (LCD_LIP_T, PY0), (BOT_WALL_Z1, PY0),
+        (BOT_WALL_Z1, PY0 + BOT_BEAM_H),
+        (BOT_BEAM_RAMP_Z1, PY0 + BOT_BEAM_H),
+        (BOT_BEAM_RAMP_Z0, LCD_PY0),
+        (LCD_LIP_T, LCD_PY0),
+    ]
+    bd = " ".join(f"{X(z):.1f},{Y(y):.1f}" for z, y in bot_pts)
+    p.append(f'<polygon points="{bd}" fill="#2a2a30" stroke="#4ac6b7" stroke-width="0.9"/>')
+    # Dashed 22.0mm bottom USB-C slot indicator (Z=2.20..14.50)
+    p.append(f'<rect x="{X(BOT_CABLE_SLOT_Z0):.1f}" y="{Y(PY0 + BOT_BEAM_H):.1f}" '
+             f'width="{(BOT_CABLE_SLOT_Z1 - BOT_CABLE_SLOT_Z0) * s:.1f}" height="{BOT_BEAM_H * s:.1f}" '
+             f'fill="none" stroke="#e07a5f" stroke-width="0.9" stroke-dasharray="3 2"/>')
     # LCD module (56.14 x 86.24 x 7.80mm seated forward at Z=1.80..9.60)
     p.append(f'<rect x="{X(LCD_LIP_T):.1f}" y="{Y(LCD_PY1):.1f}" '
              f'width="{LCD_T * s:.1f}" height="{LCD_H * s:.1f}" '
@@ -205,21 +231,24 @@ def section_lcd_side(ox, oy, s):
     p.append(f'<rect x="{X(2.60):.1f}" y="{Y(20.0):.1f}" '
              f'width="{(LCD_TUB_Z1 - 2.60) * s:.1f}" height="{40.0 * s:.1f}" '
              f'fill="none" stroke="#e07a5f" stroke-width="0.9" stroke-dasharray="3 2"/>')
-    # Retainer clip cross-sections at Y = +/-31.0
+    # Cross-bar slots + spine + forward leaf pad at Y = +/-31.0
     for sy in (1, -1):
-        cy = sy * CLIP_SLOT_Y
-        p.append(f'<rect x="{X(CLIP_SLOT_Z0):.1f}" y="{Y(cy + CLIP_SLOT_H / 2):.1f}" '
-                 f'width="{(CLIP_SLOT_Z1 - CLIP_SLOT_Z0) * s:.1f}" height="{CLIP_SLOT_H * s:.1f}" '
+        cy = sy * BAR_SLOT_Y
+        p.append(f'<rect x="{X(BAR_SLOT_Z0):.1f}" y="{Y(cy + BAR_SLOT_H / 2):.1f}" '
+                 f'width="{(BAR_SLOT_Z1 - BAR_SLOT_Z0) * s:.1f}" height="{BAR_SLOT_H * s:.1f}" '
                  f'fill="none" stroke="#888" stroke-width="0.8" stroke-dasharray="2 2"/>')
-        p.append(f'<rect x="{X(CLIP_BEAM_Z0):.1f}" y="{Y(cy + 3.8):.1f}" '
-                 f'width="{3.3 * s:.1f}" height="{7.6 * s:.1f}" '
-                 f'fill="#e0861c" opacity="0.9" stroke="#a85c0a" stroke-width="0.6"/>')
+        p.append(f'<rect x="{X(BAR_SPINE_Z0):.1f}" y="{Y(cy + BAR_H / 2):.1f}" '
+                 f'width="{(BAR_SPINE_Z1 - BAR_SPINE_Z0) * s:.1f}" height="{BAR_H * s:.1f}" '
+                 f'fill="#e0861c" opacity="0.92" stroke="#a85c0a" stroke-width="0.6"/>')
+        p.append(f'<rect x="{X(BAR_PAD_CREST_Z):.1f}" y="{Y(cy + BAR_H / 2):.1f}" '
+                 f'width="{(BAR_SPINE_Z0 - BAR_PAD_CREST_Z) * s:.1f}" height="{BAR_H * s:.1f}" '
+                 f'fill="#f2b25c" opacity="0.85"/>')
     p.append(f'<text x="{X(LCD_TUB_Z1 / 2):.1f}" y="{Y(PY1) - 6:.1f}" '
              f'font-family="monospace" font-size="9" fill="#4ac6b7" text-anchor="middle">'
              f'OPEN TOP (+0.46)</text>')
     p.append(f'<text x="{X(LCD_TUB_Z1 / 2):.1f}" y="{Y(PY0) + 14:.1f}" '
-             f'font-family="monospace" font-size="10" fill="#ddd" text-anchor="middle">'
-             f'LCD BAY (OPTION 1 CLIP)</text>')
+             f'font-family="monospace" font-size="9.5" fill="#ddd" text-anchor="middle">'
+             f'LCD BAY (SLIDING BAR + 20mm BEAM)</text>')
     return "\n    ".join(p)
 
 
@@ -260,7 +289,7 @@ def section_mini_side(ox, oy, s):
         td = " ".join(f"{X(z):.1f},{Y(y):.1f}" for z, y in tpts)
         p.append(f'<polygon points="{td}" fill="#c7a15c" stroke="#7a5f2a" stroke-width="0.5"/>')
     for sy in (1, -1):
-        pts = [(FACE_T, sy * MINI_BAND_Y1), (FACE_T, sy * 41.5), (12.0, sy * MINI_BAND_Y1)]
+        pts = [(FACE_T, sy * MINI_BAND_Y1), (FACE_T, sy * 41.5), (GUSSET_Z_ROOT, sy * MINI_BAND_Y1)]
         d = " ".join(f"{X(z):.1f},{Y(y):.1f}" for z, y in pts)
         p.append(f'<polygon points="{d}" fill="none" stroke="#4ac6b7" '
                  f'stroke-width="1" stroke-dasharray="3 2"/>')
@@ -305,16 +334,32 @@ def section_horizontal_clips(ox, oy, s):
         p.append(f'<rect x="{X(mcx + LCD_W / 2):.1f}" y="{Z(LCD_LIP_T):.1f}" '
                  f'width="{LCD_W * s:.1f}" height="{LCD_T * s:.1f}" '
                  f'fill="#12325a" stroke="#4a6fa5" stroke-width="0.8"/>')
-        # Retainer clip bar engaging 1.2mm into both wall slots + center Omega arch hint
-        p.append(f'<rect x="{X(mcx + LCD_PW / 2 + 1.2):.1f}" y="{Z(CLIP_BEAM_Z0):.1f}" '
-                 f'width="{(LCD_PW + 2.4) * s:.1f}" height="{3.0 * s:.1f}" '
-                 f'fill="#e0861c" opacity="0.9"/>')
-        p.append(f'<path d="M {X(mcx + 7.5):.1f} {Z(CLIP_BEAM_Z0 + 3.0):.1f} '
-                 f'A {7.5 * s:.1f} {7.5 * s:.1f} 0 0 0 {X(mcx - 7.5):.1f} {Z(CLIP_BEAM_Z0 + 3.0):.1f}" '
-                 f'fill="none" stroke="#e0861c" stroke-width="2.2"/>')
+    # Full-width sliding cross-bar spine (X=-74.0..+64.75, Z=9.75..12.95)
+    p.append(f'<rect x="{X(BAR_HEAD_X0):.1f}" y="{Z(BAR_SPINE_Z0):.1f}" '
+             f'width="{(BAR_HEAD_X0 - BAR_EXIT_X0) * s:.1f}" height="{(BAR_SPINE_Z1 - BAR_SPINE_Z0) * s:.1f}" '
+             f'fill="#e0861c" opacity="0.92" stroke="#a85c0a" stroke-width="0.5"/>')
+    # +X T-head stop shoulder (X=64.75..73.75, Z=9.75..17.50)
+    p.append(f'<rect x="{X(BAR_HEAD_X1):.1f}" y="{Z(BAR_SPINE_Z0):.1f}" '
+             f'width="{(BAR_HEAD_X1 - BAR_HEAD_X0) * s:.1f}" height="{(BAR_HEAD_Z1 - BAR_SPINE_Z0) * s:.1f}" '
+             f'fill="#e0861c" opacity="0.95" stroke="#a85c0a" stroke-width="0.6"/>')
+    # -X split-tip detent barb (X=-64.8..-71.2, Z=12.95..13.70)
+    bpts = [(-64.8, BAR_SPINE_Z1), (-66.0, BAR_BARB_Z1), (-67.2, BAR_BARB_Z1), (-71.2, BAR_SPINE_Z1)]
+    bd = " ".join(f"{X(bx):.1f},{Z(bz):.1f}" for bx, bz in bpts)
+    p.append(f'<polygon points="{bd}" fill="#e0861c" stroke="#a85c0a" stroke-width="0.5"/>')
+    # Dual forward-bowed leaf-spring pads cresting to Z=9.00 over X=+/-31.75 +/- 17.0
+    import math
+    for sx in (1, -1):
+        mcx = sx * LCD_MCX
+        fpts = []
+        for i in range(21):
+            u = i / 20.0
+            px = mcx - 17.0 + 34.0 * u
+            pz = BAR_SPINE_Z0 - (BAR_SPINE_Z0 - BAR_PAD_CREST_Z) * 0.5 * (1.0 - math.cos(2.0 * math.pi * u))
+            fpts.append(f"{X(px):.1f},{Z(pz):.1f}")
+        p.append(f'<polyline points="{" ".join(fpts)}" fill="none" stroke="#f2b25c" stroke-width="2.0"/>')
     p.append(f'<text x="{ox:.1f}" y="{Z(MINI_Z1) + 16:.1f}" '
-             f'font-family="monospace" font-size="9.5" fill="#ddd" text-anchor="middle">'
-             f'PLAN SECTION: SMOOTH 57.50mm POCKETS + OPTION 1 OMEGA RETAINING BARS (NO SIDE HOOKS)</text>')
+             f'font-family="monospace" font-size="8.8" fill="#ddd" text-anchor="middle">'
+             f'PLAN SECTION: FULL WIDTH SLIDING CROSS BAR (T HEAD + DUAL LEAF PADS + DETENT BARB)</text>')
     return "\n    ".join(p)
 
 
@@ -328,9 +373,9 @@ def write_svg(path):
     plan_y = sy + PANEL_H * s_sec / 2.0 + 48
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
   <rect width="{w}" height="{h}" fill="#0a0a0c"/>
-  <text x="20" y="28" font-family="monospace" font-size="13" fill="#fff">FRONT REV 3 (Stepped 1.8mm LCD Lip, 220mm Tray, 40mm Dual Notches)</text>
+  <text x="20" y="28" font-family="monospace" font-size="11.5" fill="#fff">FRONT REV 4 (20mm Bottom Beam, 22mm USB-C Slots, Full Width Sliding Cross Bar)</text>
     {front(fx, fy, s_front)}
-  <text x="20" y="{front_bot + 12:.1f}" font-family="monospace" font-size="13" fill="#fff">BAY SECTIONS (LCD Option 1 Clip left, Mini + Vents + Gusset right)</text>
+  <text x="20" y="{front_bot + 12:.1f}" font-family="monospace" font-size="11" fill="#fff">BAY SECTIONS (LCD Sliding Bar + 20mm Beam left, Mini + Vents + Low Gusset right)</text>
     {section_lcd_side(105, sy, s_sec)}
     {section_mini_side(395, sy, s_sec)}
     {section_horizontal_clips(w / 2.0, plan_y, 2.15)}

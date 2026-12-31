@@ -21,6 +21,7 @@
 * `live_10in_rack_thinkpad_dock_tray.py` -> `src/10in-rack-thinkpad-dock-tray/dock_tray_freecad.py`
 * `live_10in_rack_thinkpad_dock_face.py` -> `src/10in-rack-thinkpad-dock-face/dock_face_freecad.py`
 * `live_10in_rack_s25_0802tp_tray.py` -> `src/10in-rack-s25-0802tp-tray/switch_tray_freecad.py`
+* `live_polk_cs10_speaker_stand.py` -> `src/polk-cs10-speaker-stand/v5_deep_recessed_led/polk_cs10_v5_step_freecad.py`
 
 ## Adding a Project
 

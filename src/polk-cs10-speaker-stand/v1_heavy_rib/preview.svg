@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect width="100%" height="100%" fill="#0a0a0c"/>
+<rect x="14" y="14" width="932" height="712" fill="none" stroke="#222a38" stroke-width="1.2"/>
+<text x="34" y="46" font-family="monospace" font-size="16" font-weight="bold" fill="#edf2f7">POLK AUDIO CS10  //  SIMP 75% DUAL-PEDESTAL STAND</text>
+<text x="34" y="66" font-family="monospace" font-size="11" fill="#4fd1c5">H=292.1mm (11.5") | TILT=13.5deg | BASE=290x95mm | MIN STRUT &gt;=7.5mm | FS=1162.4</text>
+<line x1="28" y1="78" x2="932" y2="78" stroke="#1f2836" stroke-width="1"/>
+<line x1="70.3" y1="526.0" x2="379.2" y2="526.0" stroke="#4a5568" stroke-width="1.4"/>
+<text x="73.8" y="540.0" font-family="monospace" font-size="9.5" fill="#718096">FLOOR DATUM V=0</text>
+<path d="M 102.0,269.0 313.9,319.8 347.8,178.5 135.9,127.7 Z" fill="#c77d50" fill-opacity="0.09" stroke="#c77d50" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="119.0" y1="198.3" x2="69.3" y2="186.4" stroke="#f6ad55" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="119.0" cy="198.3" r="3.2" fill="#f6ad55"/>
+<text x="67.3" y="176.4" font-family="monospace" font-size="9.5" fill="#f6ad55" text-anchor="start">AIM +13.5 deg</text>
+<text x="209.4" y="181.0" font-family="monospace" font-size="9.5" fill="#c77d50" text-anchor="middle">POLK CS10</text>
+<line x1="224.9" y1="223.8" x2="224.9" y2="526.0" stroke="#68d391" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="224.9" cy="223.8" r="4.0" fill="none" stroke="#68d391" stroke-width="1.4"/>
+<circle cx="224.9" cy="223.8" r="1.5" fill="#68d391"/>
+<line x1="224.9" y1="223.8" x2="97.2" y2="526.0" stroke="#68d391" stroke-width="0.7" stroke-opacity="0.5"/>
+<line x1="224.9" y1="223.8" x2="352.4" y2="526.0" stroke="#68d391" stroke-width="0.7" stroke-opacity="0.5"/>
+<text x="224.9" y="213.8" font-family="monospace" font-size="9.5" fill="#68d391" text-anchor="middle">CG (140,343)</text>
+<path d="M 97.2,526.0 150.0,526.0 156.2,524.8 162.4,522.2 168.7,520.7 174.9,520.4 181.1,520.0 187.4,519.6 193.6,519.3 199.8,519.0 206.1,518.8 212.3,518.7 218.5,518.6 224.8,518.5 231.0,518.6 237.2,518.7 243.5,518.8 249.7,519.0 255.9,519.3 262.2,519.6 268.4,520.0 274.6,520.4 280.9,520.7 287.1,522.2 293.3,524.8 299.6,526.0 352.4,526.0 352.4,513.7 351.2,505.9 349.8,498.2 348.2,490.6 346.5,483.1 344.6,475.6 342.6,468.2 340.6,460.9 338.4,453.6 336.3,446.4 334.1,439.2 332.0,432.1 329.9,425.0 328.0,418.0 326.1,411.0 324.3,404.0 322.7,397.1 321.3,390.2 320.1,383.4 319.2,376.5 318.5,369.7 318.1,362.9 318.0,356.1 318.3,349.3 319.0,342.6 320.0,335.8 324.1,318.7 324.2,318.2 324.2,317.6 324.1,317.1 323.8,316.7 323.5,316.3 323.1,315.9 322.7,315.7 322.2,315.5 318.8,314.7 318.3,314.6 317.7,314.6 317.2,314.7 316.8,315.0 316.4,315.3 316.0,315.7 315.8,316.1 315.6,316.6 314.8,320.0 102.0,269.0 98.6,268.1 97.7,268.0 96.9,268.1 96.1,268.3 95.3,268.6 94.6,269.1 94.0,269.8 93.6,270.5 93.3,271.3 93.2,272.1 97.0,282.2 98.8,291.0 100.5,299.9 102.1,308.9 103.5,318.1 104.8,327.4 105.9,336.8 106.9,346.3 107.7,355.9 108.4,365.5 109.0,375.1 109.3,384.8 109.6,394.4 109.6,404.1 109.5,413.7 109.3,423.3 108.8,432.9 108.2,442.4 107.5,451.7 106.5,461.0 105.4,470.2 104.1,479.2 102.7,488.1 101.0,496.8 99.2,505.3 97.2,513.7 Z M 160.0,510.4 169.2,510.3 177.9,510.1 186.2,510.0 194.4,510.0 202.7,510.1 211.2,510.2 219.8,510.3 228.4,510.3 236.6,510.1 244.8,509.9 253.1,509.9 261.9,510.3 271.2,510.8 280.3,510.9 288.1,509.7 293.2,506.6 294.7,501.4 292.8,494.6 288.5,486.9 283.1,479.2 277.8,471.8 273.1,464.8 268.8,458.0 264.5,451.1 259.8,444.0 254.9,436.8 250.0,429.9 245.2,423.2 240.6,416.5 235.9,409.6 230.9,402.3 225.5,394.8 219.8,388.0 213.9,383.2 207.8,381.6 201.8,383.7 196.1,389.0 190.8,396.3 186.1,404.3 181.9,412.0 177.8,419.2 173.5,426.1 169.0,433.1 164.5,440.5 160.3,447.9 156.5,455.2 152.6,462.3 148.2,469.5 143.5,477.2 138.8,485.3 135.5,493.3 134.7,500.2 137.2,505.5 142.9,508.6 151.0,510.0 Z M 123.6,453.3 127.9,449.5 132.3,443.4 136.3,436.5 139.9,429.8 143.3,423.7 146.7,417.9 150.3,412.1 154.0,406.1 157.6,399.9 161.0,393.6 164.1,387.4 167.1,381.2 170.1,374.9 173.4,368.4 176.5,361.7 179.0,354.9 180.1,348.2 179.3,341.9 176.6,336.0 172.2,330.6 166.8,325.6 161.0,321.0 155.3,316.8 150.0,312.7 144.9,308.4 139.6,303.6 134.0,298.5 127.8,293.7 121.6,290.0 116.0,288.7 111.7,290.4 109.3,295.0 108.6,301.7 109.3,309.4 110.6,317.1 111.8,324.2 112.7,330.9 113.3,337.6 113.9,344.4 114.5,351.5 115.2,358.7 115.7,365.7 116.1,372.6 116.1,379.6 116.0,386.7 115.9,394.0 116.0,401.2 116.2,408.0 116.3,414.6 116.1,421.5 115.7,429.0 115.4,437.0 115.7,444.7 117.1,450.7 119.8,453.8 Z M 317.3,452.8 318.8,449.8 318.9,445.0 318.0,439.6 316.7,434.3 315.4,429.3 314.3,424.5 313.5,419.8 312.6,415.0 311.5,410.0 310.2,405.1 308.9,400.3 307.8,395.4 306.7,390.6 305.5,385.6 304.0,380.8 302.1,376.1 299.7,371.7 297.0,367.7 294.0,363.8 290.7,360.0 287.4,356.2 284.2,352.2 280.9,348.2 277.5,344.6 273.7,341.9 269.3,340.5 264.4,340.7 259.5,342.5 255.1,345.6 252.1,349.4 250.9,353.7 251.3,358.2 253.0,362.8 255.5,367.4 258.1,371.9 260.8,376.3 263.3,380.5 265.8,384.7 268.3,388.9 271.0,393.2 273.8,397.5 276.6,401.7 279.4,405.9 282.2,410.0 284.9,414.1 287.7,418.4 290.6,422.6 293.4,426.7 296.1,430.7 298.7,434.7 301.4,439.1 304.3,443.7 307.6,448.3 311.2,451.9 314.6,453.6 Z M 303.0,356.5 304.3,356.5 305.6,356.0 306.7,355.3 307.7,354.4 308.5,353.3 309.1,352.1 309.4,350.8 309.6,349.5 309.6,348.1 309.7,346.8 309.9,345.5 310.2,344.2 310.5,342.8 310.8,341.5 310.9,340.2 310.7,338.9 310.1,337.7 309.4,336.6 308.5,335.6 307.5,334.7 306.4,333.9 305.2,333.2 304.0,332.8 302.7,332.5 301.3,332.4 300.0,332.4 298.7,332.4 297.3,332.4 296.0,332.5 294.6,332.6 293.3,332.9 292.1,333.3 290.8,333.9 289.7,334.6 288.6,335.5 287.8,336.6 287.4,337.8 287.3,339.0 287.6,340.3 288.2,341.5 288.9,342.7 289.7,343.8 290.4,344.9 291.2,346.0 292.0,347.1 292.8,348.1 293.8,349.1 294.7,350.0 295.7,351.0 296.6,351.9 297.6,352.9 298.5,353.8 299.5,354.8 300.6,355.6 301.8,356.2 Z M 186.7,319.6 187.8,319.6 188.9,319.3 189.9,318.8 190.8,318.2 191.6,317.3 192.3,316.4 192.8,315.4 193.1,314.4 193.4,313.3 193.4,312.1 193.3,311.0 193.1,309.9 192.7,308.8 192.1,307.9 191.4,307.1 190.5,306.4 189.5,305.8 188.5,305.3 187.5,304.8 186.5,304.3 185.4,303.8 184.4,303.3 183.3,302.9 182.3,302.6 181.2,302.2 180.1,301.8 179.0,301.5 178.0,301.2 176.8,301.0 175.7,300.9 174.6,301.1 173.5,301.5 172.6,302.1 171.8,302.9 171.3,303.9 171.1,304.9 171.1,306.1 171.4,307.2 171.8,308.2 172.3,309.2 172.9,310.2 173.6,311.1 174.4,311.9 175.2,312.6 176.2,313.2 177.1,313.9 178.0,314.5 178.9,315.3 179.8,316.0 180.6,316.7 181.5,317.4 182.5,318.0 183.5,318.6 184.5,319.0 185.6,319.4 Z M 242.8,333.7 243.7,333.9 244.6,334.1 245.5,334.1 246.5,334.0 247.4,333.9 248.3,333.7 249.2,333.4 250.1,333.1 250.9,332.7 251.7,332.2 252.5,331.8 253.3,331.2 254.0,330.6 254.7,330.0 255.4,329.4 256.1,328.7 256.7,328.0 257.2,327.2 257.7,326.4 258.0,325.5 258.1,324.6 258.0,323.7 257.7,322.8 257.2,322.1 256.6,321.4 255.8,320.9 254.9,320.5 254.1,320.3 253.1,320.2 252.2,320.1 251.2,320.1 250.3,320.1 249.4,320.1 248.4,320.1 247.5,320.2 246.6,320.4 245.7,320.6 244.8,320.9 243.9,321.3 243.1,321.7 242.3,322.2 241.5,322.8 240.9,323.4 240.3,324.1 239.9,325.0 239.6,325.8 239.4,326.7 239.3,327.7 239.3,328.6 239.4,329.6 239.7,330.5 240.0,331.3 240.5,332.1 241.2,332.8 241.9,333.3 Z" fill="#1d2736" fill-rule="evenodd" stroke="#63b3ed" stroke-width="1.6"/>
+<rect x="120.9" y="509.7" width="22.9" height="14.5" fill="#4fd1c5" fill-opacity="0.22" stroke="#4fd1c5" stroke-width="1.1" stroke-dasharray="3 2"/>
+<rect x="305.7" y="509.7" width="22.9" height="14.5" fill="#4fd1c5" fill-opacity="0.22" stroke="#4fd1c5" stroke-width="1.1" stroke-dasharray="3 2"/>
+<line x1="80.9" y1="526.0" x2="80.9" y2="269.0" stroke="#63b3ed" stroke-width="1" stroke-dasharray="3 2"/>
+    <circle cx="80.9" cy="526.0" r="2.2" fill="#63b3ed"/>
+    <circle cx="80.9" cy="269.0" r="2.2" fill="#63b3ed"/>
+    <text x="54.9" y="401.5" font-family="monospace" font-size="10" fill="#63b3ed" text-anchor="end">292.1</text>
+<line x1="97.2" y1="550.6" x2="352.4" y2="550.6" stroke="#68d391" stroke-width="1" stroke-dasharray="3 2"/>
+    <circle cx="97.2" cy="550.6" r="2.2" fill="#68d391"/>
+    <circle cx="352.4" cy="550.6" r="2.2" fill="#68d391"/>
+    <text x="224.8" y="565.6" font-family="monospace" font-size="9.5" fill="#68d391" text-anchor="middle">BASE 290 mm (FWD 22.9° / REAR 22.9°)</text>
+<text x="332.6" y="311.8" font-family="monospace" font-size="9.5" fill="#ff9f43">LIP 7mm R3</text>
+<line x1="327.3" y1="318.1" x2="335.2" y2="319.1" stroke="#ff9f43" stroke-width="0.9"/>
+<text x="220.8" y="577.0" font-family="monospace" font-size="11" font-weight="bold" fill="#e2e8f0" text-anchor="middle">A. SIDE ELEVATION (SIMP 6 VOIDS, -45.5%)</text>
+<line x1="518.0" y1="382.0" x2="882.0" y2="382.0" stroke="#4a5568" stroke-width="1.3"/>
+<rect x="534.9" y="84.8" width="330.2" height="107.3" fill="#c77d50" fill-opacity="0.09" stroke="#c77d50" stroke-width="1.2" stroke-dasharray="6 4"/>
+<circle cx="700.0" cy="138.5" r="22.1" fill="none" stroke="#ff5fa2" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="700.0" y="142.5" font-family="monospace" font-size="8.5" fill="#ff5fa2" text-anchor="middle">REAR PORT</text>
+<text x="700.0" y="76.8" font-family="monospace" font-size="9.5" fill="#c77d50" text-anchor="middle">CS10 508.0 mm (20.0")</text>
+<rect x="561.8" y="192.1" width="61.8" height="189.9" fill="#1d2736" stroke="#63b3ed" stroke-width="1.5"/>
+<line x1="568.3" y1="326.8" x2="617.1" y2="326.8" stroke="#2d3c52" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="568.3" y1="278.0" x2="617.1" y2="278.0" stroke="#2d3c52" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="568.3" y1="232.5" x2="617.1" y2="232.5" stroke="#2d3c52" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="776.4" y="192.1" width="61.8" height="189.9" fill="#1d2736" stroke="#63b3ed" stroke-width="1.5"/>
+<line x1="782.9" y1="326.8" x2="831.7" y2="326.8" stroke="#2d3c52" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="782.9" y1="278.0" x2="831.7" y2="278.0" stroke="#2d3c52" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="782.9" y1="232.5" x2="831.7" y2="232.5" stroke="#2d3c52" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="623.6" y="371.9" width="152.9" height="8.8" fill="#4fd1c5" fill-opacity="0.38" stroke="#4fd1c5" stroke-width="1.2"/>
+<text x="700.0" y="363.9" font-family="monospace" font-size="9" fill="#4fd1c5" text-anchor="middle">TIE BAR x2 (OPTIONAL)</text>
+<line x1="623.6" y1="284.5" x2="776.4" y2="284.5" stroke="#ff5fa2" stroke-width="1" stroke-dasharray="3 2"/>
+    <circle cx="623.6" cy="284.5" r="2.2" fill="#ff5fa2"/>
+    <circle cx="776.4" cy="284.5" r="2.2" fill="#ff5fa2"/>
+    <text x="700.0" y="277.5" font-family="monospace" font-size="9.5" fill="#ff5fa2" text-anchor="middle">OPEN SPAN 235.2 mm</text>
+<line x1="592.7" y1="397.6" x2="807.3" y2="397.6" stroke="#63b3ed" stroke-width="1" stroke-dasharray="3 2"/>
+    <circle cx="592.7" cy="397.6" r="2.2" fill="#63b3ed"/>
+    <circle cx="807.3" cy="397.6" r="2.2" fill="#63b3ed"/>
+    <text x="700.0" y="412.6" font-family="monospace" font-size="9.5" fill="#63b3ed" text-anchor="middle">C-C 330.2 mm</text>
+<text x="700.0" y="426.2" font-family="monospace" font-size="11" font-weight="bold" fill="#e2e8f0" text-anchor="middle">B. FRONT ELEVATION &amp; PORT CLEARANCE</text>
+<rect x="500" y="480" width="415" height="210" fill="#10141c" stroke="#222c3c" stroke-width="1.1"/>
+<text x="514" y="502" font-family="monospace" font-size="11" font-weight="bold" fill="#e2e8f0">C. DOVETAIL &amp; PAD POCKET DETAIL (SUPPORT-FREE)</text>
+<rect x="551.0" y="567.0" width="128" height="48" fill="#1d2736" stroke="#63b3ed" stroke-width="1.3"/>
+<polygon points="591.6,616.0 638.4,616.0 648.8,583.8 581.2,583.8" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1.4"/>
+<line x1="593.1" y1="615.0" x2="636.9" y2="615.0" stroke="#0a0a0c" stroke-width="3.2"/>
+<text x="615.0" y="631.0" font-family="monospace" font-size="9.5" fill="#4fd1c5" text-anchor="middle">18.0 -> 26.0 mm (18.4°)</text>
+<text x="615.0" y="645.0" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="middle">depth 12.0mm | 0.25mm clr</text>
+<text x="615.0" y="559.0" font-family="monospace" font-size="9.5" fill="#e2e8f0" text-anchor="middle">INNER FACE DOVETAIL</text>
+<rect x="784.5" y="569.5" width="51.0" height="51.0" fill="#1d2736" stroke="#f6ad55" stroke-width="1.4"/>
+<line x1="784.5" y1="563.5" x2="835.5" y2="563.5" stroke="#f6ad55" stroke-width="0.9" stroke-dasharray="3 2"/>
+<text x="810.0" y="599.0" font-family="monospace" font-size="9.5" fill="#f6ad55" text-anchor="middle">25.5x25.5</text>
+<text x="810.0" y="637.0" font-family="monospace" font-size="9.5" fill="#f6ad55" text-anchor="middle">x 1.5 mm (45° roof)</text>
+<text x="810.0" y="651.0" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="middle">4 cradle + 4 base pads</text>
+<text x="810.0" y="553.0" font-family="monospace" font-size="9.5" fill="#e2e8f0" text-anchor="middle">SILICONE PAD POCKET</text>
+<rect x="34" y="630" width="445" height="68" fill="#10141c" stroke="#222c3c" stroke-width="1.1"/>
+<text x="48" y="652" font-family="monospace" font-size="10.5" font-weight="bold" fill="#4fd1c5">PRINT ORIENTATION: SIDE-FLAT (Z_print = 0..95.0 mm)</text>
+<text x="48" y="670" font-family="monospace" font-size="9.5" fill="#cbd5e1">Bed: Elegoo Neptune 3 Max (420x420x500) | Supports: NONE</text>
+<text x="48" y="686" font-family="monospace" font-size="9.5" fill="#cbd5e1">Exports: Left, Right, Tie Bar (STEP + STL) | Alien Meter 75%</text>
+</svg>

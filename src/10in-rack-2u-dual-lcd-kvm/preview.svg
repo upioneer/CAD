@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="740" viewBox="0 0 640 740">
   <rect width="640" height="740" fill="#0a0a0c"/>
-  <text x="20" y="28" font-family="monospace" font-size="13" fill="#fff">FRONT REV 3 (Stepped 1.8mm LCD Lip, 220mm Tray, 40mm Dual Notches)</text>
+  <text x="20" y="28" font-family="monospace" font-size="11.5" fill="#fff">FRONT REV 4 (20mm Bottom Beam, 22mm USB-C Slots, Full Width Sliding Cross Bar)</text>
     <rect x="35.4" y="48.0" width="569.2" height="198.2" rx="6.8" fill="#17171b" stroke="#555" stroke-width="1"/>
     <rect x="581.6" y="223.8" width="9.0" height="18.0" fill="#000"/>
     <circle cx="581.6" cy="232.8" r="9.0" fill="#000"/>
@@ -31,32 +31,33 @@
     <rect x="183.9" y="49.0" width="129.4" height="194.0" fill="none" stroke="#4a6fa5" stroke-width="0.9" stroke-dasharray="5 4"/>
     <rect x="193.4" y="56.2" width="110.2" height="166.5" fill="#0a2038" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="2 3"/>
     <rect x="190.1" y="53.9" width="117.0" height="171.0" fill="#05070c" stroke="#ff2fb3" stroke-width="1.5"/>
-    <rect x="181.2" y="68.8" width="134.8" height="17.1" fill="none" stroke="#e0861c" stroke-width="0.9" stroke-dasharray="3 2"/>
-    <rect x="181.2" y="208.3" width="134.8" height="17.1" fill="none" stroke="#e0861c" stroke-width="0.9" stroke-dasharray="3 2"/>
     <rect x="326.8" y="49.0" width="129.4" height="194.0" fill="none" stroke="#4a6fa5" stroke-width="0.9" stroke-dasharray="5 4"/>
     <rect x="336.3" y="56.2" width="110.2" height="166.5" fill="#0a2038" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="2 3"/>
     <rect x="332.9" y="53.9" width="117.0" height="171.0" fill="#05070c" stroke="#ff2fb3" stroke-width="1.5"/>
-    <rect x="324.1" y="68.8" width="134.8" height="17.1" fill="none" stroke="#e0861c" stroke-width="0.9" stroke-dasharray="3 2"/>
-    <rect x="324.1" y="208.3" width="134.8" height="17.1" fill="none" stroke="#e0861c" stroke-width="0.9" stroke-dasharray="3 2"/>
+    <rect x="154.1" y="68.6" width="332.4" height="17.6" fill="none" stroke="#e0861c" stroke-width="1.0" stroke-dasharray="3 2"/>
+    <rect x="154.1" y="208.1" width="332.4" height="17.6" fill="none" stroke="#e0861c" stroke-width="1.0" stroke-dasharray="3 2"/>
     <rect x="82.5" y="103.1" width="88.0" height="88.0" fill="none" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="5 4"/>
     <rect x="88.2" y="108.9" width="76.5" height="76.5" fill="#05070c" stroke="#ff2fb3" stroke-width="1.5"/>
     <rect x="469.5" y="103.1" width="88.0" height="88.0" fill="none" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="5 4"/>
     <rect x="475.2" y="108.9" width="76.5" height="76.5" fill="#05070c" stroke="#ff2fb3" stroke-width="1.5"/>
-    <text x="35.4" y="263.2" font-family="monospace" font-size="10" fill="#ddd">253.0 x 88.1mm | 220mm tray (8.75in) | 1.8mm LCD lip | 40mm dual notches | 4 Vent Styles</text>
-  <text x="20" y="294.2" font-family="monospace" font-size="13" fill="#fff">BAY SECTIONS (LCD Option 1 Clip left, Mini + Vents + Gusset right)</text>
+    <text x="35.4" y="263.2" font-family="monospace" font-size="9.5" fill="#ddd">253.0 x 88.1mm | 220mm tray (8.75in) | 20mm bot beam + 22mm USB-C | Sliding Cross Bar</text>
+  <text x="20" y="294.2" font-family="monospace" font-size="11" fill="#fff">BAY SECTIONS (LCD Sliding Bar + 20mm Beam left, Mini + Vents + Low Gusset right)</text>
     <rect x="105.0" y="320.2" width="5.0" height="7.2" fill="#25252c" stroke="#555" stroke-width="0.6"/>
     <rect x="105.0" y="536.5" width="5.0" height="26.0" fill="#25252c" stroke="#555" stroke-width="0.6"/>
     <rect x="105.0" y="558.6" width="11.0" height="3.8" fill="#17171b" stroke="#555" stroke-width="0.6"/>
-    <rect x="110.0" y="558.6" width="27.5" height="3.8" fill="#2a2a30" stroke="#4ac6b7" stroke-width="0.8"/>
+    <polygon points="110.0,562.5 160.0,562.5 160.0,552.9 139.7,552.9 133.9,558.6 110.0,558.6" fill="#2a2a30" stroke="#4ac6b7" stroke-width="0.9"/>
+    <rect x="111.0" y="552.9" width="33.8" height="9.6" fill="none" stroke="#e07a5f" stroke-width="0.9" stroke-dasharray="3 2"/>
     <rect x="110.0" y="321.5" width="21.4" height="237.2" fill="#12325a" stroke="#4a6fa5" stroke-width="1"/>
     <rect x="116.0" y="320.2" width="35.2" height="242.3" fill="none" stroke="#3a3a44" stroke-width="1" stroke-dasharray="4 3"/>
     <rect x="112.2" y="386.4" width="39.1" height="110.0" fill="none" stroke="#e07a5f" stroke-width="0.9" stroke-dasharray="3 2"/>
-    <rect x="132.9" y="344.6" width="10.2" height="23.1" fill="none" stroke="#888" stroke-width="0.8" stroke-dasharray="2 2"/>
-    <rect x="133.1" y="345.7" width="9.1" height="20.9" fill="#e0861c" opacity="0.9" stroke="#a85c0a" stroke-width="0.6"/>
-    <rect x="132.9" y="515.1" width="10.2" height="23.1" fill="none" stroke="#888" stroke-width="0.8" stroke-dasharray="2 2"/>
-    <rect x="133.1" y="516.2" width="9.1" height="20.9" fill="#e0861c" opacity="0.9" stroke="#a85c0a" stroke-width="0.6"/>
+    <rect x="129.5" y="344.6" width="11.7" height="23.1" fill="none" stroke="#888" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <rect x="131.8" y="345.4" width="8.8" height="21.4" fill="#e0861c" opacity="0.92" stroke="#a85c0a" stroke-width="0.6"/>
+    <rect x="129.8" y="345.4" width="2.1" height="21.4" fill="#f2b25c" opacity="0.85"/>
+    <rect x="129.5" y="515.1" width="11.7" height="23.1" fill="none" stroke="#888" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <rect x="131.8" y="515.9" width="8.8" height="21.4" fill="#e0861c" opacity="0.92" stroke="#a85c0a" stroke-width="0.6"/>
+    <rect x="129.8" y="515.9" width="2.1" height="21.4" fill="#f2b25c" opacity="0.85"/>
     <text x="128.1" y="314.2" font-family="monospace" font-size="9" fill="#4ac6b7" text-anchor="middle">OPEN TOP (+0.46)</text>
-    <text x="128.1" y="576.5" font-family="monospace" font-size="10" fill="#ddd" text-anchor="middle">LCD BAY (OPTION 1 CLIP)</text>
+    <text x="128.1" y="576.5" font-family="monospace" font-size="9.5" fill="#ddd" text-anchor="middle">LCD BAY (SLIDING BAR + 20mm BEAM)</text>
     <rect x="395.0" y="368.5" width="11.0" height="13.8" fill="#17171b" stroke="#555" stroke-width="0.6"/>
     <rect x="395.0" y="320.2" width="11.0" height="15.3" fill="#17171b" stroke="#555" stroke-width="0.6"/>
     <rect x="395.0" y="500.5" width="11.0" height="13.8" fill="#17171b" stroke="#555" stroke-width="0.6"/>
@@ -69,8 +70,8 @@
     <polygon points="461.5,381.7 461.5,386.4 468.7,381.7" fill="#c7a15c" stroke="#7a5f2a" stroke-width="0.5"/>
     <rect x="428.0" y="499.7" width="40.7" height="4.1" fill="#c7a15c" opacity="0.9"/>
     <polygon points="461.5,501.0 461.5,496.4 468.7,501.0" fill="#c7a15c" stroke="#7a5f2a" stroke-width="0.5"/>
-    <polygon points="406.0,375.4 406.0,327.2 428.0,375.4" fill="none" stroke="#4ac6b7" stroke-width="1" stroke-dasharray="3 2"/>
-    <polygon points="406.0,507.4 406.0,555.5 428.0,507.4" fill="none" stroke="#4ac6b7" stroke-width="1" stroke-dasharray="3 2"/>
+    <polygon points="406.0,375.4 406.0,327.2 418.1,375.4" fill="none" stroke="#4ac6b7" stroke-width="1" stroke-dasharray="3 2"/>
+    <polygon points="406.0,507.4 406.0,555.5 418.1,507.4" fill="none" stroke="#4ac6b7" stroke-width="1" stroke-dasharray="3 2"/>
     <rect x="397.5" y="383.6" width="63.0" height="115.5" fill="#12325a" stroke="#4a6fa5" stroke-width="1"/>
     <line x1="432.7" y1="482.3" x2="432.7" y2="400.4" stroke="#4a6fa5" stroke-width="1" stroke-dasharray="3 3"/>
     <circle cx="432.7" cy="441.4" r="2" fill="#4a6fa5"/>
@@ -82,10 +83,11 @@
     <rect x="83.5" y="619.1" width="5.4" height="51.2" fill="#2a2a30" stroke="#555" stroke-width="0.6"/>
     <rect x="551.1" y="619.1" width="5.4" height="51.2" fill="#2a2a30" stroke="#555" stroke-width="0.6"/>
     <rect x="191.4" y="614.4" width="120.7" height="16.8" fill="#12325a" stroke="#4a6fa5" stroke-width="0.8"/>
-    <rect x="187.3" y="632.4" width="128.8" height="6.4" fill="#e0861c" opacity="0.9"/>
-    <path d="M 235.6 638.9 A 16.1 16.1 0 0 0 267.9 638.9" fill="none" stroke="#e0861c" stroke-width="2.2"/>
     <rect x="327.9" y="614.4" width="120.7" height="16.8" fill="#12325a" stroke="#4a6fa5" stroke-width="0.8"/>
-    <rect x="323.9" y="632.4" width="128.8" height="6.4" fill="#e0861c" opacity="0.9"/>
-    <path d="M 372.1 638.9 A 16.1 16.1 0 0 0 404.4 638.9" fill="none" stroke="#e0861c" stroke-width="2.2"/>
-    <text x="320.0" y="686.3" font-family="monospace" font-size="9.5" fill="#ddd" text-anchor="middle">PLAN SECTION: SMOOTH 57.50mm POCKETS + OPTION 1 OMEGA RETAINING BARS (NO SIDE HOOKS)</text>
+    <rect x="180.8" y="631.5" width="298.3" height="6.9" fill="#e0861c" opacity="0.92" stroke="#a85c0a" stroke-width="0.5"/>
+    <rect x="161.4" y="631.5" width="19.3" height="16.7" fill="#e0861c" opacity="0.95" stroke="#a85c0a" stroke-width="0.6"/>
+    <polygon points="459.3,638.3 461.9,640.0 464.5,640.0 473.1,638.3" fill="#e0861c" stroke="#a85c0a" stroke-width="0.5"/>
+    <polyline points="288.3,631.5 284.6,631.4 281.0,631.3 277.3,631.1 273.7,630.9 270.0,630.7 266.4,630.4 262.7,630.2 259.0,630.0 255.4,629.9 251.7,629.9 248.1,629.9 244.4,630.0 240.8,630.2 237.1,630.4 233.5,630.7 229.8,630.9 226.2,631.1 222.5,631.3 218.8,631.4 215.2,631.5" fill="none" stroke="#f2b25c" stroke-width="2.0"/>
+    <polyline points="424.8,631.5 421.2,631.4 417.5,631.3 413.8,631.1 410.2,630.9 406.5,630.7 402.9,630.4 399.2,630.2 395.6,630.0 391.9,629.9 388.3,629.9 384.6,629.9 381.0,630.0 377.3,630.2 373.6,630.4 370.0,630.7 366.3,630.9 362.7,631.1 359.0,631.3 355.4,631.4 351.7,631.5" fill="none" stroke="#f2b25c" stroke-width="2.0"/>
+    <text x="320.0" y="686.3" font-family="monospace" font-size="8.8" fill="#ddd" text-anchor="middle">PLAN SECTION: FULL WIDTH SLIDING CROSS BAR (T HEAD + DUAL LEAF PADS + DETENT BARB)</text>
 </svg>

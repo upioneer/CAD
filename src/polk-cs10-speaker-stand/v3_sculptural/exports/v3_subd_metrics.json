@@ -1,0 +1,120 @@
+{
+  "parameters": {
+    "stand_height_mm": 292.1,
+    "tilt_angle_deg": 13.5,
+    "speaker_depth_mm": 247.65,
+    "speaker_width_mm": 508.0,
+    "speaker_height_mm": 165.1,
+    "speaker_weight_lbs": 16.0,
+    "pedestal_width_mm": 95.0,
+    "base_depth_mm": 290.0,
+    "rear_lip_height_mm": 7.0,
+    "min_strut_thickness_mm": 8.5,
+    "pedestal_center_inset_mm": 88.9,
+    "pad_pocket_size_mm": 25.5,
+    "pad_pocket_depth_mm": 1.5,
+    "dovetail_depth_mm": 12.0,
+    "dovetail_mouth_mm": 18.0,
+    "dovetail_floor_mm": 26.0,
+    "dovetail_clearance_mm": 0.25,
+    "dovetail_floor_stop_mm": 2.0,
+    "dovetail_socket_top_z_mm": 16.5,
+    "dovetail_y_front_mm": 62.0,
+    "dovetail_y_rear_mm": 216.0,
+    "tie_bar_height_mm": 12.0,
+    "subdiv_levels": 4
+  },
+  "layout": {
+    "tilt_rad": 0.2356,
+    "tc_y": 0.9724,
+    "tc_z": -0.2334,
+    "nc_y": 0.2334,
+    "nc_z": 0.9724,
+    "p_front_y": 0.0,
+    "p_front_z": 292.1,
+    "p_rear_y": 240.8074,
+    "p_rear_z": 234.2873,
+    "y_cg": 139.6746,
+    "z_cg": 343.4628,
+    "y_toe": -5.5,
+    "y_heel": 284.5,
+    "tip_fwd_deg": 22.9128,
+    "tip_rear_deg": 22.8633,
+    "center_to_center_mm": 330.2,
+    "clear_span_mm": 235.2,
+    "pedestal_force_n": 35.5858
+  },
+  "subd": {
+    "raw_subd_quads": 117248,
+    "raw_subd_verts": 117226,
+    "cage_verts": 436,
+    "cage_quads": 458
+  },
+  "checks": {
+    "speaker_vs_left_mm3": 0.0,
+    "speaker_vs_right_mm3": 0.0,
+    "rear_port_span_mm": 235.2,
+    "rear_port_zone_interference_mm3": 0.0,
+    "tie_front_left_mm3": 0.0,
+    "tie_front_right_mm3": 0.0,
+    "tie_rear_left_mm3": 0.0,
+    "tie_rear_right_mm3": 0.0,
+    "all_passed": true
+  },
+  "exports": {
+    "left": {
+      "stl": "polk_cs10_v3_left.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 209168,
+      "volume_cm3": 842.75,
+      "mass_solid_petg_g": 1070.3,
+      "mass_printed_petg_g": 490.5,
+      "surface_area_cm2": 1613.8,
+      "bed_contact_cm2": 100.3,
+      "elev_overhang_gt50_cm2": 151.69,
+      "bbox_mm": [
+        95.0,
+        280.28,
+        288.81
+      ],
+      "z_min": 0.0
+    },
+    "right": {
+      "stl": "polk_cs10_v3_right.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 209168,
+      "volume_cm3": 842.75,
+      "mass_solid_petg_g": 1070.3,
+      "mass_printed_petg_g": 490.5,
+      "surface_area_cm2": 1613.8,
+      "bed_contact_cm2": 100.3,
+      "elev_overhang_gt50_cm2": 151.69,
+      "bbox_mm": [
+        95.0,
+        280.28,
+        288.81
+      ],
+      "z_min": 0.0
+    },
+    "tie_bar": {
+      "stl": "polk_cs10_v3_tie_bar.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 540,
+      "volume_cm3": 39.02,
+      "mass_solid_petg_g": 49.6,
+      "mass_printed_petg_g": 34.6,
+      "surface_area_cm2": 160.5,
+      "bed_contact_cm2": 32.5,
+      "elev_overhang_gt50_cm2": 0.0,
+      "bbox_mm": [
+        258.6,
+        25.3,
+        12.0
+      ],
+      "z_min": 0.0
+    }
+  }
+}

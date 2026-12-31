@@ -1,0 +1,257 @@
+{
+  "rack": {
+    "model": "Tecmojo 10in 12U Mini Server Rack",
+    "handle_dx_mm": 254.0,
+    "handle_dy_mm": 131.0,
+    "hardware": "4x M4 x 14 mm"
+  },
+  "laptop": {
+    "model": "Lenovo ThinkPad T14 Gen 4 (21HE)",
+    "w_mm": 317.7,
+    "d_mm": 226.9,
+    "h_mm": 17.9,
+    "weight_kg": 1.42
+  },
+  "geometry": {
+    "plenum_h_mm": 15.0,
+    "center_open_bay_mm": 226.0,
+    "open_side_port_bay_mm": 162.0,
+    "lip_h_mm": 6.5,
+    "alien_meter_pct": 80.0,
+    "latch_open_angle_deg": 135.0,
+    "latch_locked_clear_mm": 0.5
+  },
+  "fea": {
+    "solve_s": 2.39,
+    "nelx": 10,
+    "nely": 32,
+    "nelz": 4,
+    "compliance_start": 11298.3606,
+    "compliance_end": 974.1884,
+    "compliance_history": [
+      11298.3606,
+      3855.0496,
+      2206.6212,
+      1319.4806,
+      1065.0334,
+      1006.0268,
+      979.4806,
+      973.1269,
+      973.5511,
+      973.9348,
+      974.1008,
+      973.9943,
+      974.0744,
+      974.1884
+    ],
+    "peak_stress_mpa": 1.84,
+    "analytical_arch_stress_mpa": 0.87,
+    "max_deflection_mm": 0.048,
+    "factor_of_safety": 24.5
+  },
+  "parts": {
+    "rack_laptop_optA_left": {
+      "stl": "exports/rack_laptop_optA_left.stl",
+      "tris": 129854,
+      "volume_cm3": 60.71,
+      "est_petg_g": 77.1,
+      "bbox_mm": [
+        52.0,
+        236.0,
+        21.5
+      ],
+      "diag_45deg_mm": 203.6,
+      "bed_contact_cm2": 17.6,
+      "overhang_45_pct": 21.29,
+      "overhang_45_cm2": 63.95,
+      "self_supporting_pct": 78.71,
+      "shells": 1,
+      "status": "NoError"
+    },
+    "rack_laptop_optA_right": {
+      "stl": "exports/rack_laptop_optA_right.stl",
+      "tris": 129854,
+      "volume_cm3": 60.71,
+      "est_petg_g": 77.1,
+      "bbox_mm": [
+        52.0,
+        236.0,
+        21.5
+      ],
+      "diag_45deg_mm": 203.6,
+      "bed_contact_cm2": 17.6,
+      "overhang_45_pct": 21.29,
+      "overhang_45_cm2": 63.95,
+      "self_supporting_pct": 78.71,
+      "shells": 1,
+      "status": "NoError"
+    },
+    "rack_laptop_optB_left": {
+      "stl": "exports/rack_laptop_optB_left.stl",
+      "tris": 130208,
+      "volume_cm3": 61.51,
+      "est_petg_g": 78.1,
+      "bbox_mm": [
+        60.8,
+        236.0,
+        25.0
+      ],
+      "diag_45deg_mm": 209.9,
+      "bed_contact_cm2": 17.6,
+      "overhang_45_pct": 21.51,
+      "overhang_45_cm2": 64.9,
+      "self_supporting_pct": 78.49,
+      "shells": 1,
+      "status": "NoError"
+    },
+    "rack_laptop_optB_right": {
+      "stl": "exports/rack_laptop_optB_right.stl",
+      "tris": 130208,
+      "volume_cm3": 61.51,
+      "est_petg_g": 78.1,
+      "bbox_mm": [
+        60.8,
+        236.0,
+        25.0
+      ],
+      "diag_45deg_mm": 209.9,
+      "bed_contact_cm2": 17.6,
+      "overhang_45_pct": 21.51,
+      "overhang_45_cm2": 64.9,
+      "self_supporting_pct": 78.49,
+      "shells": 1,
+      "status": "NoError"
+    },
+    "rack_laptop_optB_latch": {
+      "stl": "exports/rack_laptop_optB_latch.stl",
+      "tris": 332,
+      "volume_cm3": 2.14,
+      "est_petg_g": 2.7,
+      "bbox_mm": [
+        32.95,
+        20.8,
+        9.0
+      ],
+      "diag_45deg_mm": 38.0,
+      "bed_contact_cm2": 2.38,
+      "overhang_45_pct": 0.0,
+      "overhang_45_cm2": 0.0,
+      "self_supporting_pct": 100.0,
+      "shells": 1,
+      "status": "NoError"
+    },
+    "rack_laptop_m4_washer": {
+      "stl": "exports/rack_laptop_m4_washer.stl",
+      "tris": 224,
+      "volume_cm3": 0.33,
+      "est_petg_g": 0.4,
+      "bbox_mm": [
+        12.2,
+        14.2,
+        2.2
+      ],
+      "diag_45deg_mm": 18.7,
+      "bed_contact_cm2": 1.5,
+      "overhang_45_pct": 0.0,
+      "overhang_45_cm2": 0.0,
+      "self_supporting_pct": 100.0,
+      "shells": 1,
+      "status": "NoError"
+    }
+  },
+  "checks_passed": 18,
+  "checks_total": 18,
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "manifold:rack_laptop_optA_left",
+      "ok": true,
+      "detail": "status=NoError, shells=1, Zmin=0.000, tris=129854"
+    },
+    {
+      "name": "manifold:rack_laptop_optA_right",
+      "ok": true,
+      "detail": "status=NoError, shells=1, Zmin=0.000, tris=129854"
+    },
+    {
+      "name": "manifold:rack_laptop_optB_left",
+      "ok": true,
+      "detail": "status=NoError, shells=1, Zmin=0.000, tris=130208"
+    },
+    {
+      "name": "manifold:rack_laptop_optB_right",
+      "ok": true,
+      "detail": "status=NoError, shells=1, Zmin=0.000, tris=130208"
+    },
+    {
+      "name": "manifold:rack_laptop_optB_latch",
+      "ok": true,
+      "detail": "status=NoError, shells=1, Zmin=0.000, tris=332"
+    },
+    {
+      "name": "manifold:rack_laptop_m4_washer",
+      "ok": true,
+      "detail": "status=NoError, shells=1, Zmin=0.000, tris=224"
+    },
+    {
+      "name": "laptop_hard_clearance:rack_laptop_optA_left",
+      "ok": true,
+      "detail": "hard_overlap=-0.000 mm3, intended_nib_preload=7.47 mm3"
+    },
+    {
+      "name": "laptop_hard_clearance:rack_laptop_optB_left",
+      "ok": true,
+      "detail": "hard_overlap=-0.000 mm3, intended_nib_preload=3.45 mm3"
+    },
+    {
+      "name": "lid_120deg_sweep:rack_laptop_optA_left",
+      "ok": true,
+      "detail": "overlap=0.000 mm3"
+    },
+    {
+      "name": "lid_120deg_sweep:rack_laptop_optB_left",
+      "ok": true,
+      "detail": "overlap=0.000 mm3"
+    },
+    {
+      "name": "open_port_bay_162mm:rack_laptop_optA_left",
+      "ok": true,
+      "detail": "overlap=0.000 mm3"
+    },
+    {
+      "name": "open_port_bay_162mm:rack_laptop_optB_left",
+      "ok": true,
+      "detail": "overlap=0.000 mm3"
+    },
+    {
+      "name": "optB_latch_locked_clearance",
+      "ok": true,
+      "detail": "vs_laptop=0.000 mm3, vs_cradle=0.000 mm3"
+    },
+    {
+      "name": "optB_latch_open_135deg_clearance",
+      "ok": true,
+      "detail": "vs_laptop=0.000 mm3, vs_120deg_lid=0.000 mm3"
+    },
+    {
+      "name": "airflow_plenum_and_center_bay",
+      "ok": true,
+      "detail": "plenum=15.0 mm, center_bay=226.0 mm"
+    },
+    {
+      "name": "neptune3_pro_diag_fit:rack_laptop_optA_left",
+      "ok": true,
+      "detail": "WxL=52.0x236.0 mm -> 45deg=203.6 mm"
+    },
+    {
+      "name": "neptune3_pro_diag_fit:rack_laptop_optB_left",
+      "ok": true,
+      "detail": "WxL=60.8x236.0 mm -> 45deg=209.9 mm"
+    },
+    {
+      "name": "fea_factor_of_safety",
+      "ok": true,
+      "detail": "FS=24.5 (stress=1.84 MPa)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect width="100%" height="100%" fill="#0a0a0c"/>
+<rect x="14" y="14" width="932" height="712" fill="none" stroke="#222a38" stroke-width="1.2"/>
+<text x="34" y="46" font-family="monospace" font-size="16" font-weight="bold" fill="#edf2f7">POLK AUDIO CS10 v5  //  DIFFUSER-FREE DEEP LED + REAR EXIT</text>
+<text x="34" y="66" font-family="monospace" font-size="10.4" fill="#4fd1c5">TOP BAFFLE 11.5mm (63.6° CUTOFF) | BOT 9.5mm (59.0°) | ZERO-GLUE DOVETAIL LIP (2.2mm BULKHEAD)</text>
+<line x1="28" y1="78" x2="932" y2="78" stroke="#1f2836" stroke-width="1"/>
+<line x1="75.6" y1="526.0" x2="371.3" y2="526.0" stroke="#4a5568" stroke-width="1.3"/>
+<polygon points="102.0,269.0 313.9,319.8 347.8,178.5 135.9,127.7" fill="#c77d50" fill-opacity="0.08" stroke="#c77d50" stroke-width="1.1" stroke-dasharray="6 4"/>
+<text x="207.6" y="182.8" font-family="monospace" font-size="9.5" fill="#c77d50" text-anchor="middle">POLK CS10 (16 lbs)</text>
+<path d="M105.5,526.0 L343.1,526.0 Q350.2,510.2 320.2,477.6 Q276.2,432.7 241.0,399.3 L195.3,399.3 Q160.1,432.7 119.6,478.5 Q98.5,510.2 105.5,526.0 Z" fill="#1a212d" stroke="#63b3ed" stroke-width="1.4"/>
+<path d="M131.9,511.0 L315.0,511.0 Q293.8,467.9 218.2,422.2 Q144.2,467.9 131.9,511.0 Z" fill="#0a0a0c" stroke="#4fd1c5" stroke-width="1.0" stroke-opacity="0.7"/>
+<path d="M195.3,397.5 L241.0,397.5 Q265.7,364.1 318.5,321.0 L102.0,269.0 Q156.6,357.0 195.3,397.5 Z" fill="#1a212d" stroke="#90cdf4" stroke-width="1.4"/>
+<rect x="314.1" y="314.8" width="11" height="14" rx="3" fill="#d4a45a" stroke="#f6e05e" stroke-width="1"/>
+<text x="330.8" y="317.4" font-family="monospace" font-size="8.4" fill="#d4a45a">DOVETAIL LIP</text>
+<text x="330.8" y="326.2" font-family="monospace" font-size="7.6" fill="#d4a45a">12-&gt;19mm / 0.30 clr</text>
+<line x1="165.4" y1="399.3" x2="276.2" y2="399.3" stroke="#ff5fa2" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text x="283.3" y="402.3" font-family="monospace" font-size="8.6" fill="#ff5fa2">SPLIT Z=144</text>
+<line x1="279.8" y1="323.6" x2="337.8" y2="337.7" stroke="#68d391" stroke-width="3.6" stroke-dasharray="4 2"/>
+<text x="341.4" y="349.4" font-family="monospace" font-size="8.4" fill="#68d391">TOP REAR EXIT</text>
+<line x1="309.7" y1="516.8" x2="359.0" y2="516.8" stroke="#68d391" stroke-width="3.6" stroke-dasharray="4 2"/>
+<text x="343.1" y="504.9" font-family="monospace" font-size="8.2" fill="#68d391">BOT EXIT</text>
+<polyline points="309.7,515.4 276.2,466.2 218.2,416.9 218.2,307.8" fill="none" stroke="#f6ad55" stroke-width="2.2" stroke-dasharray="4 4" stroke-opacity="0.75"/>
+<rect x="144.2" y="511.9" width="158.4" height="8" fill="#f6ad55" fill-opacity="0.80"/>
+<text x="147.8" y="335.9" font-family="monospace" font-size="8.2" fill="#f6ad55" text-anchor="end">DEEP TOP BAFFLE</text>
+<text x="223.4" y="501.4" font-family="monospace" font-size="8.2" fill="#f6ad55" text-anchor="middle">9.5mm BOT BAFFLES</text>
+<line x1="80.9" y1="526.0" x2="80.9" y2="269.0" stroke="#63b3ed" stroke-width="1" stroke-dasharray="3 2"/>
+    <circle cx="80.9" cy="526.0" r="2.1" fill="#63b3ed"/>
+    <circle cx="80.9" cy="269.0" r="2.1" fill="#63b3ed"/>
+    <text x="54.9" y="401.5" font-family="monospace" font-size="9.5" fill="#63b3ed" text-anchor="end">292.1</text>
+<line x1="97.2" y1="550.6" x2="352.4" y2="550.6" stroke="#68d391" stroke-width="1" stroke-dasharray="3 2"/>
+    <circle cx="97.2" cy="550.6" r="2.1" fill="#68d391"/>
+    <circle cx="352.4" cy="550.6" r="2.1" fill="#68d391"/>
+    <text x="224.8" y="565.6" font-family="monospace" font-size="9.2" fill="#68d391" text-anchor="middle">BASE 290mm (CG BALANCED 22.9°)</text>
+<text x="223.4" y="577.0" font-family="monospace" font-size="11" font-weight="bold" fill="#e2e8f0" text-anchor="middle">A. DUAL REAR-EXIT WIRING &amp; DEEP BAFFLES</text>
+<rect x="500" y="102" width="415" height="320" fill="#10141c" stroke="#222c3c" stroke-width="1.1"/>
+<text x="514" y="124" font-family="monospace" font-size="10.6" font-weight="bold" fill="#e2e8f0">B. DIFFUSER-FREE OPTICAL GLARE CUTOFF</text>
+<polygon points="628.8,192.0 787.2,192.0 787.2,318.0 748.3,318.0 748.3,235.2 667.7,235.2 667.7,318.0 628.8,318.0" fill="#1d2736" stroke="#63b3ed" stroke-width="1.4"/>
+<rect x="672.0" y="235.7" width="72.0" height="17.3" fill="#f6ad55"/>
+<polygon points="673.4,252.5 742.6,252.5 801.6,374.0 614.4,374.0" fill="#f6ad55" fill-opacity="0.16" stroke="#f6ad55" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="708.0" y="221.2" font-family="monospace" font-size="9" fill="#cbd5e1" text-anchor="middle">6.0 mm SOLID TOP CEILING</text>
+<text x="708.0" y="390.0" font-family="monospace" font-size="9.2" font-weight="bold" fill="#68d391" text-anchor="middle">63.6° CUTOFF — NO DIFFUSER NEEDED</text>
+<text x="620.8" y="276.6" font-family="monospace" font-size="8.6" fill="#94a3b8" text-anchor="end">11.5mm</text>
+<text x="795.2" y="276.6" font-family="monospace" font-size="8.6" fill="#94a3b8" text-anchor="start">GLARE</text>
+<text x="795.2" y="288.6" font-family="monospace" font-size="8.6" fill="#94a3b8" text-anchor="start">CHEEK</text>
+<text x="708.0" y="400" font-family="monospace" font-size="8.8" fill="#f6ad55" text-anchor="middle">Fits 10mm WS2812B / SK6812 / COB (peel &amp; stick)</text>
+<rect x="500" y="446" width="415" height="244" fill="#10141c" stroke="#222c3c" stroke-width="1.1"/>
+<text x="514" y="468" font-family="monospace" font-size="10.6" font-weight="bold" fill="#e2e8f0">C. ALL 5 EDITIONS PRESERVED (PETG / PEDESTAL)</text>
+<text x="514" y="502" font-family="monospace" font-size="9" fill="#cbd5e1">v1 Heavy Rib</text>
+<rect x="616" y="488" width="185.0" height="19" fill="#64748b" fill-opacity="0.78" stroke="#64748b" stroke-width="1"/>
+<text x="809.0" y="501" font-family="monospace" font-size="8.6" fill="#64748b">~1375g (2.5D solid)</text>
+<text x="514" y="538" font-family="monospace" font-size="9" fill="#cbd5e1">v2 SDF Exo</text>
+<rect x="616" y="524" width="49.4" height="19" fill="#a0aec0" fill-opacity="0.78" stroke="#a0aec0" stroke-width="1"/>
+<text x="673.4" y="537" font-family="monospace" font-size="8.6" fill="#a0aec0">~367g (voxel)</text>
+<text x="514" y="574" font-family="monospace" font-size="9" fill="#cbd5e1">v3 SubD Art</text>
+<rect x="616" y="560" width="52.1" height="19" fill="#63b3ed" fill-opacity="0.78" stroke="#63b3ed" stroke-width="1"/>
+<text x="676.1" y="573" font-family="monospace" font-size="8.6" fill="#63b3ed">~387g (1-pc C2)</text>
+<text x="514" y="610" font-family="monospace" font-size="9" fill="#cbd5e1">v4 Luxury LED</text>
+<rect x="616" y="596" width="65.7" height="19" fill="#f6ad55" fill-opacity="0.78" stroke="#f6ad55" stroke-width="1"/>
+<text x="689.7" y="609" font-family="monospace" font-size="8.6" fill="#f6ad55">~488g (diffused)</text>
+<text x="514" y="646" font-family="monospace" font-size="9" fill="#cbd5e1">v5 Deep LED</text>
+<rect x="616" y="632" width="73.2" height="19" fill="#68d391" fill-opacity="0.78" stroke="#68d391" stroke-width="1"/>
+<text x="697.2" y="645" font-family="monospace" font-size="8.6" fill="#68d391">~544g (no diff + rear)</text>
+<text x="514" y="678" font-family="monospace" font-size="8.8" fill="#68d391">23/23 checks passed | Wall/grv fill: 100%</text>
+<rect x="34" y="630" width="445" height="68" fill="#10141c" stroke="#222c3c" stroke-width="1.1"/>
+<text x="48" y="652" font-family="monospace" font-size="9.9" font-weight="bold" fill="#4fd1c5">PETG TOL: LIP 0.30 | WAIST 0.35 | TIE 0.35 | EF 0.40</text>
+<text x="48" y="670" font-family="monospace" font-size="9.1" fill="#cbd5e1">Drop-in dovetail rear lip (2.2mm bulkhead over bore)</text>
+<text x="48" y="686" font-family="monospace" font-size="9.1" fill="#cbd5e1">Lip, tie bars &amp; bot diffusers flat: 0.00 cm2 ov</text>
+</svg>

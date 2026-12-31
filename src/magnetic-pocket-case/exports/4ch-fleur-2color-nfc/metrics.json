@@ -1,0 +1,101 @@
+{
+  "model": "4ch-fleur-2color-nfc",
+  "params": {
+    "channel_count": 4,
+    "channel_dia_mm": 15.875,
+    "channel_len_mm": 101.6,
+    "channel_taper_ratio": 1.0,
+    "body_w_mm": 80.1,
+    "body_l_mm": 112.8,
+    "half_h_mm": 10.6,
+    "closed_h_mm": 21.2,
+    "magnet_dia_mm": 10.0,
+    "magnet_h_mm": 0.95,
+    "magnet_count_per_half": 4,
+    "magnet_pocket_z0_mm": 9.0,
+    "magnet_pocket_z1_mm": 10.2,
+    "magnet_skin_mm": 0.4,
+    "layer_h_mm": 0.2,
+    "pause_layer": 52,
+    "outline_deboss_mm": 0.6,
+    "lip_clr_mm": 0.35,
+    "nfc_dia_mm": 25.4,
+    "nfc_pocket_d_mm": 26.4,
+    "nfc_pocket_z0_mm": 1.4,
+    "nfc_pocket_z1_mm": 2.0,
+    "nfc_pause_layer": 11
+  },
+  "exports": {
+    "base": {
+      "stl": "pocket_case_4ch_base.stl",
+      "status": "Error.NoError",
+      "shells": 5,
+      "tris": 3216,
+      "volume_cm3": 66.09,
+      "est_petg_g": 35.3,
+      "bed_contact_cm2": 97.8,
+      "bridge_cm2": 3.41,
+      "unintended_ov_gt50_cm2": 0.0,
+      "bbox_mm": [
+        100.54,
+        133.24,
+        12.2
+      ],
+      "z_min": 0.0
+    },
+    "lid_fleur_2color_nfc": {
+      "stl": "pocket_case_4ch_lid_fleur_2color_nfc.stl",
+      "status": "Error.NoError",
+      "shells": 6,
+      "tris": 3892,
+      "volume_cm3": 62.37,
+      "est_petg_g": 33.3,
+      "bed_contact_cm2": 83.1,
+      "bridge_cm2": 23.57,
+      "unintended_ov_gt50_cm2": 0.0,
+      "bbox_mm": [
+        100.54,
+        133.24,
+        10.6
+      ],
+      "z_min": 0.0
+    },
+    "fit_coupon": {
+      "stl": "pocket_case_4ch_fit_coupon.stl",
+      "status": "Error.NoError",
+      "shells": 4,
+      "tris": 1310,
+      "volume_cm3": 11.24,
+      "est_petg_g": 6.0,
+      "bed_contact_cm2": 13.4,
+      "bridge_cm2": 1.71,
+      "unintended_ov_gt50_cm2": 0.0,
+      "bbox_mm": [
+        72.22,
+        32.22,
+        12.2
+      ],
+      "z_min": 0.0
+    }
+  },
+  "checks": {
+    "lip_mid_clr_mm_range": [
+      0.35,
+      0.35
+    ],
+    "lip_top_bevel_min_clr_mm": 0.64,
+    "lid_wiggle_030_mm3": 0.0009,
+    "lid_close_sweep_mm3": 0.0,
+    "shear_lock_x15_mm3": 374.36,
+    "shear_lock_y15_mm3": 259.07,
+    "all_lids_seated_mm3": 0.0008,
+    "payload_cylinders_mm3": 0.0,
+    "magnets_seated_mm3": 0.0,
+    "magnet_count_total": 8,
+    "magnet_skin_min_fill_pct": 100.0,
+    "nfc_tag_seated_mm3": 0.0,
+    "nfc_floor_min_fill_pct": 100.0,
+    "nfc_roof_min_fill_pct": 100.0,
+    "all_passed": true
+  }
+}

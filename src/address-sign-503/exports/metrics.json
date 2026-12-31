@@ -1,0 +1,281 @@
+{
+  "text": "503",
+  "font": "CASTELAR.TTF",
+  "digit_height_mm": 127.0,
+  "digit_height_in": 5.0,
+  "text_width_mm": 286.81,
+  "printer_bed_mm": [
+    420.0,
+    420.0
+  ],
+  "screw_dia_mm": 5.2,
+  "cbore_dia_mm": 10.4,
+  "hole_spacing_mm": 203.2,
+  "floor_under_head_mm": 5.5,
+  "groove_border_mm": 4.5,
+  "groove_width_mm": 2.5,
+  "groove_depth_mm": 1.5,
+  "groove_pitch_mm": 7.5,
+  "overhang_limit_deg": 42.0,
+  "parts": [
+    {
+      "name": "V1 Imperial Relief",
+      "stl_file": "address_503_v1_imperial_relief.stl",
+      "variant_key": "v1_imperial_relief",
+      "qty_to_make": 1,
+      "watertight": true,
+      "status": "Error.NoError",
+      "components": 1,
+      "dims_mm": [
+        336.0,
+        147.5,
+        10.0
+      ],
+      "bbox_min_mm": [
+        -168.0,
+        -24.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        168.0,
+        123.5,
+        10.0
+      ],
+      "fits_neptune3_max": true,
+      "volume_cm3": 136.48,
+      "solid_petg_g": 173.3,
+      "est_print_petg_g": 93.6,
+      "bed_contact_cm2": 148.26,
+      "overhang_gt42_cm2": 0.0,
+      "screw_bore_clearance_mm3": 0.0,
+      "screw_cbore_clearance_mm3": 0.0,
+      "min_floor_under_head_mm": 5.5,
+      "plug_core_wiggle_mm3": 0.0,
+      "swap_z_mm": 6.0,
+      "swap_layer_020": 31,
+      "notes": "Raised Castellar inline on solid backing with lance-tapered twin-rule underline and flush 10.0 mm screw bosses. Clean 2-color swap at Layer 31."
+    },
+    {
+      "name": "V2 Chiseled Monolith",
+      "stl_file": "address_503_v2_chiseled_monolith.stl",
+      "variant_key": "v2_chiseled_monolith",
+      "qty_to_make": 1,
+      "watertight": true,
+      "status": "Error.NoError",
+      "components": 1,
+      "dims_mm": [
+        342.0,
+        149.5,
+        11.6
+      ],
+      "bbox_min_mm": [
+        -171.0,
+        -26.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        171.0,
+        123.5,
+        11.6
+      ],
+      "fits_neptune3_max": true,
+      "volume_cm3": 191.88,
+      "solid_petg_g": 243.7,
+      "est_print_petg_g": 131.6,
+      "bed_contact_cm2": 155.46,
+      "overhang_gt42_cm2": 0.0,
+      "screw_bore_clearance_mm3": 0.0,
+      "screw_cbore_clearance_mm3": 0.0,
+      "min_floor_under_head_mm": 5.5,
+      "plug_core_wiggle_mm3": 0.0,
+      "swap_z_mm": null,
+      "swap_layer_020": null,
+      "notes": "Sculpted Roman V-bevel relief with 2.0 mm recessed Castellar inline flutes and stepped cornice plinth."
+    },
+    {
+      "name": "V3 Open Castellar Ribbon",
+      "stl_file": "address_503_v3_open_ribbon.stl",
+      "variant_key": "v3_open_ribbon",
+      "qty_to_make": 1,
+      "watertight": true,
+      "status": "Error.NoError",
+      "components": 1,
+      "dims_mm": [
+        348.0,
+        148.8,
+        10.0
+      ],
+      "bbox_min_mm": [
+        -174.0,
+        -25.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        174.0,
+        123.8,
+        10.0
+      ],
+      "fits_neptune3_max": true,
+      "volume_cm3": 149.34,
+      "solid_petg_g": 189.7,
+      "est_print_petg_g": 102.4,
+      "bed_contact_cm2": 143.99,
+      "overhang_gt42_cm2": 0.0,
+      "screw_bore_clearance_mm3": 0.0,
+      "screw_cbore_clearance_mm3": 0.0,
+      "min_floor_under_head_mm": 5.5,
+      "plug_core_wiggle_mm3": 0.0,
+      "swap_z_mm": null,
+      "swap_layer_020": null,
+      "notes": "Open cut-through Castellar (+0.30 mm reinforced strokes) over a slotted double-rule chevron ribbon bar."
+    },
+    {
+      "name": "V3 Open Ribbon Dual Color",
+      "stl_file": "address_503_v3_open_ribbon_2color.stl",
+      "variant_key": "v3_open_ribbon_2color",
+      "qty_to_make": 1,
+      "watertight": true,
+      "status": "Error.NoError",
+      "components": 1,
+      "dims_mm": [
+        348.0,
+        148.8,
+        12.4
+      ],
+      "bbox_min_mm": [
+        -174.0,
+        -25.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        174.0,
+        123.8,
+        12.4
+      ],
+      "fits_neptune3_max": true,
+      "volume_cm3": 168.35,
+      "solid_petg_g": 213.8,
+      "est_print_petg_g": 115.5,
+      "bed_contact_cm2": 143.99,
+      "overhang_gt42_cm2": 0.0,
+      "screw_bore_clearance_mm3": 0.0,
+      "screw_cbore_clearance_mm3": 0.0,
+      "min_floor_under_head_mm": 5.5,
+      "plug_core_wiggle_mm3": 0.0,
+      "swap_z_mm": 10.0,
+      "swap_layer_020": 51,
+      "notes": "V3 open Castellar ribbon with black base/bar (0..10.0 mm) and raised accent-only digits (+2.4 mm to 12.4 mm). 2-color swap at Layer 51."
+    },
+    {
+      "name": "V3 Open Ribbon Accent Outline",
+      "stl_file": "address_503_v3_open_ribbon_outline.stl",
+      "variant_key": "v3_open_ribbon_outline",
+      "qty_to_make": 1,
+      "watertight": true,
+      "status": "Error.NoError",
+      "components": 1,
+      "dims_mm": [
+        348.0,
+        148.8,
+        11.8
+      ],
+      "bbox_min_mm": [
+        -174.0,
+        -25.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        174.0,
+        123.8,
+        11.8
+      ],
+      "fits_neptune3_max": true,
+      "volume_cm3": 156.6,
+      "solid_petg_g": 198.9,
+      "est_print_petg_g": 107.4,
+      "bed_contact_cm2": 143.99,
+      "overhang_gt42_cm2": 0.0,
+      "screw_bore_clearance_mm3": 0.0,
+      "screw_cbore_clearance_mm3": 0.0,
+      "min_floor_under_head_mm": 5.5,
+      "plug_core_wiggle_mm3": 0.0,
+      "swap_z_mm": 10.0,
+      "swap_layer_020": 51,
+      "notes": "V3 open Castellar ribbon with black interior face and ribbon bar (0..10.0 mm) plus raised 1.20 mm accent perimeter outline (+1.80 mm to 11.80 mm). 2-color swap at Layer 51."
+    },
+    {
+      "name": "V4 Art Deco Crest",
+      "stl_file": "address_503_v4_art_deco_crest.stl",
+      "variant_key": "v4_art_deco_crest",
+      "qty_to_make": 1,
+      "watertight": true,
+      "status": "Error.NoError",
+      "components": 1,
+      "dims_mm": [
+        352.0,
+        155.0,
+        11.0
+      ],
+      "bbox_min_mm": [
+        -176.0,
+        -26.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        176.0,
+        129.0,
+        11.0
+      ],
+      "fits_neptune3_max": true,
+      "volume_cm3": 160.77,
+      "solid_petg_g": 204.2,
+      "est_print_petg_g": 110.3,
+      "bed_contact_cm2": 207.15,
+      "overhang_gt42_cm2": 0.0,
+      "screw_bore_clearance_mm3": 0.0,
+      "screw_cbore_clearance_mm3": 0.0,
+      "min_floor_under_head_mm": 5.5,
+      "plug_core_wiggle_mm3": 0.0,
+      "swap_z_mm": 4.5,
+      "swap_layer_020": 23,
+      "notes": "Contoured +5.5 mm shadow-halo backplate with proud raised Castellar digits, Art Deco medallions, and diamond finials. 2-color swap at Layer 23."
+    },
+    {
+      "name": "Flush Screw Plug Cap",
+      "stl_file": "address_503_screw_plug_cap.stl",
+      "variant_key": "screw_plug_cap",
+      "qty_to_make": 3,
+      "watertight": true,
+      "status": "Error.NoError",
+      "components": 1,
+      "dims_mm": [
+        9.9,
+        10.12,
+        4.4
+      ],
+      "bbox_min_mm": [
+        -4.95,
+        -4.95,
+        0.0
+      ],
+      "bbox_max_mm": [
+        4.95,
+        5.17,
+        4.4
+      ],
+      "fits_neptune3_max": true,
+      "volume_cm3": 0.339,
+      "solid_petg_g": 0.43,
+      "est_print_petg_g": 0.43,
+      "bed_contact_cm2": 0.78,
+      "overhang_gt42_cm2": 0.0,
+      "screw_bore_clearance_mm3": null,
+      "screw_cbore_clearance_mm3": null,
+      "min_floor_under_head_mm": null,
+      "plug_core_wiggle_mm3": null,
+      "swap_z_mm": null,
+      "swap_layer_020": null,
+      "notes": "Canonical snap-in cap (Qty: 3) concealing \u00d810.4 mm screw counterbores flush with 3x radial crush ribs."
+    }
+  ]
+}

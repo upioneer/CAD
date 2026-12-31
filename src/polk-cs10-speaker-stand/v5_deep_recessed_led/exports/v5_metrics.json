@@ -1,0 +1,223 @@
+{
+  "parameters": {
+    "stand_height_mm": 292.1,
+    "tilt_angle_deg": 13.5,
+    "speaker_depth_mm": 247.65,
+    "speaker_width_mm": 508.0,
+    "speaker_height_mm": 165.1,
+    "pedestal_width_mm": 95.0,
+    "base_depth_mm": 290.0,
+    "rear_lip_height_mm": 7.0,
+    "led_channel_width_mm": 11.4,
+    "top_led_depth_mm": 11.5,
+    "top_led_ceiling_mm": 6.0,
+    "bottom_led_depth_mm": 9.5,
+    "bottom_led_floor_mm": 6.5,
+    "wire_bore_dia_mm": 8.0,
+    "upper_rear_bore_h_mm": -12.6,
+    "waist_split_z_mm": 144.0,
+    "subdiv_levels": 4
+  },
+  "tolerances": {
+    "waist_radial_clr_mm": 0.35,
+    "waist_bottom_clr_mm": 1.2,
+    "waist_leadin_mm": 0.8,
+    "lip_dovetail_neck_mm": 12.0,
+    "lip_dovetail_head_mm": 19.0,
+    "lip_dovetail_len_mm": 22.0,
+    "lip_dovetail_depth_mm": 6.4,
+    "lip_dovetail_flank_clr_mm": 0.4,
+    "lip_rear_gap_mm": 0.3,
+    "lip_bar_extra_rear_gap_mm": 0.15,
+    "lip_front_clr_mm": 0.45,
+    "lip_tongue_thick_mm": 5.8,
+    "lip_elephant_chamfer_mm": 0.6,
+    "tie_dovetail_flank_clr_mm": 0.5,
+    "tie_dovetail_end_clr_mm": 0.65,
+    "tie_elephant_chamfer_mm": 0.8,
+    "led_channel_width_mm": 11.4,
+    "bot_snap_groove_depth_mm": 0.85,
+    "bot_diffuser_width_mm": 10.9,
+    "bot_diffuser_len_mm": 177.2,
+    "bot_diffuser_lens_mm": 1.2,
+    "bot_diffuser_leg_h_mm": 3.6,
+    "bot_diffuser_leg_wall_mm": 1.1,
+    "bot_diffuser_bead_out_mm": 0.7,
+    "bot_diffuser_seated_top_z_mm": 20.3,
+    "pad_pocket_size_mm": 25.8,
+    "lip_to_wire_bulkhead_mm": 2.2
+  },
+  "layout": {
+    "tilt_rad": 0.2356,
+    "tc_y": 0.9724,
+    "tc_z": -0.2334,
+    "nc_y": 0.2334,
+    "nc_z": 0.9724,
+    "p_front_y": 0.0,
+    "p_front_z": 292.1,
+    "p_rear_y": 240.8074,
+    "p_rear_z": 234.2873,
+    "y_cg": 139.6746,
+    "z_cg": 343.4628,
+    "y_toe": -5.5,
+    "y_heel": 284.5,
+    "tip_fwd_deg": 22.9128,
+    "tip_rear_deg": 22.8633,
+    "center_to_center_mm": 330.2,
+    "clear_span_mm": 235.2
+  },
+  "subd": {
+    "cage_verts": 456,
+    "cage_quads": 482,
+    "subd_quads": 123392
+  },
+  "checks": {
+    "waist_mortise_tenon_mm3": -0.0,
+    "speaker_vs_upper_mm3": 0.0,
+    "rear_port_zone_mm3": 0.0,
+    "tie_front_mm3": 0.0,
+    "tie_rear_mm3": 0.0,
+    "tie_front_wiggle_y045_mm3": 0.0,
+    "tie_rear_wiggle_y045_mm3": 0.0,
+    "tie_splay_lock_5mm_mm3": 107.11,
+    "led_top_strip_gauge_mm3": 0.0,
+    "led_bot_strip_gauge_mm3": 0.0,
+    "led_bot_right_strip_gauge_mm3": 0.0,
+    "wire_top_rear_exit_mm3": 0.0,
+    "wire_bot_left_y_mm3": 0.0,
+    "wire_bot_right_y_mm3": 0.0,
+    "wire_bot_rear_exit_mm3": 0.0,
+    "rear_lip_seated_mm3": 0.0,
+    "rear_lip_vs_speaker_mm3": 0.0,
+    "rear_lip_vs_wire_mm3": 0.0,
+    "rear_lip_wiggle_x035_mm3": -0.0,
+    "rear_lip_pullout_lock_mm3": 13.27,
+    "rear_lip_pullout_5mm_mm3": 66.0,
+    "bot_led_wall_fills_pct": {
+      "L_out": 100.0,
+      "L_in": 100.0,
+      "R_in": 100.0,
+      "R_out": 100.0
+    },
+    "bot_led_wall_min_fill_pct": 100.0,
+    "bot_diffuser_left_seated_mm3": 0.0,
+    "bot_diffuser_right_seated_mm3": 0.0,
+    "bot_diffuser_vs_leds_wires_mm3": 0.0,
+    "bot_diffuser_snap_lock_mm3": 125.62,
+    "bot_groove_wall_fills_pct": {
+      "L_out": 100.0,
+      "L_in": 100.0,
+      "R_in": 100.0,
+      "R_out": 100.0
+    },
+    "bot_groove_wall_min_fill_pct": 100.0,
+    "lip_to_wire_bulkhead_mm": 2.2,
+    "top_glare_cutoff_deg": 63.6,
+    "bot_glare_cutoff_deg": 59.0,
+    "all_passed": true
+  },
+  "exports": {
+    "lower_left": {
+      "stl": "polk_cs10_v5_lower_left.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 87368,
+      "volume_cm3": 647.61,
+      "mass_printed_petg_g": 283.7,
+      "bed_contact_cm2": 120.5,
+      "ov_gt50_cm2": 60.99,
+      "ov_gt55_cm2": 49.84,
+      "bbox_mm": [
+        95.0,
+        283.72,
+        144.0
+      ],
+      "z_min": 0.0
+    },
+    "lower_right": {
+      "stl": "polk_cs10_v5_lower_right.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 87368,
+      "volume_cm3": 647.61,
+      "mass_printed_petg_g": 283.7,
+      "bed_contact_cm2": 120.5,
+      "ov_gt50_cm2": 60.99,
+      "ov_gt55_cm2": 49.84,
+      "bbox_mm": [
+        95.0,
+        283.72,
+        144.0
+      ],
+      "z_min": 0.0
+    },
+    "upper": {
+      "stl": "polk_cs10_v5_upper.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 145790,
+      "volume_cm3": 561.87,
+      "mass_printed_petg_g": 251.6,
+      "bed_contact_cm2": 47.9,
+      "ov_gt50_cm2": 125.49,
+      "ov_gt55_cm2": 106.75,
+      "bbox_mm": [
+        95.0,
+        243.12,
+        132.96
+      ],
+      "z_min": 0.0
+    },
+    "rear_lip": {
+      "stl": "polk_cs10_v5_rear_lip.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 104,
+      "volume_cm3": 12.22,
+      "mass_printed_petg_g": 8.7,
+      "bed_contact_cm2": 10.9,
+      "ov_gt50_cm2": 0.0,
+      "ov_gt55_cm2": 0.0,
+      "bbox_mm": [
+        90.0,
+        31.0,
+        13.4
+      ],
+      "z_min": 0.0
+    },
+    "tie_bar": {
+      "stl": "polk_cs10_v5_tie_bar.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 680,
+      "volume_cm3": 38.35,
+      "mass_printed_petg_g": 27.6,
+      "bed_contact_cm2": 27.6,
+      "ov_gt50_cm2": 0.0,
+      "ov_gt55_cm2": 0.0,
+      "bbox_mm": [
+        257.9,
+        23.85,
+        12.0
+      ],
+      "z_min": 0.0
+    },
+    "bot_diffuser": {
+      "stl": "polk_cs10_v5_bot_diffuser.stl",
+      "status": "Error.NoError",
+      "shells": 1,
+      "tris": 260,
+      "volume_cm3": 3.9,
+      "mass_printed_petg_g": 5.0,
+      "bed_contact_cm2": 18.2,
+      "ov_gt50_cm2": 0.0,
+      "ov_gt55_cm2": 0.0,
+      "bbox_mm": [
+        12.3,
+        177.2,
+        4.8
+      ],
+      "z_min": 0.0
+    }
+  }
+}

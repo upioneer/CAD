@@ -113,27 +113,37 @@ WALL_T_MM            = 2.50      # outer Mini walls & ledges
 MINI_TAPER_MM        = 0.20      # gentle Mini side taper for rattle-free seating
 LCD_TUB_Z1_MM        = 16.80     # shifted -2.20mm forward with 1.80mm stepped lip
 
-# LCD bottom corner rest ledges (open top edge, open bottom center for USB-C)
-LCD_BOT_STOP_H_MM    = 1.40      # raises LCD bottom from -44.05 to -42.65
-CORNER_STOP_W_MM     = 8.0       # bottom corner ledge width inward from side wall
-CORNER_STOP_Z1_MM    = 11.80     # supports full thickness of LCD + slack
-CABLE_NOTCH_H_MM     = 40.0      # widened cable notches on BOTH long walls
-CABLE_NOTCH_Z0_MM    = 2.60      # clears flush/angled USB-C plugs forward of port
+# Strengthened continuous bottom retainer wall + rear stiffening beam + 22mm USB-C slots
+LCD_BOT_STOP_H_MM            = 1.40   # LCD sits at Y=-42.65..+43.59 (0.46mm under plate top)
+BOT_CABLE_SLOT_W_MM          = 22.0   # centered bottom USB-C slot (accommodates wide/bulky plugs)
+CORNER_STOP_W_MM             = 17.75  # (57.50 - 22.0)/2 solid flanking wall per side (>2.2x Rev 3)
+BOT_CABLE_SLOT_Z0_MM         = 2.20   # shallower Z clearance for flush/shallow USB-C plugs
+BOT_CABLE_SLOT_CHAMFER_Z0_MM = 11.50  # full 22mm width up to Z=11.50 (9.3mm Z height)
+BOT_CABLE_SLOT_Z1_MM         = 14.50  # 45-deg chamfered arch to 16mm span at Z=14.50 (12.3mm total Z)
+BOT_WALL_Z1_MM               = 20.00  # deep continuous bottom wall/beam (up from 11.80mm)
+BOT_BEAM_H_MM                = 3.50   # Y=-44.05..-40.55 rear flange (45-deg ramp Z=10.50..12.60)
+BOT_BEAM_RAMP_Z0_MM          = 10.50  # clears oversize 8.30mm LCD (Z=10.10) by 0.40mm
+BOT_BEAM_RAMP_Z1_MM          = 12.60  # 45-deg self-supporting transition (2.10mm Y over 2.10mm Z)
+CABLE_NOTCH_H_MM             = 40.0   # unchanged side notches
+CABLE_NOTCH_Z0_MM            = 2.60
 
-# Option 1 rear Omega-spring retaining bar & wall slots (Y = +/-31.0mm)
-# Rev 4 clip: longer 2.60mm tenons + curved forward leaf-spring tension bow (0.50mm preload)
-CLIP_SLOT_Y_MM       = 31.0      # clear of Mini band (|Y|<=24.0) by 2.80mm
-CLIP_SLOT_H_MM       = 8.40      # Y span: +/-31.0 +/- 4.20
-CLIP_SLOT_Z0_MM      = 10.15     # shifted -2.20mm forward (clear of 8.30mm LCD at 10.10)
-CLIP_SLOT_Z1_MM      = 13.85     # 3.70mm deep slot, 2.95mm rear bridge to Z=16.80
-CLIP_BAR_H_MM        = 7.80      # snug 0.30mm/side clearance inside 8.40mm slot
-CLIP_TENON_ENGAGE_MM = 2.60      # >2x deeper engagement (0.80mm center gap between clips)
-CLIP_TENON_T_MM      = 3.30      # snug 0.20mm/side clearance inside 3.70mm slot
-CLIP_BEAM_Z0_MM      = 10.35     # tenon/wing front baseline inside slot
-CLIP_BOW_FORWARD_MM  = 1.25      # curved forward bow -> crest Z=9.10 (0.50mm preload on 7.80mm LCD)
-CLIP_SPRING_T_MM     = 1.25      # Omega loop wall thickness
-CLIP_SPRING_HALF_W   = 10.00     # R_out=10.00mm compliant Omega U-loop
-CLIP_SPRING_PEAK_Z   = 28.00     # rear crest (7.80mm inside 35.80mm Mini tie loops)
+# Full-width rigid sliding cross-bar & refactored wall through-slots (Y = +/-31.0mm)
+# Shifted 1.25mm closer to front face than Rev 3 (8.90 vs 10.15mm) to eliminate top bezel gap
+BAR_SLOT_Y_MM                = 31.0
+BAR_SLOT_H_MM                = 8.40   # Y span: +/-31.0 +/- 4.20
+BAR_SLOT_Z0_MM               = 8.90   # 1.25mm closer to face; 4.90mm solid front wall
+BAR_SLOT_Z1_MM               = 13.15  # 4.25mm deep slot; 3.65mm solid rear bridge to Z=16.80
+BAR_H_MM                     = 7.80   # 0.30mm/side glide clearance in 8.40mm slot
+BAR_SPINE_Z0_MM              = 9.75   # clears nominal 7.80mm (9.60) & oversize 7.90mm LCD
+BAR_SPINE_Z1_MM              = 12.95  # 3.20mm rigid spine; 0.20mm glide clearance to 13.15 wall
+BAR_PAD_SPAN_MM              = 34.0   # integrated forward leaf-spring pressure pad per LCD bay
+BAR_PAD_THICK_MM             = 1.00   # thin compliant leaf arch (~0.73% PETG strain)
+BAR_PAD_CREST_Z_MM           = 9.00   # passes 8.90 slot cleanly; 0.60mm preload on 7.80mm LCD
+BAR_PAD_POCKET_Z_MM          = 10.85  # 0.85mm free elastic compression travel behind leaf
+BAR_HEAD_W_MM                = 9.00   # +X T-head stop shoulder at X=+64.75..+73.75
+BAR_HEAD_Z1_MM               = 17.50  # flares rearward as thumb grip + positive stop
+BAR_EXIT_LEN_MM              = 9.50   # -X split-tip detent arm protruding past -64.50 divider
+BAR_BARB_Z1_MM               = 13.70  # +0.55mm catch past 13.15 slot wall (clicks behind -64.50)
 
 # JetKVM Mini 4-corner cantilever snap hooks (positive rear retention)
 MINI_HOOK_W_MM        = 5.0
@@ -154,7 +164,7 @@ TRUSS_CORNER_R_MM    = 1.2
 TRUSS_STRUT_MIN_MM   = 2.2
 
 GUSSET_THICK_MM      = 2.2
-GUSSET_Z_ROOT_MM     = 12.0
+GUSSET_Z_ROOT_MM     = 8.4
 GUSSET_Y_TIP_MM      = 41.5
 
 CHORD_RIB_Y0_MM      = 39.8
@@ -757,13 +767,6 @@ def build_bezel():
             FACE_T_MM - LCD_LIP_T_MM + 1.0,
             Vector(px0, lay["lcd_py0"], LCD_LIP_T_MM),
         ))
-        # Open bottom center USB-C relief behind 2.60mm front skin (between 8mm corner ledges)
-        tools.append(Part.makeBox(
-            lay["lcd_pw"] - 2.0 * CORNER_STOP_W_MM,
-            lay["lcd_py0"] - lay["panel_y0"] + 1.0,
-            FACE_T_MM - CABLE_NOTCH_Z0_MM + 1.0,
-            Vector(px0 + CORNER_STOP_W_MM, lay["panel_y0"] - 1.0, CABLE_NOTCH_Z0_MM),
-        ))
 
     # 2x JetKVM Mini stepped windows (recess widened +0.10mm/side gently outward)
     clr = MINI_W_MM + 2.0 * MINI_POCKET_CLR_MM
@@ -849,10 +852,25 @@ def build_tub():
     div_in, div_out = lay["lcd_out"], lay["div_out"]
     mini_out, outer_out = lay["mini_out"], lay["outer_out"]
 
+    # Continuous full-span bottom structural beam (X = -div_out..+div_out)
+    # 45-deg self-supporting ramp from Y=py0+1.40 (Z=10.50) up to Y=py0+3.50 (Z=12.60..20.00)
+    bot_yz = [
+        (py0, z0),
+        (py0 + LCD_BOT_STOP_H_MM, z0),
+        (py0 + LCD_BOT_STOP_H_MM, BOT_BEAM_RAMP_Z0_MM),
+        (py0 + BOT_BEAM_H_MM, BOT_BEAM_RAMP_Z1_MM),
+        (py0 + BOT_BEAM_H_MM, BOT_WALL_Z1_MM),
+        (py0, BOT_WALL_Z1_MM),
+    ]
+    bot_vs = [Vector(-div_out, y, z) for y, z in bot_yz]
+    bot_vs.append(bot_vs[0])
+    bot_beam = Part.Face(Part.makePolygon(bot_vs)).extrude(Vector(2.0 * div_out, 0, 0))
+
     walls = [
         # Smooth center wall (full 88.1mm height, zero hooks protruding)
         Part.makeBox(CENTER_WALL_T_MM, PANEL_H_MM, lcd_z1 - z0,
                      Vector(-c_half, py0, z0)),
+        bot_beam,
     ]
 
     for sx in (+1.0, -1.0):
@@ -888,13 +906,6 @@ def build_tub():
             walls.append(Part.makeBox(
                 WALL_T_MM, 10.0, 8.5,
                 Vector(mini_out, -5.0, mini_z1 - 0.5)))
-            # 2 BOTTOM-ONLY corner rest ledges (1.40mm tall, open center 41.50mm, OPEN TOP)
-            walls.append(Part.makeBox(
-                CORNER_STOP_W_MM + 0.5, LCD_BOT_STOP_H_MM, CORNER_STOP_Z1_MM - z0,
-                Vector(c_half - 0.5, py0, z0)))
-            walls.append(Part.makeBox(
-                CORNER_STOP_W_MM + 0.5, LCD_BOT_STOP_H_MM, CORNER_STOP_Z1_MM - z0,
-                Vector(div_in - CORNER_STOP_W_MM, py0, z0)))
         else:
             walls.append(_tapered_x_wall(
                 -div_out, -div_in,
@@ -922,29 +933,23 @@ def build_tub():
             walls.append(Part.makeBox(
                 WALL_T_MM, 10.0, 8.5,
                 Vector(-outer_out, -5.0, mini_z1 - 0.5)))
-            walls.append(Part.makeBox(
-                CORNER_STOP_W_MM + 0.5, LCD_BOT_STOP_H_MM, CORNER_STOP_Z1_MM - z0,
-                Vector(-c_half - CORNER_STOP_W_MM, py0, z0)))
-            walls.append(Part.makeBox(
-                CORNER_STOP_W_MM + 0.5, LCD_BOT_STOP_H_MM, CORNER_STOP_Z1_MM - z0,
-                Vector(-div_in - 0.5, py0, z0)))
 
     tub = _fuse_all(walls)
 
     tools = []
 
-    # Option 1 rear retainer clip through-slots at Y = +/-31.0mm in center + both divider walls
-    slot_dz = CLIP_SLOT_Z1_MM - CLIP_SLOT_Z0_MM
+    # Full-width sliding cross-bar through-slots at Y = +/-31.0mm (shifted 1.25mm forward)
+    slot_dz = BAR_SLOT_Z1_MM - BAR_SLOT_Z0_MM
     for sy in (+1.0, -1.0):
-        sy0 = sy * CLIP_SLOT_Y_MM - CLIP_SLOT_H_MM / 2.0
+        sy0 = sy * BAR_SLOT_Y_MM - BAR_SLOT_H_MM / 2.0
         tools.append(Part.makeBox(
-            CENTER_WALL_T_MM + 2.0, CLIP_SLOT_H_MM, slot_dz,
-            Vector(-c_half - 1.0, sy0, CLIP_SLOT_Z0_MM),
+            CENTER_WALL_T_MM + 2.0, BAR_SLOT_H_MM, slot_dz,
+            Vector(-c_half - 1.0, sy0, BAR_SLOT_Z0_MM),
         ))
         for wx0 in (div_in, -div_out):
             tools.append(Part.makeBox(
-                DIV_WALL_T_MM + 2.0, CLIP_SLOT_H_MM, slot_dz,
-                Vector(wx0 - 1.0, sy0, CLIP_SLOT_Z0_MM),
+                DIV_WALL_T_MM + 2.0, BAR_SLOT_H_MM, slot_dz,
+                Vector(wx0 - 1.0, sy0, BAR_SLOT_Z0_MM),
             ))
 
     # Bilateral Mini button pill slots + status LED dots in BOTH walls per Mini
@@ -1015,6 +1020,27 @@ def build_side_cable_notches():
         vs.append(vs[0])
         cutters.append(Part.Face(Part.makePolygon(vs)).extrude(
             Vector(DIV_WALL_T_MM + 2.0, 0, 0)
+        ))
+
+    # 2x centered chamfered bottom USB-C slots (22.0mm wide, Z=2.20..14.50mm)
+    # Preserves unbroken continuous rear stiffening beam at Z=14.50..20.00mm
+    py0 = lay["panel_y0"]
+    hw = BOT_CABLE_SLOT_W_MM / 2.0
+    ch = BOT_CABLE_SLOT_Z1_MM - BOT_CABLE_SLOT_CHAMFER_Z0_MM
+    for sx in (+1.0, -1.0):
+        cx = sx * lay["lcd_mcx"]
+        xz_pts = [
+            (cx - hw, BOT_CABLE_SLOT_Z0_MM),
+            (cx + hw, BOT_CABLE_SLOT_Z0_MM),
+            (cx + hw, BOT_CABLE_SLOT_CHAMFER_Z0_MM),
+            (cx + hw - ch, BOT_CABLE_SLOT_Z1_MM),
+            (cx - hw + ch, BOT_CABLE_SLOT_Z1_MM),
+            (cx - hw, BOT_CABLE_SLOT_CHAMFER_Z0_MM),
+        ]
+        vs = [Vector(x, py0 - 1.0, z) for x, z in xz_pts]
+        vs.append(vs[0])
+        cutters.append(Part.Face(Part.makePolygon(vs)).extrude(
+            Vector(0, BOT_BEAM_H_MM + 2.0, 0)
         ))
     return _fuse_all(cutters)
 
@@ -1100,127 +1126,142 @@ def build_aero_ribs():
     return _fuse_all(parts)
 
 
-def build_retainer_clip(for_print=True):
-    """Curved forward-tension Omega-spring retaining bar (single continuous 2D profile).
+def build_retainer_bar(for_print=True):
+    """Full-width rigid sliding cross-bar with T-head stop, dual leaf-spring pads, and detent barb.
 
-    Compatible with Rev 3 faceplate (57.50mm pocket, 8.40 x 3.70mm slots at Z=10.15..13.85)
-    AND both upgraded sibling AIDA64 3.5in trays (10in-rack-2u-lcd & 10in-rack-lcd-kvm).
+    Slides horizontally through all 3 wall slots (Y = +/-31.0mm, Z = 8.90..13.15mm) from +X to -X,
+    tying center and both divider walls into a rigid ladder frame without touching JetKVM Minis.
 
-    * Total uncompressed span: 62.70mm (2.60mm tenon engagement per side; 0.80mm gap
-      between neighboring clips in the 6.00mm center wall).
-    * Curved forward leaf-spring wings bow to Z=9.10mm (0.50mm active spring preload
-      against the Z=9.60mm rear of the 7.80mm LCD), wedging both tenons tight against
-      the rear slot walls (Z=13.85mm) so displays stay locked when vertical.
-    * Large compliant Omega U-spring arch (R_out=10.0mm, t=1.25mm, peak Z=28.0mm)
-      compresses >5.4mm at <2.0% PETG strain with zero overhangs printed flat on Z=0.
+    * +X T-head stop shoulder (X=+64.75..+73.75, Z=9.75..17.50) acts as hard stop + thumb grip.
+    * Rigid spine (Z=9.75..12.95) clears nominal 7.80mm (Z=9.60) and oversize 7.90mm LCDs.
+    * Dual integrated forward leaf-spring pads (one per LCD bay, crest Z=9.00mm) clear the 8.90mm
+      wall slots cleanly during slide-in and apply active preload across uneven bezel tilt.
+    * -X split-tip ramped detent barb (catch Z=13.70mm) clicks open past the -64.50 divider wall.
     """
     lay = layout()
-    pocket_half = lay["lcd_pw"] / 2.0                       # 28.75mm
-    half_span = pocket_half + CLIP_TENON_ENGAGE_MM          # 31.35mm (62.70mm total)
-    z_ten0 = CLIP_BEAM_Z0_MM                                # 10.35mm
-    z_ten1 = z_ten0 + CLIP_TENON_T_MM                       # 13.65mm (3.30mm snug tenon)
-    t_arm = 2.40
-    h_bar = CLIP_BAR_H_MM                                   # 7.80mm
+    y0 = -BAR_H_MM / 2.0
+    dy = BAR_H_MM
 
-    r_out = CLIP_SPRING_HALF_W                              # 10.00mm
-    r_in = r_out - CLIP_SPRING_T_MM                         # 8.75mm
-    arch_cz = CLIP_SPRING_PEAK_Z - r_out                    # 18.00mm
-    ear_x = r_out + 3.20                                    # 13.20mm
-    ear_z0, ear_z1 = 15.80, 18.00
+    # Main rigid spine (X=-72.50..+64.75, Z=9.75..12.95) + tapered entry nose to X=-74.00
+    spine_dz = BAR_SPINE_Z1_MM - BAR_SPINE_Z0_MM
+    spine = Part.makeBox(
+        64.75 - (-72.50), dy, spine_dz,
+        Vector(-72.50, y0, BAR_SPINE_Z0_MM),
+    )
+    nose_pts = [
+        (-72.40, BAR_SPINE_Z0_MM),
+        (-72.40, BAR_SPINE_Z1_MM),
+        (-74.00, 12.50),
+        (-74.00, 10.20),
+    ]
+    nose_vs = [Vector(x, y0, z) for x, z in nose_pts]
+    nose_vs.append(nose_vs[0])
+    nose = Part.Face(Part.makePolygon(nose_vs)).extrude(Vector(0, dy, 0))
 
-    n_wing = 14
-    n_arc = 28
+    # +X T-head stop / thumb pull-tab with 1.5mm chamfers on outer +X corners (0.20mm overlap)
+    head_x0 = 64.75
+    head_x1 = head_x0 + BAR_HEAD_W_MM
+    head_pts = [
+        (head_x0 - 0.20, BAR_SPINE_Z0_MM),
+        (head_x1 - 1.50, BAR_SPINE_Z0_MM),
+        (head_x1, BAR_SPINE_Z0_MM + 1.50),
+        (head_x1, BAR_HEAD_Z1_MM - 1.50),
+        (head_x1 - 1.50, BAR_HEAD_Z1_MM),
+        (head_x0, BAR_HEAD_Z1_MM),
+        (head_x0, BAR_SPINE_Z1_MM - 0.20),
+        (head_x0 - 0.20, BAR_SPINE_Z1_MM - 0.20),
+    ]
+    head_vs = [Vector(x, y0, z) for x, z in head_pts]
+    head_vs.append(head_vs[0])
+    t_head = Part.Face(Part.makePolygon(head_vs)).extrude(Vector(0, dy, 0))
 
-    def wing_front_z(u):
-        # Smooth cosine leaf-spring bow peaking forward (-Z) at u=0.5 (Z=9.10mm)
-        return z_ten0 - CLIP_BOW_FORWARD_MM * 0.5 * (1.0 - math.cos(2.0 * math.pi * u))
+    bar = spine.fuse(nose).fuse(t_head)
 
-    pts = []
-    # Right tenon outer edge (CCW in X-Z)
-    pts.append((+half_span, z_ten0))
-    pts.append((+half_span, z_ten1))
-    pts.append((+pocket_half, z_ten1))
+    # Cut chamfered relief pockets + fuse smooth cosine leaf-spring pads (one per LCD bay)
+    half_span = BAR_PAD_SPAN_MM / 2.0  # 17.0mm
+    pocket_cutters = []
+    leaf_pads = []
+    n_seg = 28
+    for sx in (+1.0, -1.0):
+        cx = sx * lay["lcd_mcx"]
+        pkt_pts = [
+            (cx - half_span, 9.50),
+            (cx + half_span, 9.50),
+            (cx + half_span - 1.10, BAR_PAD_POCKET_Z_MM),
+            (cx - half_span + 1.10, BAR_PAD_POCKET_Z_MM),
+        ]
+        pkt_vs = [Vector(x, y0 - 1.0, z) for x, z in pkt_pts]
+        pkt_vs.append(pkt_vs[0])
+        pocket_cutters.append(
+            Part.Face(Part.makePolygon(pkt_vs)).extrude(Vector(0, dy + 2.0, 0))
+        )
 
-    # Right wing rear face (u: 1 -> 0, from pocket_half inward to r_out)
-    for i in range(n_wing + 1):
-        u = 1.0 - i / n_wing
-        x = r_out + u * (pocket_half - r_out)
-        pts.append((x, wing_front_z(u) + t_arm))
+        # Leaf arch extends +/-17.5mm (0.5mm solid overlap into spine at each root)
+        front_pts = [(cx - half_span - 0.50, BAR_SPINE_Z0_MM)]
+        back_pts = [(cx - half_span - 0.50, BAR_SPINE_Z0_MM + BAR_PAD_THICK_MM)]
+        bow = BAR_SPINE_Z0_MM - BAR_PAD_CREST_Z_MM
+        for i in range(n_seg + 1):
+            u = i / n_seg
+            x = cx - half_span + BAR_PAD_SPAN_MM * u
+            z_f = BAR_SPINE_Z0_MM - bow * 0.5 * (1.0 - math.cos(2.0 * math.pi * u))
+            front_pts.append((x, z_f))
+            back_pts.append((x, z_f + BAR_PAD_THICK_MM))
+        front_pts.append((cx + half_span + 0.50, BAR_SPINE_Z0_MM))
+        back_pts.append((cx + half_span + 0.50, BAR_SPINE_Z0_MM + BAR_PAD_THICK_MM))
+        pad_pts = front_pts + list(reversed(back_pts))
+        pad_vs = [Vector(x, y0, z) for x, z in pad_pts]
+        pad_vs.append(pad_vs[0])
+        leaf_pads.append(
+            Part.Face(Part.makePolygon(pad_vs)).extrude(Vector(0, dy, 0))
+        )
 
-    # Right Omega leg + thumb-squeeze ear
-    pts.append((+r_out, ear_z0))
-    pts.append((+ear_x, ear_z0))
-    pts.append((+ear_x, ear_z1))
-    pts.append((+r_out, ear_z1))
+    bar = bar.cut(_fuse_all(pocket_cutters)).fuse(_fuse_all(leaf_pads))
 
-    # Outer semicircular Omega arch (0 -> pi)
-    for i in range(1, n_arc):
-        ang = math.pi * i / n_arc
-        pts.append((r_out * math.cos(ang), arch_cz + r_out * math.sin(ang)))
+    # -X split-tip flex slit + stress-relief hole + ramped rear detent barb
+    slit_box = Part.makeBox(
+        -57.00 - (-74.50), dy + 2.0, 0.90,
+        Vector(-74.50, y0 - 1.0, 10.90),
+    )
+    slit_cyl = Part.makeCylinder(
+        0.45, dy + 2.0,
+        Vector(-57.00, y0 - 1.0, 11.35),
+        Vector(0, 1, 0),
+    )
+    barb_pts = [
+        (-64.80, 12.80),
+        (-66.00, BAR_BARB_Z1_MM),
+        (-67.20, BAR_BARB_Z1_MM),
+        (-71.20, 12.80),
+    ]
+    barb_vs = [Vector(x, y0, z) for x, z in barb_pts]
+    barb_vs.append(barb_vs[0])
+    barb = Part.Face(Part.makePolygon(barb_vs)).extrude(Vector(0, dy, 0))
 
-    # Left thumb-squeeze ear + Left Omega leg
-    pts.append((-r_out, ear_z1))
-    pts.append((-ear_x, ear_z1))
-    pts.append((-ear_x, ear_z0))
-    pts.append((-r_out, ear_z0))
-
-    # Left wing rear face (u: 0 -> 1, from -r_out outward to -pocket_half)
-    for i in range(n_wing + 1):
-        u = i / n_wing
-        x = -(r_out + u * (pocket_half - r_out))
-        pts.append((x, wing_front_z(u) + t_arm))
-
-    # Left tenon outer edge
-    pts.append((-pocket_half, z_ten1))
-    pts.append((-half_span, z_ten1))
-    pts.append((-half_span, z_ten0))
-
-    # Left wing front face (u: 1 -> 0, inward to -r_in)
-    for i in range(n_wing + 1):
-        u = 1.0 - i / n_wing
-        x = -(r_out + u * (pocket_half - r_out))
-        pts.append((x, wing_front_z(u)))
-    pts.append((-r_in, z_ten0))
-
-    # Inner semicircular Omega arch (pi -> 0)
-    for i in range(n_arc + 1):
-        ang = math.pi * (1.0 - i / n_arc)
-        pts.append((r_in * math.cos(ang), arch_cz + r_in * math.sin(ang)))
-    pts.append((+r_in, z_ten0))
-
-    # Right wing front face (u: 0 -> 1, outward to +pocket_half; closes to +half_span)
-    for i in range(n_wing + 1):
-        u = i / n_wing
-        x = r_out + u * (pocket_half - r_out)
-        pts.append((x, wing_front_z(u)))
-
-    vs = [Vector(x, -h_bar / 2.0, z) for x, z in pts]
-    vs.append(vs[0])
-    clip = Part.Face(Part.makePolygon(vs)).extrude(Vector(0, h_bar, 0))
+    bar = bar.cut(slit_box.fuse(slit_cyl)).fuse(barb)
     try:
-        clip = clip.removeSplitter()
+        bar = bar.removeSplitter()
     except Exception:
         pass
 
     if for_print:
         # Rotate +90 deg about X so rack Y (bar height 7.80mm) becomes print +Z (flat on Z=0)
-        clip.rotate(Vector(0, 0, 0), Vector(1, 0, 0), 90.0)
-        bb = clip.BoundBox
-        clip.translate(Vector(
+        bar.rotate(Vector(0, 0, 0), Vector(1, 0, 0), 90.0)
+        bb = bar.BoundBox
+        bar.translate(Vector(
             -(bb.XMin + bb.XMax) / 2.0,
             -(bb.YMin + bb.YMax) / 2.0,
             -bb.ZMin,
         ))
-    return clip
+    return bar
 
 
 def build_lcd_test_coupon():
-    """Standalone single-bay LCD fit-test coupon (Rev 3 exact geometry).
+    """Standalone single-bay LCD fit-test coupon (Rev 4 exact geometry).
 
     Includes 6.00mm center wall, smooth 57.50mm pocket, 4.00mm divider wall,
-    1.80mm stepped front recess + 52.0 x 76.0mm window, 1.40mm bottom corner
-    rest ledges + bottom center relief, open top, BOTH long walls notched
-    (40.0mm tall, Z>=2.60mm), and Y = +/-31.0mm retainer clip through-slots.
+    1.80mm stepped front recess + 52.0 x 76.0mm window, continuous 20.0mm deep
+    bottom beam with 22.0mm chamfered USB-C slot, open top, BOTH long walls
+    notched (40.0mm tall, Z>=2.60mm), and Y = +/-31.0mm bar slots (Z=8.90..13.15).
     """
     lay = layout()
     x_min = -lay["c_half"]     # -3.00
@@ -1251,27 +1292,43 @@ def build_lcd_test_coupon():
             FACE_T_MM - LCD_LIP_T_MM + 1.0,
             Vector(lay["lcd_in"], lay["lcd_py0"], LCD_LIP_T_MM),
         ),
-        Part.makeBox(
-            lay["lcd_pw"] - 2.0 * CORNER_STOP_W_MM,
-            lay["lcd_py0"] - py0 + 1.0,
-            FACE_T_MM - CABLE_NOTCH_Z0_MM + 1.0,
-            Vector(lay["lcd_in"] + CORNER_STOP_W_MM, py0 - 1.0, CABLE_NOTCH_Z0_MM),
-        ),
     ]
     bezel = bezel.cut(_fuse_all(bez_cuts))
+
+    bot_yz = [
+        (py0, z0),
+        (py0 + LCD_BOT_STOP_H_MM, z0),
+        (py0 + LCD_BOT_STOP_H_MM, BOT_BEAM_RAMP_Z0_MM),
+        (py0 + BOT_BEAM_H_MM, BOT_BEAM_RAMP_Z1_MM),
+        (py0 + BOT_BEAM_H_MM, BOT_WALL_Z1_MM),
+        (py0, BOT_WALL_Z1_MM),
+    ]
+    bot_vs = [Vector(x_min, y, z) for y, z in bot_yz]
+    bot_vs.append(bot_vs[0])
+    bot_beam = Part.Face(Part.makePolygon(bot_vs)).extrude(Vector(w, 0, 0))
 
     walls = [
         Part.makeBox(CENTER_WALL_T_MM, PANEL_H_MM, lcd_z1 - z0, Vector(x_min, py0, z0)),
         Part.makeBox(DIV_WALL_T_MM, PANEL_H_MM, lcd_z1 - z0, Vector(lay["lcd_out"], py0, z0)),
-        Part.makeBox(CORNER_STOP_W_MM + 0.5, LCD_BOT_STOP_H_MM, CORNER_STOP_Z1_MM - z0,
-                     Vector(lay["c_half"] - 0.5, py0, z0)),
-        Part.makeBox(CORNER_STOP_W_MM + 0.5, LCD_BOT_STOP_H_MM, CORNER_STOP_Z1_MM - z0,
-                     Vector(lay["lcd_out"] - CORNER_STOP_W_MM, py0, z0)),
+        bot_beam,
     ]
     coupon = bezel.fuse(_fuse_all(walls))
 
-    # Cut identical 40.0mm open-rear notches on BOTH long walls + Y=+/-31 clip slots
+    # Cut identical 40.0mm open-rear notches, 22mm bottom USB-C slot, and Y=+/-31 bar slots
     hy = CABLE_NOTCH_H_MM / 2.0
+    hw = BOT_CABLE_SLOT_W_MM / 2.0
+    ch = BOT_CABLE_SLOT_Z1_MM - BOT_CABLE_SLOT_CHAMFER_Z0_MM
+    cx = lay["lcd_mcx"]
+    bot_xz = [
+        (cx - hw, BOT_CABLE_SLOT_Z0_MM),
+        (cx + hw, BOT_CABLE_SLOT_Z0_MM),
+        (cx + hw, BOT_CABLE_SLOT_CHAMFER_Z0_MM),
+        (cx + hw - ch, BOT_CABLE_SLOT_Z1_MM),
+        (cx - hw + ch, BOT_CABLE_SLOT_Z1_MM),
+        (cx - hw, BOT_CABLE_SLOT_CHAMFER_Z0_MM),
+    ]
+    bot_c_vs = [Vector(x, py0 - 1.0, z) for x, z in bot_xz]
+    bot_c_vs.append(bot_c_vs[0])
     tools = [
         Part.makeBox(
             CENTER_WALL_T_MM + 2.0, CABLE_NOTCH_H_MM,
@@ -1283,17 +1340,18 @@ def build_lcd_test_coupon():
             lcd_z1 - CABLE_NOTCH_Z0_MM + 1.0,
             Vector(lay["lcd_out"] - 1.0, -hy, CABLE_NOTCH_Z0_MM),
         ),
+        Part.Face(Part.makePolygon(bot_c_vs)).extrude(Vector(0, BOT_BEAM_H_MM + 2.0, 0)),
     ]
-    slot_dz = CLIP_SLOT_Z1_MM - CLIP_SLOT_Z0_MM
+    slot_dz = BAR_SLOT_Z1_MM - BAR_SLOT_Z0_MM
     for sy in (+1.0, -1.0):
-        sy0 = sy * CLIP_SLOT_Y_MM - CLIP_SLOT_H_MM / 2.0
+        sy0 = sy * BAR_SLOT_Y_MM - BAR_SLOT_H_MM / 2.0
         tools.append(Part.makeBox(
-            CENTER_WALL_T_MM + 2.0, CLIP_SLOT_H_MM, slot_dz,
-            Vector(x_min - 1.0, sy0, CLIP_SLOT_Z0_MM),
+            CENTER_WALL_T_MM + 2.0, BAR_SLOT_H_MM, slot_dz,
+            Vector(x_min - 1.0, sy0, BAR_SLOT_Z0_MM),
         ))
         tools.append(Part.makeBox(
-            DIV_WALL_T_MM + 2.0, CLIP_SLOT_H_MM, slot_dz,
-            Vector(lay["lcd_out"] - 1.0, sy0, CLIP_SLOT_Z0_MM),
+            DIV_WALL_T_MM + 2.0, BAR_SLOT_H_MM, slot_dz,
+            Vector(lay["lcd_out"] - 1.0, sy0, BAR_SLOT_Z0_MM),
         ))
     coupon = coupon.cut(_fuse_all(tools))
     try:
@@ -1368,18 +1426,28 @@ def check_fits():
     slot_half = MINI_BTN_PITCH_MM / 2.0 + MINI_BTN_D_MM / 2.0 + BTN_SLOT_EXTRA_MM
     open_bottom_span = lay["lcd_pw"] - 2.0 * CORNER_STOP_W_MM
 
-    # Option 1 retainer clip & slot checks (curved preload bow + deep tenons)
-    slot_y_lo = CLIP_SLOT_Y_MM - CLIP_SLOT_H_MM / 2.0
-    slot_y_hi = CLIP_SLOT_Y_MM + CLIP_SLOT_H_MM / 2.0
-    clip_mini_gap = slot_y_lo - lay["mini_band_y1"]
-    clip_rear_bridge = LCD_TUB_Z1_MM - CLIP_SLOT_Z1_MM
-    clip_center_gap = CENTER_WALL_T_MM - 2.0 * CLIP_TENON_ENGAGE_MM
-    clip_half_span = lay["lcd_pw"] / 2.0 + CLIP_TENON_ENGAGE_MM
-    clip_deflect_per_side = CLIP_TENON_ENGAGE_MM + 0.10  # clear pocket for drop-in
-    clip_eff_len = 16.20  # vertical leg + semicircular arch flex length
-    clip_strain_pct = (1.5 * CLIP_SPRING_T_MM * clip_deflect_per_side / (clip_eff_len ** 2)) * 100.0
-    clip_bow_z = CLIP_BEAM_Z0_MM - CLIP_BOW_FORWARD_MM
-    clip_preload_mm = (LCD_LIP_T_MM + LCD_T_MM) - clip_bow_z
+    # Full-width sliding cross-bar & continuous bottom stiffening beam checks
+    slot_y_lo = BAR_SLOT_Y_MM - BAR_SLOT_H_MM / 2.0
+    slot_y_hi = BAR_SLOT_Y_MM + BAR_SLOT_H_MM / 2.0
+    bar_mini_gap = slot_y_lo - lay["mini_band_y1"]
+    bar_rear_bridge = LCD_TUB_Z1_MM - BAR_SLOT_Z1_MM
+    bar_head_x1 = 64.75 + BAR_HEAD_W_MM
+    bar_exit_x0 = -74.00
+    bar_gusset_z_at_25 = (
+        GUSSET_Z_ROOT_MM
+        - (GUSSET_Z_ROOT_MM - FACE_T_MM)
+        * (25.0 - (lay["mini_band_y1"] - 0.5))
+        / (GUSSET_Y_TIP_MM - (lay["mini_band_y1"] - 0.5))
+    )
+    bar_gusset_x_abs = (lay["mini_out"] + lay["outer_out"]) / 2.0 - GUSSET_THICK_MM / 2.0
+    bar_gusset_clearance = bar_gusset_x_abs - max(abs(bar_head_x1), abs(bar_exit_x0))
+    bar_pad_preload = (LCD_LIP_T_MM + LCD_T_MM) - BAR_PAD_CREST_Z_MM
+    bar_pad_travel = BAR_PAD_POCKET_Z_MM - (BAR_PAD_CREST_Z_MM + BAR_PAD_THICK_MM)
+    bar_pad_strain_pct = (3.0 * BAR_PAD_THICK_MM * 0.70 / ((BAR_PAD_SPAN_MM / 2.0) ** 2)) * 100.0
+    bar_barb_deflect = BAR_BARB_Z1_MM - BAR_SLOT_Z1_MM
+    bar_barb_strain_pct = (1.5 * 1.15 * bar_barb_deflect / (9.0 ** 2)) * 100.0
+    bot_rear_beam_depth = BOT_WALL_Z1_MM - BOT_CABLE_SLOT_Z1_MM
+    bot_flank_wall_w = (lay["lcd_pw"] - BOT_CABLE_SLOT_W_MM) / 2.0
 
     # Mini corner snap-hook checks
     mini_tooth_z0 = lay["mini_rear_z"] + MINI_HOOK_Z_CLR_MM
@@ -1399,9 +1467,14 @@ def check_fits():
     print(f"[Fit] LCD window {lay['win_w']:.1f} x {lay['win_h']:.1f}mm at ay={lay['lcd_ay']:+.2f}mm "
           f"| lips T:{top_lip:.2f} B:{bot_lip:.2f} LR_ctr:{side_lip_ctr:.2f} LR_worst:{side_lip_worst:.2f} | "
           f"margins T:{top_margin:.2f} B:{bot_margin:.2f} LR_worst:{side_margin_worst:.2f}")
-    print(f"[Fit] Retainer clip: span={2 * clip_half_span:.2f}mm, mini_gap={clip_mini_gap:.2f}mm, "
-          f"rear_bridge={clip_rear_bridge:.2f}mm, center_gap={clip_center_gap:.2f}mm, "
-          f"squeeze_strain={clip_strain_pct:.2f}%")
+    print(f"[Fit] Bottom beam: slot={BOT_CABLE_SLOT_W_MM:.1f}mm (Z={BOT_CABLE_SLOT_Z0_MM:.2f}.."
+          f"{BOT_CABLE_SLOT_Z1_MM:.2f}), flank_wall={bot_flank_wall_w:.2f}mm/side, "
+          f"rear_beam={bot_rear_beam_depth:.2f}mm x {BOT_BEAM_H_MM:.2f}mm")
+    print(f"[Fit] Cross-bar: slot Z={BAR_SLOT_Z0_MM:.2f}..{BAR_SLOT_Z1_MM:.2f}mm, "
+          f"mini_gap={bar_mini_gap:.2f}mm, rear_bridge={bar_rear_bridge:.2f}mm, "
+          f"pad_preload={bar_pad_preload:.2f}mm (travel={bar_pad_travel:.2f}mm), "
+          f"pad_strain={bar_pad_strain_pct:.2f}%, barb_strain={bar_barb_strain_pct:.2f}%, "
+          f"gusset_Z25={bar_gusset_z_at_25:.2f}mm, seated_gusset_clr={bar_gusset_clearance:.2f}mm")
     print(f"[Fit] Mini pocket {lay['mini_pw']:.2f}mm (+{MINI_POCKET_CLR_MM:.2f}/side) | "
           f"hooks tooth_z0={mini_tooth_z0:.1f} strain={mini_strain_pct:.2f}% "
           f"truss_gap={mini_truss_gap:.2f}mm cable_span={mini_center_cable_span:.1f}mm")
@@ -1413,29 +1486,35 @@ def check_fits():
         ("LCD loose horizontal clearance >= 0.60/side", LCD_X_CLR_MM >= 0.60),
         ("LCD 86.24mm sits completely inside 88.1mm panel (open top)",
          lay["lcd_py0"] > lay["panel_y0"] and lay["lcd_py1"] < lay["panel_y1"] - 0.30),
-        ("LCD bottom open cable span >= 38.0mm", open_bottom_span >= 38.0),
+        ("bottom USB-C slot >= 20.0mm & flank walls >= 16.0mm",
+         BOT_CABLE_SLOT_W_MM >= 20.0 and bot_flank_wall_w >= 16.0),
+        ("continuous bottom rear stiffening beam >= 5.0mm deep",
+         bot_rear_beam_depth >= 5.0),
+        ("bottom beam 45-deg ramp clears oversize 8.30mm LCD",
+         BOT_BEAM_RAMP_Z0_MM >= LCD_LIP_T_MM + 8.30 + 0.30),
         ("LCD window lips >= 1.0mm worst-case shifted",
          min(top_lip, bot_lip, side_lip_worst) >= LIP_MIN_MM - 1e-6),
         ("LCD active margins >= 0.8mm worst-case shifted",
          min(top_margin, bot_margin, side_margin_worst) >= ACTIVE_MARGIN_MIN_MM - 1e-6),
         ("LCD window borders inside panel >= 1.5mm",
          min(top_border, bot_border) >= 1.5),
-        ("LCD retainer slot clears Mini band >= 2.0mm", clip_mini_gap >= 2.0),
-        ("LCD retainer slot clears cable notch >= 6.0mm",
+        ("cross-bar slot clears Mini band >= 2.0mm", bar_mini_gap >= 2.0),
+        ("cross-bar slot clears cable notch >= 6.0mm",
          slot_y_lo - (CABLE_NOTCH_H_MM / 2.0) >= 6.0),
         ("LCD stepped lip >= 1.6mm & clears rear port",
          LCD_LIP_T_MM >= 1.60 and CABLE_NOTCH_Z0_MM >= 2.40),
         ("LCD-to-LCD center gap >= 7.0mm & LCD-to-Mini >= 5.0mm",
          CENTER_WALL_T_MM + 2.0 * LCD_X_CLR_MM >= 7.0
          and DIV_WALL_T_MM + LCD_X_CLR_MM + MINI_POCKET_CLR_MM >= 5.0),
-        ("LCD retainer slot rear wall bridge >= 2.2mm", clip_rear_bridge >= 2.2),
-        ("LCD retainer clip tenons >= 2.2mm deep & center gap >= 0.6mm",
-         CLIP_TENON_ENGAGE_MM >= 2.20 and clip_center_gap >= 0.60),
-        ("LCD retainer clip provides 0.3..0.8mm active forward preload",
-         0.30 <= clip_preload_mm <= 0.80),
-        ("LCD retainer clip slot clears oversize 8.30mm LCD",
-         CLIP_SLOT_Z0_MM > LCD_LIP_T_MM + LCD_T_MM + 0.50),
-        ("LCD Omega clip squeeze bending strain < 2.2%", clip_strain_pct < 2.2),
+        ("cross-bar slot rear wall bridge >= 3.0mm", bar_rear_bridge >= 3.0),
+        ("gusset rib clears bar slide-in corridor (Z_gusset@25 < slot_z0 - 0.5)",
+         bar_gusset_z_at_25 < BAR_SLOT_Z0_MM - 0.50),
+        ("cross-bar pad crest clears slot Z0 >= 0.08mm & travel covers 8.00mm LCD",
+         BAR_PAD_CREST_Z_MM >= BAR_SLOT_Z0_MM + 0.08
+         and bar_pad_travel >= (LCD_LIP_T_MM + 8.00) - BAR_PAD_CREST_Z_MM),
+        ("cross-bar leaf-pad bending strain < 1.5%", bar_pad_strain_pct < 1.5),
+        ("cross-bar exit barb latch strain < 1.5%", bar_barb_strain_pct < 1.5),
+        ("seated cross-bar clears outer gussets >= 25.0mm", bar_gusset_clearance >= 25.0),
         ("Mini pocket strictly >= Rev 1 (42.80mm)", lay["mini_pw"] >= 42.80),
         ("Mini glass lip >= 1.0mm all around", glass_lip >= LIP_MIN_MM - 1e-6),
         ("Mini button slot inside wall",
@@ -1550,7 +1629,7 @@ def _build_and_export_style(doc, base_bezel, shared_rear, label_shape, vent_styl
 
 def main():
     print("==================================================================")
-    print("10in Rack 2U Dual Vertical 3.5in LCD + Dual JetKVM Mini (Rev 3 Final)")
+    print("10in Rack 2U Dual Vertical 3.5in LCD + Dual JetKVM Mini (Rev 4)")
     print(f"Vent Style Request: {VENT_STYLE}")
     print("==================================================================")
     check_fits()
@@ -1591,14 +1670,14 @@ def main():
                 pass
         _build_and_export_style(doc, base_bezel, shared_rear, label_shape, style, _THIS_DIR)
 
-    # Always export Option 1 flat-printed retaining clip + single-bay LCD test coupon
+    # Always export full-width sliding cross-bar + single-bay LCD test coupon
     export_dir = os.path.join(_THIS_DIR, "exports")
     os.makedirs(export_dir, exist_ok=True)
-    print("\n--- Building Option 1 Omega-Spring Retainer Clip (flat print) ---")
-    clip_shape = build_retainer_clip(for_print=True)
+    print("\n--- Building Full-Width Sliding Retainer Bar (flat print) ---")
+    bar_shape = build_retainer_bar(for_print=True)
     _export_shape(
-        clip_shape, doc, "LCD_Retainer_Clip",
-        "Rack_2U_DualLCD_DualKVM_RetainerClip", export_dir,
+        bar_shape, doc, "LCD_Retainer_Bar",
+        "Rack_2U_DualLCD_DualKVM_RetainerBar", export_dir,
         lin_def=0.05, ang_def=0.20,
     )
 
